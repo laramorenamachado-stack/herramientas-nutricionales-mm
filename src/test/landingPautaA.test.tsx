@@ -58,12 +58,11 @@ describe('Landing, Pauta A', () => {
   it('A5. Aviso de privacidad junto al formulario, con enlace al aviso legal', async () => {
     const abrir = vi.fn();
     render(<AvisoFormulario onOpenLegal={abrir} />);
-    await userEvent.setup().click(screen.getByRole('link', { name: /aviso legal y la política de privacidad/ }));
+    await userEvent.setup().click(screen.getByRole('link', { name: /Política de privacidad/ }));
     expect(abrir).toHaveBeenCalledWith('aviso-legal', 'politica-de-privacidad');
     const app = fuente('src/App.tsx');
-    // Adaptado (§22): el cierre usa su propio enlace «Consultá nuestro aviso de privacidad» en lugar de AvisoFormulario.
-    expect(app.match(/<AvisoFormulario/g)?.length).toBeGreaterThanOrEqual(1);
-    expect(app).toContain('Consultá nuestro aviso de privacidad');
+    // Adaptado en V1.2 (§2): el aviso breve con enlace a la Política de privacidad va junto al botón del hero y del cierre.
+    expect(app.match(/<AvisoFormulario/g)?.length).toBeGreaterThanOrEqual(2);
     expect(CONFIG.LEGAL_NOTICE.sections.some((s) => /privacidad/i.test(s.title))).toBe(true);
   });
 
@@ -71,7 +70,7 @@ describe('Landing, Pauta A', () => {
   // pregunta sobre renovación automática. Se conserva el control de la política de devolución declarada.
   it('A6. Preguntas frecuentes: objeciones de compra cubiertas y la política de devolución declarada', () => {
     const preguntas = CONFIG.FAQ_ITEMS.map((i) => i.question);
-    expect(preguntas).toEqual(expect.arrayContaining(['¿Puedo probar las herramientas antes de sumarme?', '¿Puedo utilizar las herramientas con mis consultantes?', '¿Qué pack me conviene?']));
+    expect(preguntas).toEqual(expect.arrayContaining(['¿Puedo probar las herramientas antes de sumarme?', '¿Tengo que pagar un adicional por cada consultante?', '¿Qué pack me conviene?']));
     expect(preguntas.join(' ')).not.toMatch(/renovación automática/i);
     const devolucion = CONFIG.FAQ_ITEMS.find((i) => /devoluci/i.test(i.question));
     expect(devolucion?.answer).toMatch(/no hay devoluciones, salvo una falla técnica/);

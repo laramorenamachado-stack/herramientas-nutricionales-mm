@@ -792,19 +792,11 @@ export default function App() {
                 profesional y se coordina el acceso a tu pack.
               </p>
 
-              <p className="mx-auto mt-4 max-w-xl text-[16px] leading-[1.5] text-[#4A5A4E]">
-                <a
-                  href="#/aviso-legal"
-                  data-testid="enlace-privacidad-cta"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    openLegalPage('aviso-legal', 'politica-de-privacidad');
-                  }}
-                  className="font-bold underline underline-offset-4 hover:text-[#932741]"
-                >
-                  Consultá nuestro aviso de privacidad
-                </a>
-              </p>
+              <AvisoFormulario
+                onOpenLegal={openLegalPage}
+                testId="enlace-privacidad-cta"
+                className="mx-auto mt-4 max-w-xl text-[#4A5A4E]"
+              />
             </div>
 
             {/* Acceso directo al derecho de arrepentimiento, sin inicio de sesión y separado del llamado a la acción */}

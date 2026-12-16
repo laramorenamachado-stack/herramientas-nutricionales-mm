@@ -4,21 +4,27 @@ import type { LegalPageType } from './LegalPage';
 interface AvisoFormularioProps {
   onOpenLegal: (page: LegalPageType, anchor?: string) => void;
   className?: string;
+  testId?: string;
 }
 
-/** Aviso de privacidad junto al botón que lleva al formulario de lista de espera. */
-export const AvisoFormulario: React.FC<AvisoFormularioProps> = ({ onOpenLegal, className = '' }) => (
+/** Aviso de privacidad junto a los botones que llevan al formulario de lista de espera. */
+export const AvisoFormulario: React.FC<AvisoFormularioProps> = ({
+  onOpenLegal,
+  className = '',
+  testId = 'enlace-privacidad',
+}) => (
   <p className={`text-[16px] leading-[1.5] ${className}`}>
-    Los datos que dejes en el formulario se usan solo para contactarte y verificar tu matrícula. Más información en el{' '}
+    Tus datos se utilizarán para gestionar tu solicitud y contactarte sobre el acceso a la plataforma.{' '}
     <a
-      href="#pie-legal"
+      href="#/aviso-legal"
+      data-testid={testId}
       onClick={(e) => {
         e.preventDefault();
         onOpenLegal('aviso-legal', 'politica-de-privacidad');
       }}
       className="font-bold underline underline-offset-4"
     >
-      aviso legal y la política de privacidad
+      Consultá nuestra Política de privacidad
     </a>
     .
   </p>

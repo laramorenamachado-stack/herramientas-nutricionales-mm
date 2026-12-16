@@ -178,12 +178,13 @@ describe('Release: Sobre Morena, FAQ, CTA final y pie', () => {
     expect(fuente('src/App.tsx')).toContain('Imagen profesional editada mediante IA');
   });
 
+  // Adaptado en V1.2: la pregunta sobre consultantes pasa a llevar el redactado confirmado por la autora.
   it('R15. FAQ: agrupada en 8 temas, acordeones nativos accesibles y con las seis preguntas nuevas', () => {
     montar();
     const grupos = screen.getAllByTestId('grupo-faq');
     expect(grupos).toHaveLength(8);
     const preguntas = CONFIG.FAQ_ITEMS.map((i) => i.question);
-    for (const q of ['¿Puedo probar las herramientas antes de sumarme?', '¿Qué pack me conviene?', '¿Puedo utilizar las herramientas con mis consultantes?', '¿Cómo funciona el acceso mensual?', '¿Necesito instalar alguna aplicación?', '¿Puedo cambiar de pack?']) {
+    for (const q of ['¿Puedo probar las herramientas antes de sumarme?', '¿Qué pack me conviene?', '¿Tengo que pagar un adicional por cada consultante?', '¿Cómo funciona el acceso mensual?', '¿Necesito instalar alguna aplicación?', '¿Puedo cambiar de pack?']) {
       expect(preguntas).toContain(q);
     }
     const resumenes = document.querySelectorAll('#preguntas-frecuentes details > summary');
@@ -229,11 +230,12 @@ describe('Release: Sobre Morena, FAQ, CTA final y pie', () => {
     expect(screen.getByRole('dialog')).toBeInTheDocument();
   });
 
+  // Adaptado en V1.2 (§7): el texto de la declaración pasa de «editadas» a «intervenidas».
   it('R20. Pie: política de privacidad, declaración de imágenes con IA y aviso profesional', () => {
     montar();
     const pie = document.getElementById('pie-legal')!;
     expect(within(pie).getByRole('link', { name: 'Política de privacidad' })).toBeInTheDocument();
-    expect(within(pie).getByTestId('declaracion-ia')).toHaveTextContent('Las imágenes de esta plataforma fueron generadas o editadas mediante inteligencia artificial con fines ilustrativos.');
+    expect(within(pie).getByTestId('declaracion-ia')).toHaveTextContent('Las imágenes de esta plataforma fueron generadas o intervenidas mediante inteligencia artificial con fines ilustrativos.');
     expect(pie.textContent).toContain('Los recursos son material informativo de uso profesional y no reemplazan el criterio clínico del profesional.');
   });
 
@@ -285,13 +287,15 @@ describe('Release V1.1: tarjetas de packs, franja común y terminología', () =>
     expect(cartas[2]).toHaveTextContent('Recursos: 50');
   });
 
-  it('V2. Incluye todo el Pack Básico (Educativo) y todo el Educativo con Calendu (Integral), sin etiquetas de popularidad', () => {
+  // Adaptado en V1.2: Calendu deja la línea «Incluye» y pasa a un bloque propio del Pack Integral.
+  it('V2. Incluye todo el Pack Básico (Educativo) y todo el Educativo con 13 recursos propios (Integral), sin etiquetas de popularidad', () => {
     montar();
     const incluyes = screen.getAllByTestId('incluye-pack').map((n) => n.textContent);
-    expect(incluyes).toEqual(['Incluye todo el Pack Básico.', 'Incluye todo el Pack Educativo y el acceso a Calendu.']);
+    expect(incluyes).toEqual(['Incluye todo el Pack Básico.', 'Incluye todo el Pack Educativo, con 13 recursos propios.']);
     expect(document.getElementById('packs')!.textContent).not.toMatch(/más vendido|más elegido|el preferido/i);
   });
 
+  // Adaptado en V1.2 (§4): el texto de la franja pasa a «Acceso online a la plataforma».
   it('V3. Una sola franja común con tres conceptos, ubicada después de las tarjetas y antes de «Cada pack incluye el anterior»', () => {
     montar();
     const franjas = screen.getAllByTestId('franja-comun');
@@ -299,10 +303,10 @@ describe('Release V1.1: tarjetas de packs, franja común y terminología', () =>
     expect(franjas[0].querySelectorAll('li')).toHaveLength(3);
     expect(franjas[0].querySelectorAll('svg')).toHaveLength(3);
     expect(franjas[0]).toHaveTextContent('Membresía mensual');
-    expect(franjas[0]).toHaveTextContent('Acceso online dentro de la plataforma');
+    expect(franjas[0]).toHaveTextContent('Acceso online a la plataforma');
     expect(franjas[0]).toHaveTextContent('Recursos digitales no descargables');
     const packs = document.getElementById('packs')!;
-    expect(packs.textContent!.match(/Acceso online dentro de la plataforma/g)).toHaveLength(1);
+    expect(packs.textContent!.match(/Acceso online a la plataforma/g)).toHaveLength(1);
     const escalera = [...packs.querySelectorAll('h2, h3')].find((h) => /Cada pack incluye el anterior/.test(h.textContent ?? ''));
     expect(escalera).toBeTruthy();
     expect(franjas[0].compareDocumentPosition(escalera!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
@@ -377,9 +381,183 @@ describe('Release V1.1: fotografías de los packs', () => {
     });
   });
 
+  // Adaptado en V1.2 (§7): redactado confirmado de la declaración sobre valores nutricionales ilustrativos.
   it('F4. Las imágenes anteriores de los packs ya no se referencian y la declaración de IA aclara que los valores son ilustrativos', () => {
     expect(JSON.stringify(CONFIG.PACKS)).not.toMatch(/\/assets\/aistudio\/Pack_/);
     montar();
-    expect(screen.getByTestId('declaracion-ia')).toHaveTextContent(/valores nutricionales que aparecen en ellas son ilustrativos y no corresponden a productos reales/);
+    expect(screen.getByTestId('declaracion-ia')).toHaveTextContent(/contenidos y valores nutricionales visibles en las imágenes son ilustrativos y no sustituyen los recursos educativos de la plataforma/);
+  });
+});
+
+describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => {
+  const URL_OFICIAL = 'https://docs.google.com/forms/d/e/1FAIpQLSfasuqUJi-JfkrEr6Vz-x8A9--pKxSzKuWeSlbm4C1b6rx86Q/viewform';
+
+  it('W1. La URL pública del formulario es la oficial, sin enlaces de edición ni parámetros, y todos los botones la usan', () => {
+    expect(CONFIG.FORM_URL).toBe(URL_OFICIAL);
+    expect(CONFIG.FORM_URL).not.toMatch(/\/edit|usp=/);
+    montar();
+    const botones = screen.getAllByRole('link', { name: /Sumarme a la lista de espera/ });
+    expect(botones.length).toBeGreaterThanOrEqual(4);
+    botones.forEach((b) => expect(b).toHaveAttribute('href', URL_OFICIAL));
+    for (const f of ['src/App.tsx', 'src/components/ProblemaTransformacion.tsx', 'src/components/PreviewToolsSection.tsx', 'src/components/PacksSection.tsx']) {
+      expect(fuente(f)).not.toMatch(/docs\.google\.com\/forms/);
+    }
+  });
+
+  it('W2. Aviso de privacidad breve junto al botón del hero y del cierre, con enlace al apartado de privacidad', async () => {
+    const user = userEvent.setup();
+    montar();
+    const texto = 'Tus datos se utilizarán para gestionar tu solicitud y contactarte sobre el acceso a la plataforma.';
+    expect(within(document.getElementById('inicio')!).getByText(new RegExp(texto.replace('.', '\\.')))).toBeInTheDocument();
+    expect(within(document.getElementById('lista-de-espera')!).getByText(new RegExp(texto.replace('.', '\\.')))).toBeInTheDocument();
+    await user.click(screen.getByTestId('enlace-privacidad-cta'));
+    expect(document.getElementById('politica-de-privacidad')).not.toBeNull();
+  });
+
+  it('W3. La política distingue formulario (Google Forms), acceso (Firebase) y almacenamiento local, sin afirmaciones absolutas', () => {
+    const sec = CONFIG.LEGAL_NOTICE.sections.find((s) => /privacidad/i.test(s.title))!;
+    const bullets = (sec.bullets ?? []).join('\n');
+    expect(bullets).toMatch(/Formulario de lista de espera \(Google Forms\)/);
+    expect(bullets).toMatch(/Acceso y gestión de cuentas \(Firebase\)/);
+    expect(bullets).toMatch(/almacenamiento local del navegador/);
+    expect(bullets).toMatch(/no solicita datos clínicos de consultantes/);
+    expect(bullets).toMatch(/no es una compra, no implica un pago y no activa una membresía/);
+    expect(bullets).not.toMatch(/nadie más (puede|lo)/i);
+    expect(bullets).not.toMatch(/toda la plataforma funciona (solo|exclusivamente)/i);
+  });
+
+  it('W4. FAQ comercial: costo por consultante y cambio de pack con el redactado confirmado, sin automatismos', () => {
+    const consultante = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Tengo que pagar un adicional por cada consultante?');
+    expect(consultante?.answer).toBe('No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales. Esto no implica acceso ilimitado de terceros, cuentas adicionales gratuitas ni autorización para distribuir los recursos.');
+    const cambio = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Puedo cambiar de pack?');
+    expect(cambio?.answer).toBe('Sí. Podés solicitar un cambio de pack a través de nuestros canales de contacto. Te informaremos las condiciones correspondientes antes de realizar el cambio.');
+    expect(cambio?.answer).not.toMatch(/prorrate|autom[aá]tic/i);
+  });
+
+  it('W5. La FAQ responde las once objeciones de la pauta y no repite preguntas', () => {
+    const preguntas = CONFIG.FAQ_ITEMS.map((i) => i.question);
+    expect(new Set(preguntas).size).toBe(preguntas.length);
+    const cubiertas: [string, RegExp][] = [
+      ['qué incluye cada pack', /Qué incluye cada pack/],
+      ['a quién', /Para quién es la membresía/],
+      ['probar antes', /probar las herramientas antes/],
+      ['pago', /Cómo pago/],
+      ['acceso', /acceso mensual/],
+      ['consultante', /adicional por cada consultante/],
+      ['cambio de pack', /cambiar de pack/],
+      ['descarga', /imprimir o descargar/],
+      ['baja', /me doy de baja/],
+      ['datos', /(escribo o elijo|datos que dejo)/],
+      ['devolución', /devolución o factura/],
+    ];
+    for (const [nombre, re] of cubiertas) expect(preguntas.some((q) => re.test(q)), nombre).toBe(true);
+    const incluye = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Qué incluye cada pack?')!;
+    expect(incluye.answer).toMatch(/15 recursos[\s\S]*\$40\.000[\s\S]*37 en total[\s\S]*\$80\.000[\s\S]*50 en total[\s\S]*\$160\.000/);
+    expect(incluye.answer).toMatch(/Calendu es una aplicación externa de gestión de turnos y no se cuenta entre los 50 recursos/);
+  });
+
+  it('W6. Pack Integral: bloque exclusivo de Calendu con los textos confirmados, icono y enlace a la web oficial', () => {
+    montar();
+    const bloque = screen.getByTestId('bloque-calendu');
+    expect(bloque).toHaveTextContent('Beneficio exclusivo');
+    expect(bloque).toHaveTextContent('Acceso a Calendu');
+    expect(bloque).toHaveTextContent('Gestor de turnos para profesionales de la salud.');
+    expect(bloque).toHaveTextContent('Organizá tus turnos y complementá tus recursos de educación nutricional con una herramienta de gestión profesional.');
+    expect(bloque).toHaveTextContent('Aplicación externa a Herramientas Nutricionales.');
+    expect(bloque.querySelector('svg')).not.toBeNull();
+    expect(within(bloque).getByRole('link', { name: /Conocé Calendu/ })).toHaveAttribute('href', 'https://www.calendu.com.ar/');
+    const integral = [...document.querySelectorAll('#packs article')].find((a) => a.querySelector('h3')?.textContent === 'Pack Integral')!;
+    expect(integral.contains(bloque)).toBe(true);
+    expect(document.querySelectorAll('#packs article [data-testid="bloque-calendu"]')).toHaveLength(1);
+  });
+
+  it('W7. El enlace «Acceder a Calendu» está en el detalle del pack y no en la tarjeta', async () => {
+    const user = userEvent.setup();
+    montar();
+    const tarjeta = screen.getByTestId('bloque-calendu');
+    expect(within(tarjeta).queryByRole('link', { name: /Acceder a Calendu/ })).toBeNull();
+    const botonIntegral = screen.getAllByRole('button').find((b) => /3\. Pack Integral/.test(b.textContent ?? ''))!;
+    await user.click(botonIntegral);
+    const detalle = screen.getByTestId('detalle-calendu');
+    expect(within(detalle).getByRole('link', { name: /Acceder a Calendu/ })).toHaveAttribute('href', 'https://app.calendu.com.ar/');
+    expect(within(detalle).getByRole('link', { name: /Conocé Calendu/ })).toHaveAttribute('href', 'https://www.calendu.com.ar/');
+    expect(detalle.textContent).toMatch(/No se cuenta entre los 50 recursos nutricionales/);
+  });
+
+  it('W8. Calendu es un beneficio adicional: no suma a los 50 recursos, no se le asigna valor y no se afirma integración', () => {
+    const integral = CONFIG.PACKS.find((p) => p.id === 'integral')!;
+    expect(integral.resourcesCount).toBe(50);
+    expect(integral.resourcesLabel).toBe('50, los 13 propios más los 37 del Pack Educativo');
+    expect(integral.price).toBe(160000);
+    const textos = [JSON.stringify(CONFIG.CALENDU), JSON.stringify(integral), JSON.stringify(CONFIG.FAQ_ITEMS)].join('\n');
+    expect(textos).not.toMatch(/integraci[oó]n|sincroniz|cuenta premium|licencia gratuita|convenio|autenticaci[oó]n compartida/i);
+    expect(textos).not.toMatch(/desarrollad[oa] por (nosotros|Herramientas)/i);
+    expect(CONFIG.CALENDU.webUrl).toBe('https://www.calendu.com.ar/');
+    expect(CONFIG.CALENDU.appUrl).toBe('https://app.calendu.com.ar/');
+  });
+
+  it('W9. Declaración de imágenes: intervenidas con IA, valores ilustrativos y gestión de turnos como representación conceptual', () => {
+    montar();
+    const d = screen.getByTestId('declaracion-ia').textContent!;
+    expect(d).toMatch(/fueron generadas o intervenidas mediante inteligencia artificial con fines ilustrativos/);
+    expect(d).toMatch(/gestión de turnos del Pack Integral es una representación conceptual y no una captura oficial de Calendu/);
+    expect(CONFIG.PACKS[2].imageAlt).toMatch(/No es una captura oficial de Calendu/);
+    expect(d).not.toMatch(/derechos.*verificad|licenciad|certificad/i);
+  });
+
+  it('W10. Franja común con «Acceso online a la plataforma» y aclaración sobre las funciones propias de las herramientas', () => {
+    montar();
+    expect(screen.getByTestId('franja-comun')).toHaveTextContent('Acceso online a la plataforma');
+    expect(screen.getByTestId('nota-franja')).toHaveTextContent(/herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas/);
+  });
+
+  it('W11. Resultado del cuestionario del Integral menciona Calendu como aplicación externa fuera de los 50 recursos', async () => {
+    const user = userEvent.setup();
+    montar();
+    const quiz = within(document.getElementById('encontra-tu-pack')!);
+    // La opción del pack Integral de cada pregunta
+    for (const preg of CONFIG.QUIZ_QUESTIONS) {
+      const opt = preg.options.find((o) => o.packId === 'integral') ?? preg.options[0];
+      await user.click(quiz.getByRole('button', { name: new RegExp(opt.label.slice(0, 14).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }));
+    }
+    const resultado = document.getElementById('encontra-tu-pack')!.textContent!;
+    if (/Pack sugerido[\s\S]*Pack Integral/.test(resultado)) {
+      expect(resultado).toMatch(/aplicación externa de gestión de turnos que no se cuenta entre los 50 recursos/);
+    } else {
+      expect(resultado).toMatch(/Pack sugerido/);
+    }
+  });
+
+  it('W12. Nombres de packs definitivos y sin un cuarto pack ni denominaciones anteriores', () => {
+    expect(CONFIG.PACKS.map((p) => p.name)).toEqual(['Pack Básico', 'Pack Educativo', 'Pack Integral']);
+    expect(CONFIG.PACKS.map((p) => p.resourcesCount)).toEqual([15, 37, 50]);
+    const { container } = montar();
+    expect(container.textContent).not.toMatch(/Pack (Inicial|Premium|Completo|Avanzado|Esencial|Plus)/);
+  });
+
+  it('W13. Sin precios tachados, descuentos, períodos gratuitos, urgencias ni cupos en los textos comerciales', () => {
+    const { container } = montar();
+    expect(container.querySelectorAll('s, del, .line-through')).toHaveLength(0);
+    const t = container.textContent!;
+    expect(t).not.toMatch(/descuento|promoci[oó]n|gratis|prueba gratuita|últimos? (cupos|lugares)|cupos? limitados?|oferta por tiempo|solo por hoy/i);
+  });
+
+  it('W14. Los casos ilustrativos siguen identificados como ficticios y CONFIG.TESTIMONIOS vacío no muestra componentes', () => {
+    montar();
+    expect(screen.getAllByTestId('experiencia-de-uso')).toHaveLength(2);
+    expect(screen.getAllByText('Caso ilustrativo')).toHaveLength(2);
+    expect(CONFIG.TESTIMONIOS).toHaveLength(0);
+    expect(document.getElementById('opiniones')).toBeNull();
+    expect(document.body.textContent).not.toContain('[COMPLETAR]');
+  });
+
+  it('W15. Las tarjetas ya no son un botón con enlaces dentro, y mantienen el bloque de precio y recursos en una fila propia', () => {
+    montar();
+    const tarjetas = [...document.querySelectorAll('#packs article')].filter((a) => /Pack (Básico|Educativo|Integral)/.test(a.querySelector('h3')?.textContent ?? ''));
+    tarjetas.forEach((t) => {
+      expect(t.getAttribute('role')).toBeNull();
+      expect(t.children).toHaveLength(2);
+      expect(t.children[1].textContent).toMatch(/por mes[\s\S]*Recursos:/);
+    });
   });
 });

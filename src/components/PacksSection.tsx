@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw, CalendarDays, MonitorSmartphone, LockKeyhole } from 'lucide-react';
+import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw, CalendarDays, MonitorSmartphone, LockKeyhole, CalendarCheck, ExternalLink } from 'lucide-react';
 import { ComparacionEconomica } from './ComparacionEconomica';
 import { mensajeRecomendacion, recomendarPack } from '../utils/comparacionPacks';
 import {
@@ -301,7 +301,7 @@ export const PacksSection: React.FC = () => {
         <div
           ref={carouselRef}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 lg:mt-12 lg:grid lg:grid-cols-[1fr_1.12fr_1fr] lg:items-stretch lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0"
+          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 pt-1 lg:mt-12 lg:grid lg:grid-cols-[1fr_1.12fr_1fr] lg:grid-rows-[1fr_auto] lg:items-stretch lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
         >
           {CONFIG.PACKS.map((pack) => {
             const isMiddle = pack.featured;
@@ -313,76 +313,111 @@ export const PacksSection: React.FC = () => {
                 ref={(el) => {
                   packRefs.current[pack.id] = el;
                 }}
-                tabIndex={0}
-                role="button"
-                aria-label={`${pack.name}, ${formatArsPrice(
-                  pack.price
-                )}. Tocá o presioná Enter para abrir su detalle en la escalera de packs`}
+                aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
                 onClick={() => openPackInLadder(pack.id)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    openPackInLadder(pack.id);
-                  }
-                }}
-                className={`pack-card-tilt flex shrink-0 snap-center cursor-pointer flex-col rounded-2xl p-6 text-left lg:w-auto lg:max-w-none ${
+                className={`pack-card-tilt flex shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left lg:row-span-2 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
                   isMiddle
-                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[3px] border-[#932741] bg-[#FBE9C0] shadow-md lg:my-0 lg:px-7 lg:py-9'
-                    : 'my-2 w-[82vw] max-w-[348px] border border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm lg:my-5 lg:py-7'
+                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
+                    : 'my-2 w-[82vw] max-w-[348px] border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm lg:my-0'
                 }`}
               >
-                <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
-                  {imageUrl ? (
-                    <img
-                      src={imageUrl}
-                      alt={pack.imageAlt ?? pack.name}
-                      width={1200}
-                      height={900}
-                      loading="lazy"
-                      decoding="async"
-                      referrerPolicy="no-referrer"
-                      className="block aspect-[4/3] w-full object-cover"
-                    />
-                  ) : (
-                    <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
-                      <span className="text-[17px] font-bold text-[#1A2B26]">
-                        [COMPLETAR] imagen del pack
-                      </span>
+                <div className="flex flex-1 flex-col">
+                  <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
+                    {imageUrl ? (
+                      <img
+                        src={imageUrl}
+                        alt={pack.imageAlt ?? pack.name}
+                        width={1200}
+                        height={900}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        className="block aspect-[4/3] w-full object-cover"
+                      />
+                    ) : (
+                      <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
+                        <span className="text-[17px] font-bold text-[#1A2B26]">
+                          Imagen del pack
+                        </span>
+                      </div>
+                    )}
+                  </div>
+
+                  {isMiddle && (
+                    <p className="mb-2 inline-flex w-fit items-center rounded-full bg-[#932741] px-3 py-1 text-[14px] font-bold text-white">
+                      Opción recomendada para ampliar tus recursos educativos
+                    </p>
+                  )}
+                  <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
+                    {pack.name}
+                  </h3>
+
+                  <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
+                    {pack.bajada}
+                  </p>
+                  {pack.orientadoA && (
+                    <p className="mt-2 text-[15px] leading-[1.5] text-[#4A5A4E]">
+                      {pack.orientadoA}
+                    </p>
+                  )}
+
+                  <p className="mt-3 text-[15px] leading-[1.55] text-[#1A2B26]">
+                    {pack.description}
+                  </p>
+                  {pack.incluye && (
+                    <p
+                      data-testid="incluye-pack"
+                      className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
+                    >
+                      {pack.incluye}
+                    </p>
+                  )}
+
+                  {pack.id === 'integral' && (
+                    <div
+                      data-testid="bloque-calendu"
+                      className="mt-3 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5"
+                    >
+                      <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
+                        {CONFIG.CALENDU.kicker}
+                      </p>
+                      <div className="mt-1 flex items-start gap-2">
+                        <CalendarCheck
+                          className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]"
+                          strokeWidth={1.75}
+                          aria-hidden="true"
+                        />
+                        <div>
+                          <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
+                            {CONFIG.CALENDU.title}
+                          </p>
+                          <p className="text-[14px] font-bold leading-snug text-[#1A2B26]">
+                            {CONFIG.CALENDU.subtitle}
+                          </p>
+                        </div>
+                      </div>
+                      <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">
+                        {CONFIG.CALENDU.text}
+                      </p>
+                      <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
+                        {CONFIG.CALENDU.externo}
+                      </p>
+                      <a
+                        href={CONFIG.CALENDU.webUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={(e) => e.stopPropagation()}
+                        className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                      >
+                        {CONFIG.CALENDU.webLabel}
+                        <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        <span className="sr-only">(se abre en una pestaña nueva)</span>
+                      </a>
                     </div>
                   )}
                 </div>
 
-                {isMiddle && (
-                  <p className="mb-2 inline-flex w-fit items-center rounded-full bg-[#932741] px-3 py-1 text-[14px] font-bold text-white">
-                    Opción recomendada para ampliar tus recursos educativos
-                  </p>
-                )}
-                <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
-                  {pack.name}
-                </h3>
-
-                <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
-                  {pack.bajada}
-                </p>
-                {pack.orientadoA && (
-                  <p className="mt-2 text-[15px] leading-[1.5] text-[#4A5A4E]">
-                    {pack.orientadoA}
-                  </p>
-                )}
-
-                <p className="mt-3 text-[15px] leading-[1.55] text-[#1A2B26]">
-                  {pack.description}
-                </p>
-                {pack.incluye && (
-                  <p
-                    data-testid="incluye-pack"
-                    className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
-                  >
-                    {pack.incluye}
-                  </p>
-                )}
-
-                <div className="mt-auto pt-5">
+                <div className="pt-5">
                   <p className="text-[24px] font-bold tabular-nums text-[#1A2B26]">
                     {formatArsPrice(pack.price)}
                   </p>
@@ -409,7 +444,7 @@ export const PacksSection: React.FC = () => {
         >
           {[
             { Icono: CalendarDays, texto: 'Membresía mensual' },
-            { Icono: MonitorSmartphone, texto: 'Acceso online dentro de la plataforma' },
+            { Icono: MonitorSmartphone, texto: 'Acceso online a la plataforma' },
             { Icono: LockKeyhole, texto: 'Recursos digitales no descargables' },
           ].map(({ Icono, texto }) => (
             <li key={texto} className="flex items-center gap-2.5 text-[16px] font-bold leading-snug sm:text-[17px]">
@@ -418,6 +453,13 @@ export const PacksSection: React.FC = () => {
             </li>
           ))}
         </ul>
+
+        <p
+          data-testid="nota-franja"
+          className="mx-auto mt-3 max-w-3xl text-center text-[14px] leading-[1.5] text-[#4A5A4E]"
+        >
+          Los materiales educativos no se descargan. Las herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas.
+        </p>
 
         {/* a) Mini cuestionario Encontrá tu pack */}
         <div id="encontra-tu-pack" className="mt-14 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
@@ -503,6 +545,12 @@ export const PacksSection: React.FC = () => {
               <p className="mt-3 text-[22px] font-bold tabular-nums text-[#1A2B26]">
                 {formatArsPrice(recommendedPack.price)}
               </p>
+              {recommendedPack.id === 'integral' && (
+                <p className="mt-2 text-[16px] leading-[1.5] text-[#4A5A4E]">
+                  Suma el acceso a Calendu, una aplicación externa de gestión de
+                  turnos que no se cuenta entre los 50 recursos.
+                </p>
+              )}
 
               <div className="mt-4 text-left" data-testid="explicacion-quiz">
                 <p className="text-[17px] font-bold text-[#1F4036]">
@@ -611,7 +659,7 @@ export const PacksSection: React.FC = () => {
               }`}
             >
               <span className="block text-[17px] font-bold">
-                3. Pack Integral · 50 recursos, más el acceso a Calendu ·{' '}
+                3. Pack Integral · 50 recursos y acceso a Calendu ·{' '}
                 {formatArsPrice(integralPack.price)}
               </span>
             </button>
@@ -710,32 +758,41 @@ export const PacksSection: React.FC = () => {
                       {grp.title}
                     </p>
                     {grp.title === 'Gestor de turnos Calendu' ? (
-                      <div className="mt-3 space-y-2.5 text-[17px] leading-[1.6] text-[#1A2B26]">
-                        <p>
-                          Calendu es una aplicación para gestionar turnos,
-                          pensada para profesionales de la salud.
+                      <div
+                        data-testid="detalle-calendu"
+                        className="mt-3 space-y-2.5 text-[17px] leading-[1.6] text-[#1A2B26]"
+                      >
+                        <p className="flex items-center gap-2 font-bold text-[#782438]">
+                          <CalendarCheck className="h-5 w-5 shrink-0" aria-hidden="true" />
+                          {CONFIG.CALENDU.kicker}: {CONFIG.CALENDU.title}
+                        </p>
+                        <p>{CONFIG.CALENDU.subtitle} {CONFIG.CALENDU.text}</p>
+                        <p className="text-[16px] text-[#4A5A4E]">
+                          {CONFIG.CALENDU.externo} No se cuenta entre los 50
+                          recursos nutricionales y las condiciones de uso son las
+                          de Calendu.
                         </p>
                         <ul className="space-y-1.5 text-[16px]">
                           <li>
-                            Conocé Calendu:{' '}
                             <a
                               href={CONFIG.CALENDU.webUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
+                              className="inline-flex min-h-[44px] items-center font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
                             >
-                              www.calendu.com.ar
+                              {CONFIG.CALENDU.webLabel}
+                              <span className="sr-only"> (se abre en una pestaña nueva)</span>
                             </a>
                           </li>
                           <li>
-                            Calendu APP:{' '}
                             <a
                               href={CONFIG.CALENDU.appUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="break-all font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
+                              className="inline-flex min-h-[44px] items-center font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
                             >
-                              https://app.calendu.com.ar
+                              {CONFIG.CALENDU.appCtaLabel}
+                              <span className="sr-only"> (se abre en una pestaña nueva)</span>
                             </a>
                           </li>
                         </ul>
@@ -881,7 +938,7 @@ export const PacksSection: React.FC = () => {
                 </tr>
                 <tr>
                   <th scope="row" className="px-4 py-3.5 font-bold">
-                    Gestor de turnos Calendu
+                    Acceso a Calendu (aplicación externa)
                   </th>
                   <td className="px-4 py-3.5">No</td>
                   <td className="px-4 py-3.5">No</td>
@@ -919,7 +976,7 @@ export const PacksSection: React.FC = () => {
                 <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
                   Cada recurso cuesta{' '}
                   {formatArsPrice(CONFIG.INDIVIDUAL_RESOURCE_PRICE)}. Son 50
-                  recursos individuales. El gestor de turnos Calendu no se vende
+                  recursos individuales. El acceso a Calendu no se vende
                   suelto. Comprar recursos individuales no incluye ningún pack.
                 </p>
               </div>

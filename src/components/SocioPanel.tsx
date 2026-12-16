@@ -501,11 +501,11 @@ export const SocioPanel: React.FC<SocioPanelProps> = ({
         {userProfile.pack === 'integral' && calenduPack && (
           <section className="rounded-2xl border-2 border-[#1F4036] bg-[#E6E8C8]/65 p-6 sm:p-8">
             <h2 className="font-display text-[24px] font-bold text-[#1F4036]">
-              Gestor de turnos Calendu
+              Acceso a Calendu
             </h2>
             <p className="mt-3 text-[17px] leading-[1.6] text-[#1A2B26]">
-              Calendu es una aplicación para gestionar turnos, pensada para
-              profesionales de la salud.
+              Gestor de turnos para profesionales de la salud. Aplicación
+              externa a Herramientas Nutricionales.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a
@@ -514,7 +514,7 @@ export const SocioPanel: React.FC<SocioPanelProps> = ({
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#1F4036] px-5 py-2.5 text-[17px] font-bold text-[#F8F4E4] hover:bg-[#1A2B26]"
               >
-                <span>{CONFIG.CALENDU.webLabel} · www.calendu.com.ar</span>
+                <span>{CONFIG.CALENDU.webLabel}</span>
                 <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
               </a>
               <a
@@ -523,7 +523,7 @@ export const SocioPanel: React.FC<SocioPanelProps> = ({
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border-2 border-[#1F4036] bg-[#F8F4E4] px-5 py-2.5 text-[17px] font-bold text-[#1F4036] hover:bg-[#FBE9C0]"
               >
-                <span>{CONFIG.CALENDU.appLabel} · https://app.calendu.com.ar</span>
+                <span>{CONFIG.CALENDU.appCtaLabel}</span>
                 <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
               </a>
             </div>

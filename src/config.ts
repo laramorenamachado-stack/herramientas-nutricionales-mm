@@ -147,7 +147,7 @@ export const CONFIG = {
   ADMIN_EMAIL: 'laramorenamachado@gmail.com',
 
   FORM_URL:
-    'https://docs.google.com/forms/d/e/1FAIpQLSfasuqUJi-JfkrEr6Vz-x8A9--pKxSzKuWeSlbm4C1b6rx86Q/viewform?usp=header',
+    'https://docs.google.com/forms/d/e/1FAIpQLSfasuqUJi-JfkrEr6Vz-x8A9--pKxSzKuWeSlbm4C1b6rx86Q/viewform',
 
   BRAND: {
     name: 'Lic. Morena Machado, Herramientas Nutricionales',
@@ -183,10 +183,17 @@ export const CONFIG = {
   },
 
   CALENDU: {
+    /** Beneficio exclusivo del Pack Integral. Aplicación externa, no desarrollada por Herramientas Nutricionales. */
+    kicker: 'Beneficio exclusivo',
+    title: 'Acceso a Calendu',
+    subtitle: 'Gestor de turnos para profesionales de la salud.',
+    text: 'Organizá tus turnos y complementá tus recursos de educación nutricional con una herramienta de gestión profesional.',
+    externo: 'Aplicación externa a Herramientas Nutricionales.',
+    appCtaLabel: 'Acceder a Calendu',
     webLabel: 'Conocé Calendu',
-    webUrl: 'https://www.calendu.com.ar',
+    webUrl: 'https://www.calendu.com.ar/',
     appLabel: 'Calendu APP',
-    appUrl: 'https://app.calendu.com.ar',
+    appUrl: 'https://app.calendu.com.ar/',
   },
 
   GOOGLE_REVIEWS_URL: '',
@@ -318,14 +325,14 @@ export const CONFIG = {
       name: 'Pack Integral',
       bajada: 'Todo para equipar tu consultorio',
       resourcesLabel:
-        '50, los 13 propios más los 37 del Pack Educativo, más el acceso a Calendu',
+        '50, los 13 propios más los 37 del Pack Educativo',
       resourcesCount: 50,
       price: 160000,
       featured: false,
-      incluye: 'Incluye todo el Pack Educativo y el acceso a Calendu.',
+      incluye: 'Incluye todo el Pack Educativo, con 13 recursos propios.',
       imageUrl: '/assets/packs/pack-integral.webp',
       imageAlt:
-        'Notebook que muestra el recurso «Plato vegetariano» con sus grupos de alimentos y, a su lado, una tablet con el gestor de turnos.',
+        'Notebook que muestra el recurso «Plato vegetariano» con sus grupos de alimentos y, a su lado, una tablet con una representación conceptual de un gestor de turnos. No es una captura oficial de Calendu.',
       description:
         'Herramientas de educación alimentaria nutricional digitales. Ideal si aún no tenés recursos, si recién te recibís, si comenzás en un lugar nuevo y querés equiparte con algo completo.',
       itemGroups: [
@@ -355,7 +362,7 @@ export const CONFIG = {
         {
           title: 'Gestor de turnos Calendu',
           items: [
-            'Calendu es una aplicación para gestionar turnos, pensada para profesionales de la salud. Enlaces: Conocé Calendu (www.calendu.com.ar) y Calendu APP (https://app.calendu.com.ar).',
+            'Acceso a Calendu, aplicación externa de gestión de turnos para profesionales de la salud.',
           ],
         },
       ],
@@ -373,7 +380,7 @@ export const CONFIG = {
         'Guía Integral para el abordaje nutricional en Lactancia materna y alimentación complementaria',
         'Guía Integral para el abordaje nutricional en Embarazo',
         'Guía Integral para el abordaje nutricional en Pediatría',
-        'Gestor de turnos Calendu: Calendu es una aplicación para gestionar turnos, pensada para profesionales de la salud. Enlaces: Conocé Calendu (www.calendu.com.ar) y Calendu APP (https://app.calendu.com.ar).',
+        'Beneficio exclusivo: acceso a Calendu, una aplicación externa de gestión de turnos para profesionales de la salud.',
       ],
       inheritedLine:
         'Todo el Pack Educativo, que a su vez incluye el Pack Básico',
@@ -1138,6 +1145,12 @@ export const CONFIG = {
     },
     {
       group: 'Demostración y elección de packs',
+      question: '¿Qué incluye cada pack?',
+      answer:
+        'El Pack Básico tiene 15 recursos digitales por $40.000 por mes. El Pack Educativo suma 22 recursos propios a los del Básico, 37 en total, por $80.000 por mes. El Pack Integral suma 13 recursos propios a los del Educativo, 50 en total, por $160.000 por mes, y agrega el acceso a Calendu como beneficio exclusivo. Calendu es una aplicación externa de gestión de turnos y no se cuenta entre los 50 recursos.',
+    },
+    {
+      group: 'Demostración y elección de packs',
       question: '¿Puedo probar las herramientas antes de sumarme?',
       answer:
         'Sí. En la sección «Probá dos herramientas antes de sumarte» podés usar la Lista de compras digital y el Registro de síntomas dentro de esta misma página, sin crear una cuenta.',
@@ -1156,9 +1169,9 @@ export const CONFIG = {
     },
     {
       group: 'Uso profesional',
-      question: '¿Puedo utilizar las herramientas con mis consultantes?',
+      question: '¿Tengo que pagar un adicional por cada consultante?',
       answer:
-        'Sí. Podés mostrarlas en tu consulta e invitar a tus consultantes por correo de Google sin límite de cupo. Ven los recursos de tu pack mientras tu membresía esté activa. La membresía no tiene un cargo adicional por consultante.',
+        'No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales. Esto no implica acceso ilimitado de terceros, cuentas adicionales gratuitas ni autorización para distribuir los recursos.',
     },
     {
       group: 'Uso profesional',
@@ -1176,7 +1189,7 @@ export const CONFIG = {
       group: 'Cambios y baja',
       question: '¿Puedo cambiar de pack?',
       answer:
-        'Los packs son acumulativos y la membresía es mensual. Las condiciones de contratación no detallan cómo se cambia de pack, así que consultalo con Morena por WhatsApp o Instagram antes de contratar.',
+        'Sí. Podés solicitar un cambio de pack a través de nuestros canales de contacto. Te informaremos las condiciones correspondientes antes de realizar el cambio.',
     },
     {
       group: 'Cambios y baja',
@@ -1194,7 +1207,7 @@ export const CONFIG = {
       group: 'Privacidad',
       question: '¿Cómo se tratan los datos que dejo en el formulario?',
       answer:
-        'Los datos de la lista de espera se tratan según el aviso legal y la política de privacidad, que podés leer desde el pie de esta página.',
+        'Se usan para gestionar tu solicitud y contactarte sobre el acceso a la plataforma. El formulario se aloja en Google Forms y no pide datos clínicos de tus consultantes. La política de privacidad, que podés leer desde el pie de esta página, distingue los datos del formulario, los del acceso con Firebase y los que las herramientas guardan en tu navegador.',
     },
     {
       group: 'Devoluciones y facturación',
@@ -1243,12 +1256,12 @@ export const CONFIG = {
       {
         title: '4. Datos personales (política de privacidad)',
         paragraphs: [
-          'En cumplimiento con la Ley N.º 25.326 de Protección de los Datos Personales:',
+          'En cumplimiento con la Ley N.º 25.326 de Protección de los Datos Personales, se distinguen tres tipos de datos según dónde se tratan: los del formulario de lista de espera, los del acceso con cuenta y los que las herramientas guardan en tu navegador.',
         ],
         bullets: [
-          'Lista de espera: Si completás el formulario de lista de espera, que se aloja en Google Forms, se registran tu nombre y apellido, correo, profesión, matrícula y pack de interés. Se usan para contactarte por la apertura y el alta de la membresía.',
-          'Acceso al Sitio: El ingreso es con una cuenta de Google y lo habilita la titular con un alta manual. Se guardan correo, rol, pack o recursos contratados, matrícula (solo profesionales), estado, fechas de pago y vencimiento y fecha de aceptación de este aviso. El correo de los consultantes lo carga el profesional que los invita. Google, por Firebase, procesa estos datos.',
-          'Datos de salud: El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor ni la titular tiene acceso a esos datos. Quien use el mismo dispositivo y navegador puede verlos, y si borrás el almacenamiento del navegador se pierden. Podés borrarlos cuando quieras con el botón Borrar todo.',
+          'Formulario de lista de espera (Google Forms): Si completás el formulario, que se aloja en Google Forms, se registran tu nombre y apellido, correo electrónico, profesión, número de matrícula, pack de interés, recursos individuales si corresponde y tu consentimiento para el tratamiento de los datos. Se usan para gestionar tu solicitud y contactarte sobre el acceso a la plataforma. La inscripción no es una compra, no implica un pago y no activa una membresía. El formulario no solicita datos clínicos de consultantes.',
+          'Acceso y gestión de cuentas (Firebase): El ingreso es con una cuenta de Google y lo habilita la titular con un alta manual. Se guardan correo, rol, pack o recursos contratados, matrícula (solo profesionales), estado, fechas de pago y vencimiento y fecha de aceptación de este aviso. El correo de los consultantes lo carga el profesional que los invita. Google, por Firebase, procesa estos datos.',
+          'Herramientas interactivas (almacenamiento local del navegador): La Lista de compras digital y el Registro de síntomas guardan lo que cargás en tu dispositivo. El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor ni la titular tiene acceso a esos datos. Quien use el mismo dispositivo y navegador puede verlos, y si borrás el almacenamiento del navegador se pierden. Podés borrarlos cuando quieras con el botón Borrar todo.',
           'Avisos de nuevos materiales: Si tildás la casilla opcional del primer ingreso, la titular te envía por correo avisos de nuevos materiales. La casilla no condiciona el acceso. Podés retirar tu consentimiento cuando quieras escribiendo a laramorenamachado@gmail.com.',
           'Confidencialidad: Los datos no se venden ni se ceden a terceros. Google actúa como proveedor del servicio.',
           'Conservación: Los datos se conservan durante 6 meses desde la baja y después se suprimen.',

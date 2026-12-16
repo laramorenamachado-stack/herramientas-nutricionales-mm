@@ -52,10 +52,13 @@ export const Footer: React.FC<FooterProps> = ({
               data-testid="declaracion-ia"
               className="mt-3 text-[16px] leading-[1.55] text-[#F8F4E4]"
             >
-              Las imágenes de esta plataforma fueron generadas o editadas
-              mediante inteligencia artificial con fines ilustrativos. Los valores
-              nutricionales que aparecen en ellas son ilustrativos y no
-              corresponden a productos reales.
+              Las imágenes de esta plataforma fueron generadas o intervenidas
+              mediante inteligencia artificial con fines ilustrativos. Los
+              contenidos y valores nutricionales visibles en las imágenes son
+              ilustrativos y no sustituyen los recursos educativos de la
+              plataforma. La pantalla de gestión de turnos del Pack Integral es
+              una representación conceptual y no una captura oficial de
+              Calendu.
             </p>
 
             <div className="mt-6">
