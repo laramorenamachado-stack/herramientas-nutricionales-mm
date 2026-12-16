@@ -141,8 +141,11 @@ describe('V7 UX-16: modal centrado', () => {
   });
 
   it('M6. El posicionamiento no depende de transformaciones ni animaciones de contenedores', () => {
-    const css = leer('../index.css');
-    const regla = css.slice(css.indexOf('.mm-enter {'), css.indexOf('}', css.indexOf('.mm-enter {')));
+    // En la plataforma la regla vive en estilos.css, aislada bajo .mm-v7-raiz.
+    const css = leer('../estilos.css');
+    const inicio = css.indexOf('.mm-v7-raiz .mm-enter {');
+    expect(inicio).toBeGreaterThan(-1);
+    const regla = css.slice(inicio, css.indexOf('}', inicio));
     expect(regla).toMatch(/\bbackwards\b/);
     expect(regla).not.toMatch(/\b(both|forwards)\b\s*;/);
     for (const archivo of ['PanelDetallePreparacion', 'PersonalizarIngredientes']) {

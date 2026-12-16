@@ -41,9 +41,12 @@ describe('V7 UX-09: panel de detalle', () => {
   });
 
   it('P1. Causa raíz: la animación de entrada no deja una transformación aplicada, que descolocaba los paneles fijos', () => {
-    const css = leer('../index.css');
-    const regla = css.slice(css.indexOf('.mm-enter {'), css.indexOf('}', css.indexOf('.mm-enter {')));
-    expect(regla).toContain('animation: mm-fade-in');
+    // En la plataforma la regla vive en estilos.css, aislada bajo .mm-v7-raiz y con la animación mm-v7-fade-in.
+    const css = leer('../estilos.css');
+    const inicio = css.indexOf('.mm-v7-raiz .mm-enter {');
+    expect(inicio).toBeGreaterThan(-1);
+    const regla = css.slice(inicio, css.indexOf('}', inicio));
+    expect(regla).toContain('animation: mm-v7-fade-in');
     expect(regla).toMatch(/\bbackwards\b/);
     expect(regla).not.toMatch(/\b(both|forwards)\b\s*;/);
   });
