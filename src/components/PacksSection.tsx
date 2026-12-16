@@ -74,6 +74,8 @@ export const PacksSection: React.FC = () => {
   const [quizAnswers, setQuizAnswers] = useState<RespuestaQuiz[]>([]);
   const tabsRef = useRef<HTMLDivElement | null>(null);
   const quizRef = useRef<HTMLDivElement | null>(null);
+  // Altura del carrusel móvil: sigue a la tarjeta visible y no reserva la del pack más largo
+  const [carouselHeight, setCarouselHeight] = useState<number | undefined>(undefined);
 
   // b/c) Carrusel móvil
   // Ningún pack parte con ventaja: el carrusel empieza en el primero y solo el cuestionario cambia el foco.
@@ -230,6 +232,30 @@ export const PacksSection: React.FC = () => {
   const currentQuestion = !isQuizResult
     ? CONFIG.QUIZ_QUESTIONS[quizStep]
     : null;
+
+  useEffect(() => {
+    const medir = () => {
+      if (window.innerWidth >= 1024) {
+        setCarouselHeight(undefined);
+        return;
+      }
+      const activa = packRefs.current[CONFIG.PACKS[activeMobileIndex].id];
+      // 20 px: relleno superior e inferior del carrusel
+      if (activa && activa.offsetHeight > 0) setCarouselHeight(activa.offsetHeight + 20);
+    };
+    medir();
+    window.addEventListener('resize', medir);
+    const activa = packRefs.current[CONFIG.PACKS[activeMobileIndex].id];
+    const observador =
+      typeof ResizeObserver !== 'undefined' && activa
+        ? new ResizeObserver(medir)
+        : null;
+    if (observador && activa) observador.observe(activa);
+    return () => {
+      window.removeEventListener('resize', medir);
+      observador?.disconnect();
+    };
+  }, [activeMobileIndex]);
 
   // Único destaque de las tarjetas: el pack sugerido, y solo mientras hay un resultado del cuestionario
   const recommendedId: PackId | null = isQuizResult ? recommendedPack.id : null;
@@ -458,6 +484,11 @@ export const PacksSection: React.FC = () => {
         )}
 
         {/* Controles táctiles para carrusel móvil */}
+        {/* Contenedor visual: selector, tarjetas y características comunes */}
+        <div
+          data-testid="contenedor-packs"
+          className="mt-6 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/45 p-3 sm:p-6 lg:p-8"
+        >
         <div
           ref={tabsRef}
           className="mt-8 flex items-center justify-center gap-2 lg:hidden"
@@ -486,8 +517,9 @@ export const PacksSection: React.FC = () => {
         <div
           id="tarjetas-packs"
           ref={carouselRef}
+          style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto px-4 pb-4 pt-1 lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
+          className="no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
         >
           {CONFIG.PACKS.map((pack) => {
             const isRecommended = recommendedId === pack.id;
@@ -648,6 +680,7 @@ export const PacksSection: React.FC = () => {
         >
           Los materiales educativos no se descargan. Las herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas.
         </p>
+        </div>
 
 
         {/* d) Escalera de packs + Panel de detalle + Tabla comparativa */}

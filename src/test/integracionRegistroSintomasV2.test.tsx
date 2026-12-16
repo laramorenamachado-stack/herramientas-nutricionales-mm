@@ -38,7 +38,8 @@ describe('Registro de síntomas V2 en la plataforma', () => {
     expect(document.querySelectorAll('iframe')).toHaveLength(0);
     const interno = within(screen.getByRole('tablist', { name: 'Secciones del registro' }));
     expect(interno.getAllByRole('tab').map((t) => t.textContent)).toEqual(['Registrar', 'Mi evolución', 'Historial']);
-    expect(screen.getByText('Sumarme a la lista de espera')).toBeInTheDocument();
+    // Adaptado en V1.4.2: el botón ya no se repite dentro de la vitrina de herramientas.
+    expect(screen.queryByText('Sumarme a la lista de espera')).not.toBeInTheDocument();
   });
 
   it('R3. Se quitaron las marcas [COMPLETAR] y «Vista previa» del panel de síntomas y no queda el texto «Nadie más lo ve»', async () => {

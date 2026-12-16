@@ -39,7 +39,9 @@ describe('Landing, Pauta A', () => {
     expect(screen.getAllByText('El desafío')).toHaveLength(3);
     expect(screen.getAllByText('La transformación')).toHaveLength(3);
     expect(document.body.textContent).not.toMatch(/\d+\s?%/);
-    expect(screen.getByRole('link', { name: /Sumarme a la lista de espera/ })).toHaveAttribute('href', CONFIG.FORM_URL);
+    // Adaptado en V1.4.2: el botón solo está en el hero y en el cierre; aquí queda el enlace a los packs.
+    expect(screen.queryByRole('link', { name: /Sumarme a la lista de espera/ })).toBeNull();
+    expect(screen.getByRole('link', { name: /Mirá qué incluye cada pack/ })).toHaveAttribute('href', '#packs');
   });
 
   it('A3. La landing sigue el orden de la pauta: hero, problema y transformación, oferta, vista previa, autoridad, preguntas y cierre', () => {
@@ -50,8 +52,9 @@ describe('Landing, Pauta A', () => {
   });
 
   it('A4. El botón de acción aparece al menos tres veces con el mismo destino (hero, problema, vista previa y cierre)', () => {
+    // Adaptado en V1.4.2: el botón se usa solo en el hero y en el cierre.
     const usos = ['src/App.tsx', 'src/components/ProblemaTransformacion.tsx', 'src/components/PreviewToolsSection.tsx'].reduce((n, f) => n + (fuente(f).match(/<WaitlistButton/g)?.length ?? 0), 0);
-    expect(usos).toBeGreaterThanOrEqual(4);
+    expect(usos).toBe(2);
     expect(CONFIG.FORM_URL).toMatch(/^https:\/\/docs\.google\.com\/forms\//);
     expect(fuente('src/components/WaitlistButton.tsx')).toContain('Sumarme a la lista de espera');
   });

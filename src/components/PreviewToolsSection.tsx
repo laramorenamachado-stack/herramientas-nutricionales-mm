@@ -6,7 +6,6 @@ import React, {
   useState,
 } from 'react';
 import { ArrowDown, Compass } from 'lucide-react';
-import { WaitlistButton } from './WaitlistButton';
 
 // Herramientas de la sección. Son módulos nativos de la plataforma y se cargan cuando la sección se muestra, para no sumar sus
 // catálogos y su código al paquete principal de la página.
@@ -461,7 +460,7 @@ export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
           <>
             <div
               ref={waitlistRef}
-              className="mt-10 flex flex-col items-center gap-4 text-center"
+              className="mt-10 flex flex-col items-center gap-4 text-center empty:hidden"
             >
               {tourState === 'done' && (
                 <p
@@ -472,7 +471,6 @@ export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
                   a los recursos completos dentro de la plataforma.
                 </p>
               )}
-              <WaitlistButton />
             </div>
 
             <div className="mt-10 border-t border-[#FBE9C0]/25 pt-6 text-center">

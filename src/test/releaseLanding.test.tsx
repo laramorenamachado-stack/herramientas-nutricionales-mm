@@ -215,11 +215,15 @@ describe('Release: Sobre Morena, FAQ, CTA final y pie', () => {
     expect(document.getElementById('politica-de-privacidad')).not.toBeNull();
   });
 
-  it('R18. El botón de acción aparece en el hero, la sección intermedia, después de las herramientas y el cierre', () => {
+  // Adaptado en V1.4.2 (§5): el botón queda solo en el hero y en la sección final; se quitan las repeticiones intermedias.
+  it('R18. El botón de acción aparece únicamente en el hero y en el cierre', () => {
     montar();
-    for (const id of ['inicio', 'problema-y-transformacion', 'vista-previa', 'lista-de-espera']) {
+    for (const id of ['inicio', 'lista-de-espera']) {
       const sec = document.getElementById(id)!;
       expect(within(sec).getAllByRole('link', { name: /Sumarme a la lista de espera/ }).length, id).toBeGreaterThan(0);
+    }
+    for (const id of ['problema-y-transformacion', 'packs', 'vista-previa', 'como-accedes']) {
+      expect(within(document.getElementById(id)!).queryByRole('link', { name: /Sumarme a la lista de espera/ }), id).toBeNull();
     }
   });
 
@@ -404,7 +408,8 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     expect(CONFIG.FORM_URL).not.toMatch(/\/edit|usp=/);
     montar();
     const botones = screen.getAllByRole('link', { name: /Sumarme a la lista de espera/ });
-    expect(botones.length).toBeGreaterThanOrEqual(4);
+    // Adaptado en V1.4.2: dos botones (hero y cierre).
+    expect(botones).toHaveLength(2);
     botones.forEach((b) => expect(b).toHaveAttribute('href', URL_OFICIAL));
     for (const f of ['src/App.tsx', 'src/components/ProblemaTransformacion.tsx', 'src/components/PreviewToolsSection.tsx', 'src/components/PacksSection.tsx']) {
       expect(fuente(f)).not.toMatch(/docs\.google\.com\/forms/);

@@ -4,6 +4,9 @@ import userEvent from '@testing-library/user-event';
 
 import App from '../App';
 import { CONFIG } from '../config';
+import fs from 'node:fs';
+import path from 'node:path';
+const fuente = (r: string) => fs.readFileSync(path.join(path.resolve(import.meta.dirname, '../..'), r), 'utf8');
 
 /* Release V1.4: Calendu, experiencias con herramientas y textos legales del documento «Modificaciones finales de la landing». */
 beforeEach(() => {
@@ -113,5 +116,51 @@ describe('Release V1.4.1', () => {
     const t = CONFIG.LEGAL_NOTICE.sections.flatMap((x) => x.bullets ?? []).find((b) => b.startsWith('Servicios de terceros'))!;
     expect(t).toMatch(/beneficio incluido en el Pack Integral dentro del modelo comercial simulado, con activación coordinada mediante contacto directo/);
     expect(t).not.toMatch(/precios|convenio/i);
+  });
+});
+
+describe('Release V1.4.2', () => {
+  it('Q1. Packs dentro de un contenedor visual con selector, tarjetas y franja común', () => {
+    render(<App />);
+    const c = screen.getByTestId('contenedor-packs');
+    expect(c.className).toMatch(/rounded-2xl[\s\S]*border/);
+    expect(c).toContainElement(screen.getByRole('tablist', { name: /Navegar entre packs/ }));
+    expect(c).toContainElement(document.getElementById('tarjetas-packs')!);
+    expect(c).toContainElement(screen.getByTestId('franja-comun'));
+    expect(c.querySelectorAll('article')).toHaveLength(3);
+  });
+
+  it('Q2. Causa raíz del desborde: el carrusel es el bloque contenedor de los textos ocultos y no reserva la altura del pack más largo', () => {
+    render(<App />);
+    const carrusel = document.getElementById('tarjetas-packs')!;
+    expect(carrusel.className).toMatch(/\brelative\b/);
+    expect(carrusel.className).toMatch(/overflow-x-auto/);
+    expect(carrusel.className).toMatch(/overflow-y-hidden/);
+    // La altura se ajusta a la tarjeta visible (en jsdom no hay medidas, por eso no se fija aquí)
+    expect(fuente('src/components/PacksSection.tsx')).toMatch(/setCarouselHeight\(activa\.offsetHeight \+ 20\)/);
+  });
+
+  it('Q3. Desafío y transformación: textos e iconos conservados, desafío en bordó y transformación en recuadro verde suave', () => {
+    render(<App />);
+    const items = screen.getAllByTestId('situacion');
+    expect(items).toHaveLength(3);
+    items.forEach((li) => {
+      expect(li.querySelector('svg')).not.toBeNull();
+      expect(li.textContent).toMatch(/El desafío/);
+      expect(li.textContent).toMatch(/La transformación/);
+      expect(li.querySelector('.bg-\\[\\#E6E8C8\\]')).not.toBeNull();
+    });
+    expect(items[0]).toHaveTextContent('Dedicar tiempo a preparar materiales para cada consulta.');
+    expect(items[2]).toHaveTextContent('Facilitá la educación alimentaria con recursos visuales e interactivos.');
+  });
+
+  it('Q4. El botón principal solo está en el hero y en el cierre; se conservan navegación, enlaces legales y formulario', () => {
+    render(<App />);
+    const botones = screen.getAllByRole('link', { name: /Sumarme a la lista de espera/ });
+    expect(botones).toHaveLength(2);
+    expect(document.getElementById('inicio')).toContainElement(botones[0]);
+    expect(document.getElementById('lista-de-espera')).toContainElement(botones[1]);
+    expect(screen.getAllByRole('link', { name: /Política de privacidad/ }).length).toBeGreaterThan(0);
+    expect(screen.getByRole('link', { name: /Mirá los cuatro pasos para acceder/ })).toBeInTheDocument();
   });
 });

@@ -82,12 +82,11 @@ describe('Release V1.3: cuestionario previo y recomendación personalizada', () 
     expect(document.querySelectorAll('#encontra-tu-pack')).toHaveLength(1);
     expect(screen.getAllByText('Encontrá tu pack')).toHaveLength(1);
     expect(quiz.compareDocumentPosition(tarjetasEl) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    // Nada comercial entre el cuestionario y las tarjetas, salvo los controles de pestañas del carrusel
-    const packs = document.getElementById('packs')!;
-    const hijos = [...packs.firstElementChild!.children];
-    const iQuiz = hijos.indexOf(quiz);
-    const iTarjetas = hijos.indexOf(tarjetasEl);
-    expect(iTarjetas - iQuiz).toBeLessThanOrEqual(2);
+    // V1.4.2: las tarjetas están dentro del contenedor de packs, que sigue al cuestionario
+    const hijos = [...document.getElementById('packs')!.firstElementChild!.children];
+    const contenedor = screen.getByTestId('contenedor-packs');
+    expect(contenedor).toContainElement(tarjetasEl);
+    expect(hijos.indexOf(contenedor) - hijos.indexOf(quiz)).toBeLessThanOrEqual(2);
     const omitir = within(quiz).getByRole('link', { name: 'Ver todos los packs' });
     expect(omitir).toHaveAttribute('href', '#tarjetas-packs');
     expect(omitir.className).toMatch(/text-\[16px\]/);
