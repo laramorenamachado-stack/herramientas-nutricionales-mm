@@ -1,0 +1,203 @@
+{
+  "entities": {
+    "Usuario": {
+      "title": "Usuario",
+      "description": "Socio profesional o consultante invitado habilitado manualmente para acceder a recursos nutricionales digitales.",
+      "type": "object",
+      "properties": {
+        "correo": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 120,
+          "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
+          "description": "Correo electrónico de Google en minúsculas."
+        },
+        "rol": {
+          "type": "string",
+          "enum": ["socio", "consultante"],
+          "description": "Rol del usuario dentro de la microapp."
+        },
+        "pack": {
+          "type": "string",
+          "enum": ["ninguno", "basico", "educativo", "integral"],
+          "description": "Pack mensual contratado por el socio (ninguno para consultantes o solo individuales)."
+        },
+        "recursosIndividuales": {
+          "type": "array",
+          "description": "Lista de títulos de recursos individuales contratados ($10.000/mes cada uno)."
+        },
+        "matricula": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 50,
+          "description": "Número de matrícula profesional (solo socios)."
+        },
+        "matriculaVerificada": {
+          "type": "boolean",
+          "description": "Indica si Morena verificó manualmente la matrícula profesional."
+        },
+        "pagadoHasta": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 10,
+          "pattern": "^(|[0-9]{4}-[0-9]{2}-[0-9]{2})$",
+          "description": "Fecha de vencimiento de membresía en formato YYYY-MM-DD (sin plazo de gracia)."
+        },
+        "pagadoHastaTs": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp de fin del día de vencimiento en horario de Argentina (UTC-3), o null para consultantes."
+        },
+        "estado": {
+          "type": "string",
+          "enum": ["activo", "baja"],
+          "description": "Estado actual del usuario."
+        },
+        "aceptaAvisos": {
+          "type": "string",
+          "enum": ["si", "no", "pendiente"],
+          "description": "Preferencia opcional de avisos de nuevos materiales por correo."
+        },
+        "aceptaAvisosFecha": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Fecha ISO en que respondió sobre avisos de nuevos materiales, o null."
+        },
+        "aceptoAvisoLegal": {
+          "type": "boolean",
+          "description": "Aceptación obligatoria del Aviso Legal en el primer ingreso."
+        },
+        "aceptoAvisoLegalFecha": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "Fecha ISO de aceptación del Aviso Legal, o null."
+        },
+        "socioEmail": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120,
+          "description": "Correo en minúsculas del socio que invitó al consultante (vacío para socios)."
+        },
+        "socioDocId": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 128,
+          "pattern": "^(|[a-zA-Z0-9_-]+)$",
+          "description": "Identificador del documento del socio que invitó al consultante."
+        },
+        "infografiasElegidas": {
+          "type": "array",
+          "description": "Títulos de infografías elegidas para el período (30 en Pack Educativo, 34 en Pack Integral)."
+        },
+        "periodoSeleccion": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 20,
+          "description": "Fecha pagadoHasta asociada a la elección mensual actual de infografías."
+        },
+        "creadoEn": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Marca temporal del servidor al crear el registro."
+        },
+        "actualizadoEn": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Marca temporal del servidor en la última modificación."
+        }
+      },
+      "required": [
+        "correo",
+        "rol",
+        "pack",
+        "recursosIndividuales",
+        "matricula",
+        "matriculaVerificada",
+        "pagadoHasta",
+        "pagadoHastaTs",
+        "estado",
+        "aceptaAvisos",
+        "aceptaAvisosFecha",
+        "aceptoAvisoLegal",
+        "aceptoAvisoLegalFecha",
+        "socioEmail",
+        "socioDocId",
+        "infografiasElegidas",
+        "periodoSeleccion",
+        "creadoEn",
+        "actualizadoEn"
+      ]
+    },
+    "Recurso": {
+      "title": "Recurso",
+      "description": "Recurso nutricional digital protegido (imagen WebP codificada en base64 menor a 700 KB).",
+      "type": "object",
+      "properties": {
+        "titulo": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140,
+          "description": "Título del recurso nutricional."
+        },
+        "pack": {
+          "type": "string",
+          "enum": ["ninguno", "basico", "educativo", "integral"],
+          "description": "Pack en el que se ofrece el recurso (o ninguno si es solo recurso individual)."
+        },
+        "recursoIndividual": {
+          "type": "boolean",
+          "description": "Indica si también se ofrece como recurso individual."
+        },
+        "imagenBase64": {
+          "type": "string",
+          "minLength": 30,
+          "maxLength": 716800,
+          "description": "Data URL WebP en base64 (documento total menor a 700 KB)."
+        },
+        "tamanoBytes": {
+          "type": "integer",
+          "description": "Peso estimado en bytes del archivo WebP en base64."
+        },
+        "creadoPor": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "UID de la administradora que cargó el recurso."
+        },
+        "creadoEn": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Marca temporal del servidor al crear el recurso."
+        },
+        "actualizadoEn": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Marca temporal del servidor al actualizar el recurso."
+        }
+      },
+      "required": [
+        "titulo",
+        "pack",
+        "recursoIndividual",
+        "imagenBase64",
+        "tamanoBytes",
+        "creadoPor",
+        "creadoEn",
+        "actualizadoEn"
+      ]
+    }
+  },
+  "firestore": {
+    "/usuarios/{userId}": {
+      "schema": { "$ref": "#/entities/Usuario" },
+      "description": "Registros de socios y consultantes habilitados por Morena o invitados por un socio activo. Indexado por emailToDocId(correo)."
+    },
+    "/recursos/{recursoId}": {
+      "schema": { "$ref": "#/entities/Recurso" },
+      "description": "Recursos nutricionales protegidos en WebP base64 (< 700 KB), legibles solo con sesión activa, Aviso Legal aceptado y membresía vigente."
+    }
+  }
+}

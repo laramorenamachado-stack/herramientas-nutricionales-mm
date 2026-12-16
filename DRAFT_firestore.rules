@@ -1,0 +1,373 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 1. Denegación por defecto global
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // 2. Primitivas globales
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isSignedInVerified() {
+      return isSignedIn()
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+
+    function emailToId(email) {
+      return email.lower()
+        .replace('@', '--at--')
+        .replace('\\.', '--dot--')
+        .replace('[^a-z0-9_-]', '_');
+    }
+
+    function isAdmin() {
+      return isSignedInVerified()
+        && request.auth.token.email.lower() == 'laramorenamachado@gmail.com';
+    }
+
+    function myUserDocPath() {
+      return /databases/$(database)/documents/usuarios/$(emailToId(request.auth.token.email));
+    }
+
+    function userDocPath(docId) {
+      return /databases/$(database)/documents/usuarios/$(docId);
+    }
+
+    function isSelfUsuario(userId) {
+      return isSignedInVerified()
+        && userId == emailToId(request.auth.token.email);
+    }
+
+    function isValidEmail(val) {
+      return val is string
+        && val.size() >= 3
+        && val.size() <= 120
+        && val == val.lower()
+        && val.matches('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$');
+    }
+
+    // 3. Blueprint de validación para Usuario
+    function isValidUsuario(data) {
+      return data.keys().hasAll([
+          'correo',
+          'rol',
+          'pack',
+          'recursosIndividuales',
+          'matricula',
+          'matriculaVerificada',
+          'pagadoHasta',
+          'pagadoHastaTs',
+          'estado',
+          'aceptaAvisos',
+          'aceptaAvisosFecha',
+          'aceptoAvisoLegal',
+          'aceptoAvisoLegalFecha',
+          'socioEmail',
+          'socioDocId',
+          'infografiasElegidas',
+          'periodoSeleccion',
+          'creadoEn',
+          'actualizadoEn'
+        ])
+        && data.keys().hasOnly([
+          'correo',
+          'rol',
+          'pack',
+          'recursosIndividuales',
+          'matricula',
+          'matriculaVerificada',
+          'pagadoHasta',
+          'pagadoHastaTs',
+          'estado',
+          'aceptaAvisos',
+          'aceptaAvisosFecha',
+          'aceptoAvisoLegal',
+          'aceptoAvisoLegalFecha',
+          'socioEmail',
+          'socioDocId',
+          'infografiasElegidas',
+          'periodoSeleccion',
+          'creadoEn',
+          'actualizadoEn'
+        ])
+        && isValidEmail(data.correo)
+        && data.rol in ['socio', 'consultante']
+        && data.pack in ['ninguno', 'basico', 'educativo', 'integral']
+        && data.recursosIndividuales is list
+        && data.recursosIndividuales.size() <= 62
+        && (data.recursosIndividuales.size() == 0 || (data.recursosIndividuales[0] is string && data.recursosIndividuales[0].size() >= 1 && data.recursosIndividuales[0].size() <= 140))
+        && data.matricula is string
+        && data.matricula.size() <= 50
+        && data.matriculaVerificada is bool
+        && data.pagadoHasta is string
+        && data.pagadoHasta.size() <= 10
+        && data.pagadoHasta.matches('^(|[0-9]{4}-[0-9]{2}-[0-9]{2})$')
+        && (data.pagadoHastaTs == null || data.pagadoHastaTs is timestamp)
+        && data.estado in ['activo', 'baja']
+        && data.aceptaAvisos in ['si', 'no', 'pendiente']
+        && (data.aceptaAvisosFecha == null || (data.aceptaAvisosFecha is string && data.aceptaAvisosFecha.size() <= 40))
+        && data.aceptoAvisoLegal is bool
+        && (data.aceptoAvisoLegalFecha == null || (data.aceptoAvisoLegalFecha is string && data.aceptoAvisoLegalFecha.size() <= 40))
+        && data.socioEmail is string
+        && data.socioEmail.size() <= 120
+        && data.socioDocId is string
+        && data.socioDocId.size() <= 128
+        && data.socioDocId.matches('^(|[a-zA-Z0-9_-]+)$')
+        && data.infografiasElegidas is list
+        && data.infografiasElegidas.size() <= 34
+        && (data.infografiasElegidas.size() == 0 || (data.infografiasElegidas[0] is string && data.infografiasElegidas[0].size() >= 1 && data.infografiasElegidas[0].size() <= 140))
+        && data.periodoSeleccion is string
+        && data.periodoSeleccion.size() <= 20
+        && data.creadoEn is timestamp
+        && data.actualizadoEn is timestamp;
+    }
+
+    // 4. Blueprint de validación para Recurso
+    function isValidRecurso(data) {
+      return data.keys().hasAll([
+          'titulo',
+          'pack',
+          'categoria',
+          'imagenBase64',
+          'tamanoBytes',
+          'creadoPor',
+          'creadoEn',
+          'actualizadoEn'
+        ])
+        && data.keys().hasOnly([
+          'titulo',
+          'pack',
+          'categoria',
+          'imagenBase64',
+          'tamanoBytes',
+          'creadoPor',
+          'creadoEn',
+          'actualizadoEn'
+        ])
+        && data.titulo is string
+        && data.titulo.size() >= 1
+        && data.titulo.size() <= 140
+        && data.pack in ['basico', 'educativo', 'integral']
+        && data.categoria is string
+        && data.categoria.size() >= 1
+        && data.categoria.size() <= 60
+        && data.imagenBase64 is string
+        && data.imagenBase64.size() >= 30
+        && data.imagenBase64.size() <= 716800
+        && data.imagenBase64.matches('^data:image/webp;base64,.*$')
+        && data.tamanoBytes is int
+        && data.tamanoBytes > 0
+        && data.tamanoBytes <= 716800
+        && data.creadoPor is string
+        && data.creadoPor.size() >= 1
+        && data.creadoPor.size() <= 128
+        && data.creadoEn is timestamp
+        && data.actualizadoEn is timestamp;
+    }
+
+    // 5. Lógica de vigencia y acceso relacional
+    function isDocActiveSocio(u) {
+      return u.rol == 'socio'
+        && u.estado == 'activo'
+        && u.pagadoHasta != ''
+        && u.pagadoHastaTs is timestamp
+        && request.time <= u.pagadoHastaTs;
+    }
+
+    function isActiveSocioCaller() {
+      return isSignedInVerified()
+        && exists(myUserDocPath())
+        && isDocActiveSocio(get(myUserDocPath()).data)
+        && get(myUserDocPath()).data.aceptoAvisoLegal == true;
+    }
+
+    function isConsultanteOfTargetSocio(targetSocioId) {
+      return isSignedInVerified()
+        && exists(myUserDocPath())
+        && get(myUserDocPath()).data.rol == 'consultante'
+        && get(myUserDocPath()).data.estado == 'activo'
+        && get(myUserDocPath()).data.socioDocId == targetSocioId;
+    }
+
+    function packAllowed(recursoPack, memberPack) {
+      return (recursoPack == 'basico' && memberPack in ['basico', 'educativo', 'integral'])
+        || (recursoPack == 'educativo' && memberPack in ['educativo', 'integral'])
+        || (recursoPack == 'integral' && memberPack == 'integral');
+    }
+
+    function canConsultanteAccessRecurso(me, socio, resData) {
+      return isDocActiveSocio(socio)
+        && (packAllowed(resData.pack, socio.pack) || resData.titulo in socio.recursosIndividuales);
+    }
+
+    function canMemberAccessRecurso(me, resData) {
+      return me.estado == 'activo'
+        && me.aceptoAvisoLegal == true
+        && (
+          (me.rol == 'socio'
+            && isDocActiveSocio(me)
+            && (packAllowed(resData.pack, me.pack) || resData.titulo in me.recursosIndividuales))
+          || (me.rol == 'consultante'
+            && me.socioDocId != ''
+            && exists(userDocPath(me.socioDocId))
+            && canConsultanteAccessRecurso(me, get(userDocPath(me.socioDocId)).data, resData))
+        );
+    }
+
+    // 6. Colección /usuarios/{userId}
+    match /usuarios/{userId} {
+      allow get: if isValidId(userId) && (
+        isAdmin()
+        || (isSelfUsuario(userId) && (resource == null || existing().correo == request.auth.token.email.lower()))
+        || (resource != null && isSignedInVerified() && existing().rol == 'consultante' && existing().socioEmail == request.auth.token.email.lower())
+        || (resource != null && isConsultanteOfTargetSocio(userId))
+      );
+
+      allow list: if isAdmin()
+        || (isSignedInVerified()
+          && resource.data.rol == 'consultante'
+          && resource.data.socioEmail == request.auth.token.email.lower());
+
+      allow create: if isSignedInVerified()
+        && isValidId(userId)
+        && isValidUsuario(incoming())
+        && userId == emailToId(incoming().correo)
+        && incoming().creadoEn == request.time
+        && incoming().actualizadoEn == request.time
+        && (
+          isAdmin()
+          || (
+            isActiveSocioCaller()
+            && incoming().rol == 'consultante'
+            && incoming().pack == 'ninguno'
+            && incoming().recursosIndividuales.size() == 0
+            && incoming().matricula == ''
+            && incoming().matriculaVerificada == false
+            && incoming().pagadoHasta == ''
+            && incoming().pagadoHastaTs == null
+            && incoming().estado == 'activo'
+            && incoming().aceptaAvisos == 'pendiente'
+            && incoming().aceptaAvisosFecha == null
+            && incoming().aceptoAvisoLegal == false
+            && incoming().aceptoAvisoLegalFecha == null
+            && incoming().socioEmail == request.auth.token.email.lower()
+            && incoming().socioDocId == emailToId(request.auth.token.email)
+            && incoming().infografiasElegidas.size() == 0
+            && incoming().periodoSeleccion == ''
+            && incoming().correo != request.auth.token.email.lower()
+            && incoming().correo != 'laramorenamachado@gmail.com'
+          )
+        );
+
+      allow update: if isSignedInVerified()
+        && isValidId(userId)
+        && isValidUsuario(incoming())
+        && incoming().creadoEn == existing().creadoEn
+        && incoming().actualizadoEn == request.time
+        && incoming().correo == existing().correo
+        && (
+          // Acción Admin: gestión manual completa de altas, verificaciones, fechas y bajas
+          isAdmin()
+          ||
+          // Acción Usuario (primer ingreso): aceptar Aviso Legal obligatorio y avisos opcionales
+          (isSelfUsuario(userId)
+            && existing().estado == 'activo'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'aceptoAvisoLegal',
+              'aceptoAvisoLegalFecha',
+              'aceptaAvisos',
+              'aceptaAvisosFecha',
+              'actualizadoEn'
+            ])
+            && incoming().aceptoAvisoLegal == true
+            && incoming().aceptoAvisoLegalFecha is string
+            && incoming().aceptoAvisoLegalFecha.size() >= 10
+            && incoming().aceptaAvisos in ['si', 'no'])
+          ||
+          // Acción Socio activo: elegir 30 (Educativo) o 34 (Integral) infografías una vez por período
+          (isSelfUsuario(userId)
+            && isDocActiveSocio(existing())
+            && existing().aceptoAvisoLegal == true
+            && existing().pack in ['educativo', 'integral']
+            && existing().periodoSeleccion != existing().pagadoHasta
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'infografiasElegidas',
+              'periodoSeleccion',
+              'actualizadoEn'
+            ])
+            && incoming().periodoSeleccion == existing().pagadoHasta
+            && (
+              (existing().pack == 'educativo' && incoming().infografiasElegidas.size() == 30)
+              || (existing().pack == 'integral' && incoming().infografiasElegidas.size() == 34)
+            ))
+          ||
+          // Acción Socio activo: dar de baja o reactivar a un consultante propio
+          (isActiveSocioCaller()
+            && existing().rol == 'consultante'
+            && existing().socioEmail == request.auth.token.email.lower()
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'estado',
+              'actualizadoEn'
+            ])
+            && incoming().estado in ['activo', 'baja'])
+        );
+
+      allow delete: if isValidId(userId)
+        && (
+          isAdmin()
+          || (isActiveSocioCaller()
+            && resource != null
+            && existing().rol == 'consultante'
+            && existing().socioEmail == request.auth.token.email.lower())
+        );
+    }
+
+    // 7. Colección /recursos/{recursoId}
+    match /recursos/{recursoId} {
+      allow get: if isValidId(recursoId) && (
+        isAdmin()
+        || (isSignedInVerified()
+          && exists(myUserDocPath())
+          && canMemberAccessRecurso(get(myUserDocPath()).data, existing()))
+      );
+
+      allow list: if isAdmin()
+        || (isSignedInVerified()
+          && exists(myUserDocPath())
+          && canMemberAccessRecurso(get(myUserDocPath()).data, resource.data));
+
+      allow create: if isAdmin()
+        && isValidId(recursoId)
+        && isValidRecurso(incoming())
+        && incoming().creadoPor == request.auth.uid
+        && incoming().creadoEn == request.time
+        && incoming().actualizadoEn == request.time;
+
+      allow update: if isAdmin()
+        && isValidId(recursoId)
+        && isValidRecurso(incoming())
+        && incoming().creadoPor == existing().creadoPor
+        && incoming().creadoEn == existing().creadoEn
+        && incoming().actualizadoEn == request.time;
+
+      allow delete: if isAdmin() && isValidId(recursoId);
+    }
+  }
+}

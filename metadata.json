@@ -1,0 +1,6 @@
+{
+  "name": "Lic. Morena Machado, Herramientas Nutricionales",
+  "description": "Lic. Morena Machado, Herramientas para Nutricionistas. Ahorrá tiempo en tus consultas con recursos digitales listos para usar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
