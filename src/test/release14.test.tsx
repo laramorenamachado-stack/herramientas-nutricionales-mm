@@ -100,3 +100,18 @@ describe('Release V1.4', () => {
     expect(CONFIG.BRAND.tagline).toBe('Hecho por y para nutricionistas');
   });
 });
+
+describe('Release V1.4.1', () => {
+  it('Z1. Cambios y devoluciones: sin cláusulas que prohíban devoluciones, todo por contacto directo y sin limitar derechos', () => {
+    const todo = JSON.stringify([CONFIG.FAQ_ITEMS, CONFIG.LEGAL_NOTICE, CONFIG.TERMS_OF_CONTRACT]);
+    expect(todo).not.toMatch(/no se admiten cambios|no hay devoluciones|ni devoluciones de dinero|artículo 1116/i);
+    expect(CONFIG.TERMS_OF_CONTRACT.bullets.join(' ')).toMatch(/contacto directo, sin limitar los derechos reconocidos legalmente al consumidor/);
+    expect(CONFIG.TERMS_OF_CONTRACT.bullets.join(' ')).toMatch(/BOTÓN DE ARREPENTIMIENTO/);
+  });
+
+  it('Z2. Calendu: beneficio incluido en el Pack Integral con activación por contacto directo y sin precios ni convenio', () => {
+    const t = CONFIG.LEGAL_NOTICE.sections.flatMap((x) => x.bullets ?? []).find((b) => b.startsWith('Servicios de terceros'))!;
+    expect(t).toMatch(/beneficio incluido en el Pack Integral dentro del modelo comercial simulado, con activación coordinada mediante contacto directo/);
+    expect(t).not.toMatch(/precios|convenio/i);
+  });
+});

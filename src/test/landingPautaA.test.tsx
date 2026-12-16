@@ -74,7 +74,9 @@ describe('Landing, Pauta A', () => {
     expect(preguntas).toEqual(expect.arrayContaining(['¿Puedo probar las herramientas antes de sumarme?', '¿Tengo que pagar un adicional por cada consultante?', '¿Qué pack me conviene?']));
     expect(preguntas.join(' ')).not.toMatch(/renovación automática/i);
     const devolucion = CONFIG.FAQ_ITEMS.find((i) => /devoluci/i.test(i.question));
-    expect(devolucion?.answer).toMatch(/no hay devoluciones, salvo una falla técnica/);
+    // Adaptado en V1.4.1: prevalece la política de cambios y devoluciones por contacto directo.
+    expect(devolucion?.answer).toMatch(/devolución[\s\S]*contacto directo/);
+    expect(devolucion?.answer).not.toMatch(/no hay devoluciones/);
   });
 
   it('A7. Identificación profesional visible: nombre, profesión y matrícula en la sección «Sobre Morena»', () => {

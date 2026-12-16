@@ -1256,7 +1256,7 @@ export const CONFIG = {
       group: 'Devoluciones y facturación',
       question: '¿Hay devolución o factura?',
       answer:
-        'Una vez habilitado tu acceso no hay devoluciones, salvo una falla técnica que impida el acceso y no se resuelva en 48 horas hábiles. Se emite Factura C al correo registrado. Las condiciones completas están en Condiciones de contratación. Para reclamos: Defensa del Consumidor, https://autogestion.produccion.gob.ar/consumidores El Sitio tiene botón de arrepentimiento, en el pie de la página.',
+        'Las solicitudes de devolución o los inconvenientes con el acceso y el funcionamiento de las herramientas se gestionan mediante contacto directo, sin limitar los derechos que la ley reconoce a los consumidores. Se emite Factura C al correo registrado. Las condiciones completas están en Condiciones de contratación. Para reclamos: Defensa del Consumidor, https://autogestion.produccion.gob.ar/consumidores El Sitio tiene botón de arrepentimiento, en el pie de la página.',
     },
   ],
 
@@ -1281,7 +1281,7 @@ export const CONFIG = {
           'No constituyen consulta ni tratamiento: El acceso a los Materiales no constituye una consulta nutricional ni reemplaza la evaluación, el diagnóstico, la prescripción dietoterápica o el seguimiento individualizado de un Licenciado en Nutrición o de un médico habilitado.',
           'Responsabilidad del profesional: Los Materiales son una herramienta de apoyo. El profesional que los usa en su consulta decide cuáles elegir, los adecúa a cada persona y es responsable de la atención que brinda.',
           'Particularidades individuales: Los contenidos generales no se adecuan a todas las personas, por ejemplo con patologías previas, alergias, intolerancias o requerimientos clínicos específicos. Ante cualquier duda sobre su salud, consulte siempre de manera presencial o virtual con un profesional matriculado.',
-          'Servicios de terceros: El Pack Integral incluye acceso a Calendu, un servicio de terceros. Sus condiciones, sus precios y el tratamiento de los datos que cargues allí son los de Calendu. La titular no accede ni administra esos datos.',
+          'Servicios de terceros: El acceso a Calendu se contempla como beneficio incluido en el Pack Integral dentro del modelo comercial simulado, con activación coordinada mediante contacto directo. Calendu es una aplicación externa: el tratamiento de los datos que cargues allí corresponde a Calendu y la titular no accede ni administra esos datos.',
         ],
       },
       {
@@ -1360,7 +1360,7 @@ export const CONFIG = {
       'Pago: por transferencia bancaria, fuera del Sitio. Después de verificar la matrícula y la transferencia, la titular da el alta.',
       'Vencimiento: el acceso termina en la fecha de pagado hasta, sin plazo de gracia.',
       'Baja: No hay renovación automática. Para dejar de contratar alcanza con no pagar el mes siguiente. El acceso rige hasta la fecha de pagado hasta.',
-      'Política de reembolsos y derecho de arrepentimiento: Debido a la naturaleza digital de los recursos ofrecidos en este Sitio, y conforme al artículo 1116 inciso b) del Código Civil y Comercial de la Nación, una vez que el usuario realiza el pago y se habilita su acceso, no se admiten cambios, cancelaciones ni devoluciones de dinero. El usuario acepta expresamente esta condición antes de pagar. Solo se realiza el reintegro si existe una falla técnica comprobable imputable al Sitio que impide el acceso al recurso contratado y no se resuelve en un plazo de 48 horas hábiles. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio.',
+      'Cambios, devoluciones y derecho de arrepentimiento: Los cambios de pack podrán solicitarse mediante los canales de contacto disponibles. Las solicitudes de devolución o los inconvenientes relacionados con el acceso y funcionamiento de las herramientas serán gestionados mediante contacto directo, sin limitar los derechos reconocidos legalmente al consumidor. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio.',
       'Precios, medios de pago y facturación: Todos los precios publicados en el Sitio están expresados en pesos argentinos (ARS) e incluyen los impuestos aplicables. Se pagan por mes, por transferencia bancaria, fuera del Sitio. Una vez acreditado el pago, se emite el comprobante fiscal electrónico (Factura C) conforme a la normativa de ARCA, y se envía al correo electrónico registrado por el usuario.',
       'Reclamos: Para reclamos, ingresá a https://autogestion.produccion.gob.ar/consumidores.',
     ],
