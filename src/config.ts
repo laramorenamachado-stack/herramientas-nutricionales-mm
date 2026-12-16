@@ -1037,6 +1037,26 @@ export const CONFIG = {
 
   FAQ_ITEMS: [
     {
+      question: '¿Puedo probar las herramientas antes de pagar?',
+      answer:
+        'Sí. En la sección «Probá dos herramientas antes de sumarte» podés usar la Lista de compras digital y el Registro de síntomas dentro de esta misma página, sin crear una cuenta.',
+    },
+    {
+      question: '¿Tengo que pagar por cada consultante?',
+      answer:
+        'No. Pagás solo vos la membresía y tus consultantes usan las herramientas sin costo adicional, sin tope de consultantes.',
+    },
+    {
+      question: '¿Hay permanencia o renovación automática?',
+      answer:
+        'No. Cada mes se paga por separado y, para dejar de contratar, alcanza con no pagar el mes siguiente.',
+    },
+    {
+      question: '¿Para quién es? ¿Tengo que ser nutricionista?',
+      answer:
+        'Está pensado para nutricionistas y otros profesionales de la salud. Antes de habilitar tu acceso, Morena verifica tu matrícula.',
+    },
+    {
       question: '¿Puedo imprimir o descargar los recursos?',
       answer: 'No. Viven dentro de la microapp.',
     },
@@ -1046,7 +1066,7 @@ export const CONFIG = {
     },
     {
       question: '¿Alguien ve lo que escribo o elijo en las herramientas?',
-      answer: 'No. Se guarda solo en tu dispositivo.',
+      answer: 'No. Se guarda solo en tu navegador y no se envía a ningún servidor.',
     },
     {
       question: '¿Qué pasa si me doy de baja?',
