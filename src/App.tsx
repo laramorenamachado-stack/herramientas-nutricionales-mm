@@ -27,6 +27,8 @@ import {
 import { UsuarioDoc } from './types/app';
 import { Header, SectionAnchor } from './components/Header';
 import { HeroCardScene } from './components/HeroCardScene';
+import { AvisoFormulario } from './components/AvisoFormulario';
+import { ProblemaTransformacion } from './components/ProblemaTransformacion';
 import { WaitlistButton } from './components/WaitlistButton';
 import { PacksSection } from './components/PacksSection';
 import { PreviewToolsSection } from './components/PreviewToolsSection';
@@ -517,14 +519,14 @@ export default function App() {
                   className="hero-stagger-1 font-display text-[28px] font-bold leading-[1.16] text-[#F8F4E4] sm:text-[34px] md:text-[40px]"
                   style={{ textWrap: 'balance' }}
                 >
-                  Herramientas nutricionales hechas por y para nutricionistas
+                  Nutricionista, llevá a tu consulta recursos de educación alimentaria listos para usar, sin armarlos desde cero
                 </h1>
 
                 <p className="hero-stagger-2 mx-auto mt-3 max-w-2xl text-[17px] leading-[1.55] text-[#F8F4E4] sm:mt-5 sm:text-[19px] lg:mx-0">
-                  Soy Morena Machado, licenciada en Nutrición (UCEL, egreso
-                  2026), de Rosario, Santa Fe. Mi objetivo es potenciar tu
-                  práctica profesional con recursos digitales listos para usar
-                  en consulta, desde $40.000 por mes.
+                  Membresía mensual online con recursos digitales para explicar
+                  alimentación y patologías en consulta, desde $40.000 por mes,
+                  sin renovación automática. Soy Morena Machado, licenciada en
+                  Nutrición (UCEL, egreso 2026), de Rosario, Santa Fe.
                 </p>
 
                 <div className="hero-stagger-3 mt-5 flex flex-col items-center gap-3 sm:mt-7 lg:items-start">
@@ -538,9 +540,10 @@ export default function App() {
                     </a>
                   </div>
 
-                  <p className="text-[16px] text-[#E6E8C8]">
-                    Rosario, Santa Fe, Argentina
-                  </p>
+                  <AvisoFormulario
+                    onOpenLegal={openLegalPage}
+                    className="max-w-md text-center text-[#E6E8C8] lg:text-left"
+                  />
                 </div>
               </div>
 
@@ -561,6 +564,9 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        {/* 1b. PROBLEMA Y TRANSFORMACIÓN */}
+        <ProblemaTransformacion />
 
         {/* 2. PACKS (6 partes en orden) */}
         <PacksSection />
@@ -719,6 +725,10 @@ export default function App() {
               <div className="mt-7 flex justify-center">
                 <WaitlistButton />
               </div>
+              <AvisoFormulario
+                onOpenLegal={openLegalPage}
+                className="mx-auto mt-4 max-w-xl text-[#4A5A4E]"
+              />
 
               <p className="mx-auto mt-6 max-w-2xl text-[17px] leading-[1.6] text-[#4A5A4E]">
                 Después de sumarte a la lista de espera, Morena verifica tu
