@@ -59,6 +59,12 @@ function renderPackItemText(text: string): React.ReactNode {
   });
 }
 
+/** Ejemplos representativos: se toman de los recursos que ya figuran en CONFIG.PACKS (se descartan los que no existan). */
+const EJEMPLOS_RECURSOS: Record<string, string[]> = {
+  basico: ['Guías alimentarias', 'Plato Harvard', 'Escala de Bristol'],
+  educativo: ['Fuentes de Hierro', 'Celiaquía y Premezclas sin TACC', 'Diabetes'],
+};
+
 export const PacksSection: React.FC = () => {
   const carouselRef = useRef<HTMLDivElement | null>(null);
   const ladderRef = useRef<HTMLDivElement | null>(null);
@@ -76,6 +82,7 @@ export const PacksSection: React.FC = () => {
   const quizRef = useRef<HTMLDivElement | null>(null);
   // Altura del carrusel móvil: sigue a la tarjeta visible y no reserva la del pack más largo
   const [calenduAbierto, setCalenduAbierto] = useState(false);
+  const [recursosAbiertos, setRecursosAbiertos] = useState<Record<string, boolean>>({});
   const [carouselHeight, setCarouselHeight] = useState<number | undefined>(undefined);
 
   // b/c) Carrusel móvil
@@ -520,7 +527,7 @@ export const PacksSection: React.FC = () => {
           ref={carouselRef}
           style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className={`no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] ${calenduAbierto ? 'lg:items-start' : 'lg:items-stretch'} lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
+          className={`no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-stretch lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
         >
           {CONFIG.PACKS.map((pack) => {
             const isRecommended = recommendedId === pack.id;
@@ -535,7 +542,7 @@ export const PacksSection: React.FC = () => {
                 aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
                 data-recomendado={isRecommended ? 'true' : undefined}
                 onClick={() => openPackInLadder(pack.id)}
-                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id !== 'integral' && calenduAbierto ? 'lg:row-span-4' : 'lg:row-span-5'} lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left lg:row-span-5 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
                   isRecommended
                     ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
                     : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
@@ -656,6 +663,43 @@ export const PacksSection: React.FC = () => {
                     </div>
                   </div>
                 )}
+                {/* 8. Recursos incluidos (Básico y Educativo): bloque compacto con ejemplos y desplegable, alineado con el de Calendu */}
+                {pack.id !== 'integral' && (() => {
+                  const lista = pack.items ?? pack.itemGroups?.flatMap((g) => g.items) ?? [];
+                  const ejemplos = (EJEMPLOS_RECURSOS[pack.id] ?? []).filter((n) => lista.includes(n));
+                  const abierto = !!recursosAbiertos[pack.id];
+                  return (
+                    <div
+                      data-testid="bloque-recursos"
+                      className="mt-4 hidden rounded-xl border border-[#1F4036]/25 bg-white/60 p-3.5 lg:block"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <p className="text-[12px] font-bold uppercase tracking-wider text-[#1F4036]">Recursos incluidos</p>
+                      <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
+                        {ejemplos.map((n) => (
+                          <li key={n}>{n}</li>
+                        ))}
+                      </ul>
+                      <button
+                        type="button"
+                        aria-expanded={abierto}
+                        aria-controls={`recursos-detalle-${pack.id}`}
+                        onClick={() => setRecursosAbiertos((v) => ({ ...v, [pack.id]: !v[pack.id] }))}
+                        className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                      >
+                        {abierto ? 'Ver menos' : 'Ver más'}
+                        <ChevronDown className={`h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none ${abierto ? 'rotate-180' : ''}`} aria-hidden="true" />
+                      </button>
+                      {abierto && (
+                        <ul id={`recursos-detalle-${pack.id}`} className="mt-1 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
+                          {lista.filter((n) => !ejemplos.includes(n)).map((n) => (
+                            <li key={n}>{n}</li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  );
+                })()}
               </article>
             );
           })}

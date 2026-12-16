@@ -573,8 +573,8 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     const tarjetas = [...document.querySelectorAll('#packs article')].filter((a) => /Pack (Básico|Educativo|Integral)/.test(a.querySelector('h3')?.textContent ?? ''));
     tarjetas.forEach((t) => {
       expect(t.getAttribute('role')).toBeNull();
-      // El Integral suma una quinta fila con el bloque exclusivo de Calendu
-      expect(t.children).toHaveLength(/Integral/.test(t.querySelector('h3')!.textContent!) ? 5 : 4);
+      // Adaptado en V1.4.6: las tres tarjetas tienen una quinta fila (Calendu en el Integral, «Recursos incluidos» en Básico y Educativo)
+      expect(t.children).toHaveLength(5);
       expect(t.children[2].textContent).toMatch(/por mes[\s\S]*recursos digitales/);
     });
   });

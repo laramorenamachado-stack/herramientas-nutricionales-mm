@@ -171,3 +171,25 @@ describe('Release V1.4.2', () => {
     expect(screen.getByRole('link', { name: /Mirá los cuatro pasos para acceder/ })).toBeInTheDocument();
   });
 });
+
+describe('Release V1.4.6', () => {
+  it('R1. Básico y Educativo tienen «Recursos incluidos» con ejemplos existentes y desplegable; Calendu queda solo en el Integral', async () => {
+    render(<App />);
+    const bloques = screen.getAllByTestId('bloque-recursos');
+    expect(bloques).toHaveLength(2);
+    const listas = [CONFIG.PACKS[0].items!, CONFIG.PACKS[1].itemGroups!.flatMap((g) => g.items)];
+    const user = userEvent.setup();
+    for (const [i, b] of bloques.entries()) {
+      expect(b).toHaveTextContent('Recursos incluidos');
+      const ejemplos = within(b).getAllByRole('listitem').map((l) => l.textContent!);
+      expect(ejemplos).toHaveLength(3);
+      ejemplos.forEach((e) => expect(listas[i]).toContain(e));
+      await user.click(within(b).getByRole('button', { name: /Ver más/ }));
+      const todos = within(b).getAllByRole('listitem').map((l) => l.textContent);
+      expect(todos.sort()).toEqual([...listas[i]].sort());
+      await user.click(within(b).getByRole('button', { name: /Ver menos/ }));
+      expect(within(b).getAllByRole('listitem')).toHaveLength(3);
+    }
+    expect(screen.getAllByTestId('bloque-calendu')).toHaveLength(1);
+  });
+});
