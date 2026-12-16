@@ -1,5 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDown, Check, ChevronDown, RotateCcw } from 'lucide-react';
+import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw } from 'lucide-react';
+import { ComparacionEconomica } from './ComparacionEconomica';
+import { mensajeRecomendacion, recomendarPack } from '../utils/comparacionPacks';
 import {
   CONFIG,
   PackConfig,
@@ -184,6 +186,23 @@ export const PacksSection: React.FC = () => {
     );
   }, [quizAnswers]);
 
+  // Explicación del resultado: qué respuestas apuntan al pack sugerido, o si hubo empate
+  const quizScores = quizAnswers.reduce<Record<PackId, number>>(
+    (acc, p) => ({ ...acc, [p]: acc[p] + 1 }),
+    { basico: 0, educativo: 0, integral: 0 }
+  );
+  const quizTopScore = Math.max(...Object.values(quizScores));
+  const quizTie =
+    (['basico', 'educativo', 'integral'] as PackId[]).filter(
+      (id) => quizScores[id] === quizTopScore
+    ).length > 1;
+  const quizMatches = CONFIG.QUIZ_QUESTIONS.flatMap((q, i) => {
+    const opt = q.options.find(
+      (o) => o.packId === quizAnswers[i] && o.packId === recommendedPack.id
+    );
+    return opt ? [opt.label] : [];
+  });
+
   // e) Armá tu combinación (50 recursos)
   const toggleResource = (id: string) => {
     setSelectedResourceIds((prev) =>
@@ -214,26 +233,12 @@ export const PacksSection: React.FC = () => {
     integralPack.price / CONFIG.INDIVIDUAL_RESOURCE_PRICE
   ); // 16
 
-  const thresholdMessage = useMemo(() => {
-    if (selectedCount >= integralThreshold) {
-      return `Con ${integralThreshold} pagás lo mismo que el ${integralPack.name}, que trae ${integralPack.resourcesCount}.`;
-    }
-    if (selectedCount >= educativoThreshold) {
-      return `Con ${educativoThreshold} pagás lo mismo que el ${educativoPack.name}, que trae ${educativoPack.resourcesCount}.`;
-    }
-    if (selectedCount >= basicoThreshold) {
-      return `Con ${basicoThreshold} pagás lo mismo que el ${basicoPack.name}, que trae ${basicoPack.resourcesCount}.`;
-    }
-    return null;
-  }, [
-    selectedCount,
-    basicoThreshold,
-    educativoThreshold,
-    integralThreshold,
-    basicoPack,
-    educativoPack,
-    integralPack,
-  ]);
+  // Recomienda el pack más barato que incluye todo lo elegido y no cuesta más que comprarlo por separado
+  const recomendacion = useMemo(
+    () => recomendarPack(selectedResourceIds),
+    [selectedResourceIds]
+  );
+  const thresholdMessage = mensajeRecomendacion(recomendacion);
 
   const comboBarPct = Math.min(
     100,
@@ -267,100 +272,6 @@ export const PacksSection: React.FC = () => {
             Cada pack se paga por mes. Los recursos son digitales, se ven dentro
             de la microapp con la cuenta del usuario y no se descargan.
           </p>
-        </div>
-
-        {/* a) Mini cuestionario Encontrá tu pack */}
-        <div className="mt-10 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="text-[17px] font-bold text-[#5F6B31]">
-              Encontrá tu pack
-            </p>
-            <p className="mt-1 text-[17px] text-[#4A5A4E]">
-              Tus respuestas no se guardan ni se envían.
-            </p>
-
-            <div
-              className="mt-4 flex items-center justify-center gap-3"
-              aria-label={`Paso ${Math.min(
-                quizStep + 1,
-                CONFIG.QUIZ_QUESTIONS.length
-              )} de ${CONFIG.QUIZ_QUESTIONS.length}`}
-            >
-              {CONFIG.QUIZ_QUESTIONS.map((q, idx) => {
-                const isCurrent = !isQuizResult && quizStep === idx;
-                const isCompleted = isQuizResult || quizStep > idx;
-                return (
-                  <span
-                    key={q.id}
-                    className={`block h-3.5 w-3.5 rounded-full transition-colors ${
-                      isCurrent
-                        ? 'bg-[#932741] ring-2 ring-[#FBE9C0]'
-                        : isCompleted
-                        ? 'bg-[#1F4036]'
-                        : 'border-2 border-[#1F4036]/40 bg-[#F8F4E4]'
-                    }`}
-                  />
-                );
-              })}
-            </div>
-          </div>
-
-          {!isQuizResult && currentQuestion ? (
-            <div key={currentQuestion.id} className="panel-slide mt-6">
-              <h3 className="text-center font-display text-[24px] font-bold text-[#1F4036]">
-                {currentQuestion.question}
-              </h3>
-
-              <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
-                {currentQuestion.options.map((opt) => (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    onClick={() => handleQuizAnswer(opt.packId)}
-                    className="flex min-h-[88px] flex-col justify-center rounded-xl border-2 border-[#1F4036]/25 bg-[#F8F4E4] p-5 text-left transition-colors duration-200 hover:border-[#1F4036] hover:bg-[#FBE9C0]/60 active:scale-[0.99]"
-                  >
-                    <span className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
-                      {opt.label}
-                    </span>
-                  </button>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <div className="panel-slide mx-auto mt-6 max-w-xl rounded-2xl border-2 border-[#1F4036] bg-[#F8F4E4] p-6 text-center shadow-sm">
-              <p className="text-[17px] font-bold text-[#5F6B31]">
-                Pack sugerido según tus respuestas
-              </p>
-              <h3 className="mt-1 font-display text-[26px] font-bold text-[#1F4036]">
-                {recommendedPack.name}
-              </h3>
-              <p className="mt-2 text-[17px] text-[#4A5A4E]">
-                {recommendedPack.bajada}
-              </p>
-              <p className="mt-3 text-[22px] font-bold tabular-nums text-[#1A2B26]">
-                {formatArsPrice(recommendedPack.price)}
-              </p>
-
-              <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
-                <button
-                  type="button"
-                  onClick={() => openPackInLadder(recommendedPack.id)}
-                  className="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-[#1F4036] px-6 py-2.5 text-[17px] font-bold text-[#F8F4E4] transition-colors hover:bg-[#1A2B26]"
-                >
-                  Ver este pack
-                </button>
-
-                <button
-                  type="button"
-                  onClick={resetQuiz}
-                  className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
-                >
-                  <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span>Volver a empezar</span>
-                </button>
-              </div>
-            </div>
-          )}
         </div>
 
         {/* Controles táctiles para carrusel móvil */}
@@ -439,6 +350,11 @@ export const PacksSection: React.FC = () => {
                   )}
                 </div>
 
+                {isMiddle && (
+                  <p className="mb-2 inline-flex w-fit items-center rounded-full bg-[#932741] px-3 py-1 text-[14px] font-bold text-white">
+                    Opción recomendada para ampliar tus recursos educativos
+                  </p>
+                )}
                 <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
                   {pack.name}
                 </h3>
@@ -446,6 +362,11 @@ export const PacksSection: React.FC = () => {
                 <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
                   {pack.bajada}
                 </p>
+                {pack.orientadoA && (
+                  <p className="mt-2 text-[15px] leading-[1.5] text-[#4A5A4E]">
+                    {pack.orientadoA}
+                  </p>
+                )}
 
                 <p className="mt-4 text-[22px] font-bold tabular-nums text-[#1A2B26]">
                   {formatArsPrice(pack.price)}
@@ -466,6 +387,141 @@ export const PacksSection: React.FC = () => {
               </article>
             );
           })}
+        </div>
+
+        {/* a) Mini cuestionario Encontrá tu pack */}
+        <div id="encontra-tu-pack" className="mt-14 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-[17px] font-bold text-[#5F6B31]">
+              Encontrá tu pack
+            </p>
+            <p className="mt-1 text-[17px] text-[#4A5A4E]">
+              Tus respuestas no se guardan ni se envían.
+            </p>
+
+            <div
+              className="mt-4 flex items-center justify-center gap-3"
+              aria-label={`Paso ${Math.min(
+                quizStep + 1,
+                CONFIG.QUIZ_QUESTIONS.length
+              )} de ${CONFIG.QUIZ_QUESTIONS.length}`}
+            >
+              {CONFIG.QUIZ_QUESTIONS.map((q, idx) => {
+                const isCurrent = !isQuizResult && quizStep === idx;
+                const isCompleted = isQuizResult || quizStep > idx;
+                return (
+                  <span
+                    key={q.id}
+                    className={`block h-3.5 w-3.5 rounded-full transition-colors ${
+                      isCurrent
+                        ? 'bg-[#932741] ring-2 ring-[#FBE9C0]'
+                        : isCompleted
+                        ? 'bg-[#1F4036]'
+                        : 'border-2 border-[#1F4036]/40 bg-[#F8F4E4]'
+                    }`}
+                  />
+                );
+              })}
+            </div>
+          </div>
+
+          {!isQuizResult && currentQuestion ? (
+            <div key={currentQuestion.id} className="panel-slide mt-6">
+              <h3 className="text-center font-display text-[24px] font-bold text-[#1F4036]">
+                {currentQuestion.question}
+              </h3>
+
+              <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+                {currentQuestion.options.map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => handleQuizAnswer(opt.packId)}
+                    className="flex min-h-[88px] flex-col justify-center rounded-xl border-2 border-[#1F4036]/25 bg-[#F8F4E4] p-5 text-left transition-colors duration-200 hover:border-[#1F4036] hover:bg-[#FBE9C0]/60 active:scale-[0.99]"
+                  >
+                    <span className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
+                      {opt.label}
+                    </span>
+                  </button>
+                ))}
+              </div>
+
+              {quizStep > 0 && (
+                <div className="mt-4 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setQuizStep(quizStep - 1)}
+                    className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                  >
+                    <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <span>Volver a la pregunta anterior</span>
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="panel-slide mx-auto mt-6 max-w-xl rounded-2xl border-2 border-[#1F4036] bg-[#F8F4E4] p-6 text-center shadow-sm">
+              <p className="text-[17px] font-bold text-[#5F6B31]">
+                Pack sugerido según tus respuestas
+              </p>
+              <h3 className="mt-1 font-display text-[26px] font-bold text-[#1F4036]">
+                {recommendedPack.name}
+              </h3>
+              <p className="mt-2 text-[17px] text-[#4A5A4E]">
+                {recommendedPack.bajada}
+              </p>
+              <p className="mt-3 text-[22px] font-bold tabular-nums text-[#1A2B26]">
+                {formatArsPrice(recommendedPack.price)}
+              </p>
+
+              <div className="mt-4 text-left" data-testid="explicacion-quiz">
+                <p className="text-[17px] font-bold text-[#1F4036]">
+                  Por qué te lo sugerimos
+                </p>
+                {quizTie ? (
+                  <p className="mt-1 text-[17px] leading-[1.55] text-[#4A5A4E]">
+                    Tus respuestas se reparten entre packs distintos. Te
+                    sugerimos el {recommendedPack.name}, que incluye todo el Pack
+                    Básico.
+                  </p>
+                ) : (
+                  <ul className="mt-1 list-disc space-y-1 pl-5 text-[17px] leading-[1.55] text-[#4A5A4E]">
+                    {quizMatches.map((m) => (
+                      <li key={m}>{m}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+
+              <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
+                <button
+                  type="button"
+                  onClick={() => openPackInLadder(recommendedPack.id)}
+                  className="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-[#1F4036] px-6 py-2.5 text-[17px] font-bold text-[#F8F4E4] transition-colors hover:bg-[#1A2B26]"
+                >
+                  Ver este pack
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setQuizStep(CONFIG.QUIZ_QUESTIONS.length - 1)}
+                  className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                >
+                  <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>Cambiar la última respuesta</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={resetQuiz}
+                  className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                >
+                  <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>Volver a empezar</span>
+                </button>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* d) Escalera de packs + Panel de detalle + Tabla comparativa */}
@@ -620,6 +676,12 @@ export const PacksSection: React.FC = () => {
             <p className="mt-4 text-[17px] font-bold text-[#1F4036]">
               Recursos: {activeLadderPack.resourcesLabel}
             </p>
+
+            {activeLadderPack.orientadoA && (
+              <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
+                {activeLadderPack.orientadoA}
+              </p>
+            )}
 
             <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
               {activeLadderPack.description}
@@ -826,6 +888,9 @@ export const PacksSection: React.FC = () => {
           </div>
         </div>
 
+        {/* d2) Comparación económica interactiva, sobre una escala común */}
+        <ComparacionEconomica />
+
         {/* e) Bloque Armá tu combinación (50 recursos, fondo oliva claro, sin botón propio) */}
         <div className="mt-12">
           <p className="mb-3 text-[17px] font-bold text-[#1F4036]">
@@ -906,14 +971,25 @@ export const PacksSection: React.FC = () => {
                   </div>
                 </div>
 
-                {thresholdMessage && (
-                  <p
-                    role="status"
-                    className="mt-3 rounded-md border border-[#932741] bg-[#FBE9C0] px-3 py-2 text-[17px] font-bold leading-[1.5] text-[#1A2B26]"
-                  >
-                    {thresholdMessage}
-                  </p>
-                )}
+                <div role="status" aria-live="polite" data-testid="recomendacion-economica">
+                  {thresholdMessage && (
+                    <div className="mt-3 rounded-md border border-[#932741] bg-[#FBE9C0] px-3 py-2">
+                      <p className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
+                        {thresholdMessage}
+                      </p>
+                      {recomendacion.tipo === 'pack' && (
+                        <button
+                          type="button"
+                          onClick={() => openPackInLadder(recomendacion.packId)}
+                          className="mt-2 inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                        >
+                          <span>Ver el {recomendacion.nombre}</span>
+                          <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
 
                 {selectedCount > 0 && (
                   <button

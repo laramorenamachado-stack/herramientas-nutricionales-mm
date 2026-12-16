@@ -105,6 +105,25 @@ const TourBalloon: React.FC<TourBalloonProps> = ({
     </div>
   );
 };
+/*
+ * Descripción compacta de cada herramienta. Las dos están incluidas desde el Pack Básico (ver CONFIG.PACKS).
+ * El catálogo de la Lista de compras V7 tiene 71 preparaciones.
+ */
+const DESCRIPCIONES: Record<'compras' | 'sintomas', { descripcion: string; destacados: string[]; identificacion: string }> = {
+  compras: {
+    descripcion:
+      'Transformá las preparaciones elegidas en una lista de compras personalizada y facilitá la organización alimentaria.',
+    destacados: ['71 preparaciones', 'Filtros alimentarios', 'Personalización de ingredientes', 'Lista automática de compras'],
+    identificacion: 'Incluida desde el Pack Básico',
+  },
+  sintomas: {
+    descripcion:
+      'Organizá los registros alimentarios, los síntomas y las deposiciones para facilitar su revisión durante la consulta.',
+    destacados: ['Síntomas personalizados', 'Escala de Bristol interactiva', 'Gráficos de evolución', 'Resumen imprimible'],
+    identificacion: 'Incluido desde el Pack Básico',
+  },
+};
+
 export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
   userScopeId,
   embeddedMode = false,
@@ -195,6 +214,10 @@ export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
             Probá dos herramientas antes de sumarte
           </h2>
           <p className="mt-3 text-[17px] leading-[1.6] text-[#FBE9C0]">
+            Explorá cómo funcionan nuestras herramientas digitales y descubrí
+            cómo podrían integrarse a tu práctica profesional.
+          </p>
+          <p className="mt-2 text-[15px] leading-[1.55] text-[#E6E8C8]">
             Estas vistas previas funcionan dentro de la página y guardan lo que
             hacés en tu propio dispositivo.
           </p>
@@ -277,6 +300,28 @@ export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
         </div>
 
         {/* Panel activo */}
+        <div
+          className="mx-auto mt-6 max-w-3xl rounded-xl border border-[#FBE9C0]/30 bg-[#1F4036] p-4 text-left"
+          data-testid="descripcion-herramienta"
+        >
+          <p className="text-[17px] leading-[1.55] text-[#F8F4E4]">
+            {DESCRIPCIONES[activeTool].descripcion}
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-2" aria-label="Qué incluye la herramienta">
+            {DESCRIPCIONES[activeTool].destacados.map((d) => (
+              <li
+                key={d}
+                className="rounded-full border border-[#FBE9C0]/50 px-3 py-1 text-[15px] font-bold text-[#FBE9C0]"
+              >
+                {d}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-[15px] font-bold text-[#F1B85F]">
+            {DESCRIPCIONES[activeTool].identificacion}
+          </p>
+        </div>
+
         <div className="mt-6">
           {activeTool === 'compras' ? (
             <div

@@ -18,21 +18,26 @@ const fuente = (ruta: string) => fs.readFileSync(path.join(RAIZ, ruta), 'utf8');
 afterEach(() => cleanup());
 
 describe('Landing, Pauta A', () => {
-  it('A1. Titular y subtítulo: nombran al público, el beneficio, el formato, el precio y que no hay renovación automática', () => {
-    const app = fuente('src/App.tsx');
-    expect(app).toMatch(/Nutricionista, llevá a tu consulta recursos de educación alimentaria listos para usar, sin armarlos desde cero/);
-    expect(app).toMatch(/Membresía mensual online/);
-    expect(app).toMatch(/desde \$40\.000 por mes/);
-    expect(app).toMatch(/sin renovación automática/);
+  // Adaptado por la especificación del RELEASE FINAL (§7 y §21): nuevo titular y subtítulo exactos, y sin la
+  // mención comercial «sin renovación automática». Se conserva el control de un único h1.
+  it('A1. Titular y subtítulo: nombran el beneficio y el formato, muestran el precio de entrada y no usan «sin renovación automática» como argumento', () => {
+    const app = fuente('src/App.tsx').replace(/\s+/g, ' ');
+    expect(app).toMatch(/Menos tiempo preparando materiales\. Más tiempo para tus consultantes\./);
+    expect(app).toMatch(/Una membresía de recursos digitales e interactivos para nutricionistas que buscan organizar sus consultas y facilitar la educación alimentaria/);
+    expect(app).toMatch(/DATOS_HERO/);
+    expect(app).not.toMatch(/sin renovación automática/i);
     expect(app.match(/<h1/g)).toHaveLength(1);
   });
 
-  it('A2. Problema y transformación: situaciones del día a día y tres beneficios, con un botón de acción', () => {
+  // Adaptado por la especificación del RELEASE FINAL (§8): tres situaciones pareadas (desafío y transformación)
+  // con el título nuevo. Se conserva el control del botón de acción y de su destino.
+  it('A2. Problema y transformación: tres situaciones pareadas con desafío y transformación, y un botón de acción', () => {
     render(<ProblemaTransformacion />);
-    expect(screen.getByRole('list', { name: 'Situaciones habituales en la consulta' }).querySelectorAll('li').length).toBeGreaterThanOrEqual(3);
-    expect(screen.getByText('Tenés el recurso a mano en la consulta')).toBeInTheDocument();
-    expect(screen.getByText('Explicás con material visual claro')).toBeInTheDocument();
-    expect(screen.getByText('Tus consultantes también lo usan')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Herramientas pensadas para los desafíos reales de la consulta' })).toBeInTheDocument();
+    expect(screen.getAllByTestId('situacion')).toHaveLength(3);
+    expect(screen.getAllByText('El desafío')).toHaveLength(3);
+    expect(screen.getAllByText('La transformación')).toHaveLength(3);
+    expect(document.body.textContent).not.toMatch(/\d+\s?%/);
     expect(screen.getByRole('link', { name: /Sumarme a la lista de espera/ })).toHaveAttribute('href', CONFIG.FORM_URL);
   });
 
@@ -54,15 +59,20 @@ describe('Landing, Pauta A', () => {
     const abrir = vi.fn();
     render(<AvisoFormulario onOpenLegal={abrir} />);
     await userEvent.setup().click(screen.getByRole('link', { name: /aviso legal y la política de privacidad/ }));
-    expect(abrir).toHaveBeenCalledWith('aviso-legal');
+    expect(abrir).toHaveBeenCalledWith('aviso-legal', 'politica-de-privacidad');
     const app = fuente('src/App.tsx');
-    expect(app.match(/<AvisoFormulario/g)?.length).toBeGreaterThanOrEqual(2);
+    // Adaptado (§22): el cierre usa su propio enlace «Consultá nuestro aviso de privacidad» en lugar de AvisoFormulario.
+    expect(app.match(/<AvisoFormulario/g)?.length).toBeGreaterThanOrEqual(1);
+    expect(app).toContain('Consultá nuestro aviso de privacidad');
     expect(CONFIG.LEGAL_NOTICE.sections.some((s) => /privacidad/i.test(s.title))).toBe(true);
   });
 
-  it('A6. Preguntas frecuentes: al menos tres objeciones de compra y la política de devolución declarada', () => {
+  // Adaptado por la especificación del RELEASE FINAL (§20 y §21): preguntas con el redactado nuevo y sin la
+  // pregunta sobre renovación automática. Se conserva el control de la política de devolución declarada.
+  it('A6. Preguntas frecuentes: objeciones de compra cubiertas y la política de devolución declarada', () => {
     const preguntas = CONFIG.FAQ_ITEMS.map((i) => i.question);
-    expect(preguntas).toEqual(expect.arrayContaining(['¿Puedo probar las herramientas antes de pagar?', '¿Tengo que pagar por cada consultante?', '¿Hay permanencia o renovación automática?']));
+    expect(preguntas).toEqual(expect.arrayContaining(['¿Puedo probar las herramientas antes de sumarme?', '¿Puedo utilizar las herramientas con mis consultantes?', '¿Qué pack me conviene?']));
+    expect(preguntas.join(' ')).not.toMatch(/renovación automática/i);
     const devolucion = CONFIG.FAQ_ITEMS.find((i) => /devoluci/i.test(i.question));
     expect(devolucion?.answer).toMatch(/no hay devoluciones, salvo una falla técnica/);
   });

@@ -13,6 +13,8 @@ export interface PackConfig {
     title: string;
     items: string[];
   }[];
+  /** A quién está orientado el pack. Se muestra bajo el nombre. */
+  orientadoA?: string;
   inheritedLine?: string;
   whyChooseTitle?: string;
   whyChooseItems?: string[];
@@ -24,6 +26,25 @@ export interface IndividualResourceGroup {
   id: string;
   packName: string;
   resources: { id: string; name: string }[];
+}
+
+/**
+ * Experiencia de uso mostrada en la sección «Cómo podrían integrarse estas herramientas a tu consulta».
+ * Los casos 'ilustrativo' son perfiles ficticios y se identifican como tales en pantalla.
+ * Para reemplazarlos por testimonios reales: cambiar `tipo` a 'real', cargar el nombre real, poner
+ * `consentimientoEscrito: true` solo si existe la autorización escrita de la persona y revisar el texto.
+ * Un caso 'real' sin consentimiento escrito no se muestra.
+ */
+export interface ExperienciaDeUso {
+  id: string;
+  tipo: 'ilustrativo' | 'real';
+  consentimientoEscrito?: boolean;
+  iniciales: string;
+  nombre: string;
+  perfil: string;
+  ubicacion: string;
+  texto: string;
+  herramienta: 'compras' | 'sintomas';
 }
 
 export interface TestimonialItem {
@@ -173,6 +194,7 @@ export const CONFIG = {
       id: 'basico',
       name: 'Pack Básico',
       bajada: 'Lo básico para ordenar tu consulta',
+      orientadoA: 'Orientado a profesionales que buscan organizar sus consultas y disponer de herramientas esenciales.',
       resourcesLabel: '15',
       resourcesCount: 15,
       price: 40000,
@@ -202,6 +224,7 @@ export const CONFIG = {
       id: 'educativo',
       name: 'Pack Educativo',
       bajada: 'Nutrientes y patologías para explicar con material específico',
+      orientadoA: 'Orientado a profesionales que buscan ampliar sus materiales de educación alimentaria y nutricional.',
       resourcesLabel: '37, los 22 propios más los 15 del Pack Básico',
       resourcesCount: 37,
       price: 80000,
@@ -509,11 +532,54 @@ export const CONFIG = {
   // Lista vacía por ahora: la sección Opiniones no se muestra hasta que Morena cargue testimonios con consentimiento escrito.
   TESTIMONIOS: [] as TestimonialItem[],
 
+  // Casos ilustrativos con perfiles ficticios. No son testimonios ni opiniones de clientes.
+  EXPERIENCIAS_USO: [
+    {
+      id: 'valentina-s',
+      tipo: 'ilustrativo',
+      iniciales: 'VS',
+      nombre: 'Valentina S.',
+      perfil: 'Nutrición clínica',
+      ubicacion: 'Rosario, Santa Fe',
+      texto:
+        'La lista de compras digital permite trasladar las recomendaciones nutricionales a una herramienta práctica, visual y personalizable para organizar la alimentación cotidiana.',
+      herramienta: 'compras',
+    },
+    {
+      id: 'camila-m',
+      tipo: 'ilustrativo',
+      iniciales: 'CM',
+      nombre: 'Camila M.',
+      perfil: 'Nutrición y salud digestiva',
+      ubicacion: 'Córdoba, Argentina',
+      texto:
+        'El registro de síntomas, junto con la escala de Bristol y los gráficos de evolución, permite organizar la información para facilitar su revisión durante la consulta.',
+      herramienta: 'sintomas',
+    },
+  ] as ExperienciaDeUso[],
+
+  /*
+   * Proceso de alta, en el orden real: lista de espera, verificación de matrícula, pago por transferencia y acceso.
+   * No promete plazos de activación, porque no están definidos.
+   */
   ACCESS_STEPS: [
-    'El profesional se suma a la lista de espera.',
-    'Morena verifica su matrícula.',
-    'El profesional paga por transferencia bancaria.',
-    'Morena le da acceso a su pack.',
+    {
+      titulo: 'Sumate a la lista de espera',
+      texto: 'Completá el formulario con tus datos y el pack que te interesa.',
+    },
+    {
+      titulo: 'Verificación profesional',
+      texto: 'Morena verifica tu matrícula profesional.',
+    },
+    {
+      titulo: 'Realizá el pago',
+      texto: 'Aboná tu membresía mediante transferencia bancaria.',
+    },
+    {
+      titulo: 'Accedé a tus recursos',
+      texto:
+        'Una vez habilitado tu acceso, ingresá a tu panel y explorá las herramientas de tu pack.',
+    },
   ],
 
   SHOPPING_CATEGORIES: [
@@ -1035,49 +1101,91 @@ export const CONFIG = {
     },
   ] as DishItem[],
 
+  /*
+   * Preguntas frecuentes, agrupadas por tema. Las respuestas describen solo lo que la plataforma hace hoy y las
+   * condiciones reales de contratación. Las condiciones de contratación son la fuente de las políticas.
+   */
   FAQ_ITEMS: [
     {
-      question: '¿Puedo probar las herramientas antes de pagar?',
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Para quién es la membresía?',
+      answer:
+        'Está pensada para profesionales de la nutrición. Antes de habilitar tu acceso, Morena verifica tu matrícula.',
+    },
+    {
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Cómo funciona el acceso mensual?',
+      answer:
+        'La membresía es mensual. Cuando Morena verifica tu matrícula y vos pagás por transferencia bancaria, se habilita tu acceso. El acceso rige hasta la fecha hasta la que figura pagado.',
+    },
+    {
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Necesito instalar alguna aplicación?',
+      answer:
+        'No. Los recursos se abren en el navegador, dentro de esta plataforma, y el ingreso es con una cuenta de Google. El Pack Integral suma el acceso a Calendu, un servicio de terceros que tiene su propia aplicación.',
+    },
+    {
+      group: 'Demostración y elección de packs',
+      question: '¿Puedo probar las herramientas antes de sumarme?',
       answer:
         'Sí. En la sección «Probá dos herramientas antes de sumarte» podés usar la Lista de compras digital y el Registro de síntomas dentro de esta misma página, sin crear una cuenta.',
     },
     {
-      question: '¿Tengo que pagar por cada consultante?',
+      group: 'Demostración y elección de packs',
+      question: '¿Qué pack me conviene?',
       answer:
-        'No. Pagás solo vos la membresía y tus consultantes usan las herramientas sin costo adicional, sin tope de consultantes.',
+        'Respondé el cuestionario «Encontrá tu pack» y mirá cómo se suman los packs en la comparación. Si necesitás pocos recursos, armá tu selección en «¿Necesitás solo algunos recursos?» y la página te indica si algún pack incluye lo que elegiste y cuánto costaría cada opción.',
     },
     {
-      question: '¿Hay permanencia o renovación automática?',
-      answer:
-        'No. Cada mes se paga por separado y, para dejar de contratar, alcanza con no pagar el mes siguiente.',
-    },
-    {
-      question: '¿Para quién es? ¿Tengo que ser nutricionista?',
-      answer:
-        'Está pensado para nutricionistas y otros profesionales de la salud. Antes de habilitar tu acceso, Morena verifica tu matrícula.',
-    },
-    {
-      question: '¿Puedo imprimir o descargar los recursos?',
-      answer: 'No. Viven dentro de la microapp.',
-    },
-    {
+      group: 'Recursos individuales',
       question: '¿Puedo comprar un recurso solo?',
-      answer: 'Sí. Cada recurso cuesta $10.000 por mes.',
+      answer:
+        'Sí. Cada recurso cuesta $10.000 por mes. Podés armar tu selección en «¿Necesitás solo algunos recursos?».',
     },
     {
-      question: '¿Alguien ve lo que escribo o elijo en las herramientas?',
-      answer: 'No. Se guarda solo en tu navegador y no se envía a ningún servidor.',
+      group: 'Uso profesional',
+      question: '¿Puedo utilizar las herramientas con mis consultantes?',
+      answer:
+        'Sí. Podés mostrarlas en tu consulta e invitar a tus consultantes por correo de Google sin límite de cupo. Ven los recursos de tu pack mientras tu membresía esté activa. La membresía no tiene un cargo adicional por consultante.',
     },
     {
-      question: '¿Qué pasa si me doy de baja?',
-      answer: 'Se restringe tu acceso a los recursos.',
+      group: 'Uso profesional',
+      question: '¿Puedo imprimir o descargar los recursos?',
+      answer:
+        'No. Los recursos viven dentro de la microapp y no se descargan ni se imprimen. La excepción es el resumen de tu propio Registro de síntomas, que podés imprimir o guardar como PDF para llevarlo a la consulta.',
     },
     {
+      group: 'Acceso y pago',
       question: '¿Cómo pago?',
       answer:
         'Por transferencia bancaria, después de que Morena verifique tu matrícula.',
     },
     {
+      group: 'Cambios y baja',
+      question: '¿Puedo cambiar de pack?',
+      answer:
+        'Los packs son acumulativos y la membresía es mensual. Las condiciones de contratación no detallan cómo se cambia de pack, así que consultalo con Morena por WhatsApp o Instagram antes de contratar.',
+    },
+    {
+      group: 'Cambios y baja',
+      question: '¿Qué pasa si me doy de baja?',
+      answer:
+        'Se restringe tu acceso a los recursos. Para dejar de contratar alcanza con no pagar el mes siguiente.',
+    },
+    {
+      group: 'Privacidad',
+      question: '¿Alguien ve lo que escribo o elijo en las herramientas?',
+      answer:
+        'Lo que registrás en las herramientas se guarda en este navegador y no se envía a ningún servidor. Si otra persona usa el mismo dispositivo y navegador, puede verlo, y si borrás los datos del navegador se pierden. Podés eliminar tus registros cuando quieras desde la herramienta.',
+    },
+    {
+      group: 'Privacidad',
+      question: '¿Cómo se tratan los datos que dejo en el formulario?',
+      answer:
+        'Los datos de la lista de espera se tratan según el aviso legal y la política de privacidad, que podés leer desde el pie de esta página.',
+    },
+    {
+      group: 'Devoluciones y facturación',
       question: '¿Hay devolución o factura?',
       answer:
         'Una vez habilitado tu acceso no hay devoluciones, salvo una falla técnica que impida el acceso y no se resuelva en 48 horas hábiles. Se emite Factura C al correo registrado. Las condiciones completas están en Condiciones de contratación. Para reclamos: Defensa del Consumidor, https://autogestion.produccion.gob.ar/consumidores El Sitio tiene botón de arrepentimiento, en el pie de la página.',
@@ -1091,13 +1199,13 @@ export const CONFIG = {
       {
         title: '1. Datos del titular',
         paragraphs: [
-          'El presente sitio web, Herramientas Nutricionales, en adelante el Sitio ([COMPLETAR] dirección web al publicar), es propiedad y está gestionado por la Lic. Morena Machado, Licenciada en Nutrición, Matrícula Profesional N.º 21267 otorgada por el Colegio de Graduados en Nutrición de la Provincia de Santa Fe (2.ª Circunscripción, Rosario), con domicilio profesional en la ciudad de Rosario, Provincia de Santa Fe, República Argentina, CUIT N.º 27-40905029-3, correo electrónico de contacto laramorenamachado@gmail.com y WhatsApp +54 9 341 601 6149.',
+          'El presente sitio web, Herramientas Nutricionales, en adelante el Sitio ({{URL_DEL_SITIO}}), es propiedad y está gestionado por la Lic. Morena Machado, Licenciada en Nutrición, Matrícula Profesional N.º 21267 otorgada por el Colegio de Graduados en Nutrición de la Provincia de Santa Fe (2.ª Circunscripción, Rosario), con domicilio profesional en la ciudad de Rosario, Provincia de Santa Fe, República Argentina, CUIT N.º 27-40905029-3, correo electrónico de contacto laramorenamachado@gmail.com y WhatsApp +54 9 341 601 6149.',
         ],
       },
       {
         title: '2. Objeto del Sitio y alcance educativo',
         paragraphs: [
-          'El Sitio ofrece a profesionales de la nutrición y a sus consultantes recursos visuales y educativos sobre alimentación, listos para usar en consulta: guías y láminas digitales, platos nutricionales digitales, guías por nutriente, por patología y por etapa de la vida, y herramientas interactivas [COMPLETAR] revisión legal (en adelante, los Materiales). El acceso es por membresía mensual, en packs o en recursos individuales, y lo otorga la titular después de verificar la matrícula del profesional y la transferencia.',
+          'El Sitio ofrece a profesionales de la nutrición y a sus consultantes recursos visuales y educativos sobre alimentación, listos para usar en consulta: guías y láminas digitales, platos nutricionales digitales, guías por nutriente, por patología y por etapa de la vida, y herramientas interactivas (en adelante, los Materiales). El acceso es por membresía mensual, en packs o en recursos individuales, y lo otorga la titular después de verificar la matrícula del profesional y la transferencia.',
           'Descargo de responsabilidad profesional:',
         ],
         bullets: [
@@ -1105,7 +1213,7 @@ export const CONFIG = {
           'No constituyen consulta ni tratamiento: El acceso a los Materiales no constituye una consulta nutricional ni reemplaza la evaluación, el diagnóstico, la prescripción dietoterápica o el seguimiento individualizado de un Licenciado en Nutrición o de un médico habilitado.',
           'Responsabilidad del profesional: Los Materiales son una herramienta de apoyo. El profesional que los usa en su consulta decide cuáles elegir, los adecúa a cada persona y es responsable de la atención que brinda.',
           'Particularidades individuales: Los contenidos generales no se adecuan a todas las personas, por ejemplo con patologías previas, alergias, intolerancias o requerimientos clínicos específicos. Ante cualquier duda sobre su salud, consulte siempre de manera presencial o virtual con un profesional matriculado.',
-          'Servicios de terceros: El Pack Integral incluye acceso a Calendu, un servicio de terceros. Sus condiciones, sus precios y el tratamiento de los datos que cargues allí son los de Calendu. La titular no accede ni administra esos datos. [COMPLETAR] revisión legal.',
+          'Servicios de terceros: El Pack Integral incluye acceso a Calendu, un servicio de terceros. Sus condiciones, sus precios y el tratamiento de los datos que cargues allí son los de Calendu. La titular no accede ni administra esos datos.',
         ],
       },
       {
@@ -1128,9 +1236,9 @@ export const CONFIG = {
         bullets: [
           'Lista de espera: Si completás el formulario de lista de espera, que se aloja en Google Forms, se registran tu nombre y apellido, correo, profesión, matrícula y pack de interés. Se usan para contactarte por la apertura y el alta de la membresía.',
           'Acceso al Sitio: El ingreso es con una cuenta de Google y lo habilita la titular con un alta manual. Se guardan correo, rol, pack o recursos contratados, matrícula (solo profesionales), estado, fechas de pago y vencimiento y fecha de aceptación de este aviso. El correo de los consultantes lo carga el profesional que los invita. Google, por Firebase, procesa estos datos.',
-          'Datos de salud: El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor y ni la titular ni nadie más puede verlo. Podés borrarlo cuando quieras con el botón Borrar todo.',
+          'Datos de salud: El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor ni la titular tiene acceso a esos datos. Quien use el mismo dispositivo y navegador puede verlos, y si borrás el almacenamiento del navegador se pierden. Podés borrarlos cuando quieras con el botón Borrar todo.',
           'Avisos de nuevos materiales: Si tildás la casilla opcional del primer ingreso, la titular te envía por correo avisos de nuevos materiales. La casilla no condiciona el acceso. Podés retirar tu consentimiento cuando quieras escribiendo a laramorenamachado@gmail.com.',
-          'Confidencialidad: Los datos no se venden ni se ceden a terceros. Google actúa como proveedor del servicio. [COMPLETAR] revisión legal sobre transferencia internacional y ubicación de los servidores.',
+          'Confidencialidad: Los datos no se venden ni se ceden a terceros. Google actúa como proveedor del servicio.',
           'Conservación: Los datos se conservan durante 6 meses desde la baja y después se suprimen.',
           'Cookies y almacenamiento: El Sitio no usa cookies de seguimiento, analítica ni publicidad. Carga tipografías desde Google Fonts y guarda en tu dispositivo lo que escribís en las herramientas. La sesión de inicio de sesión se guarda en el navegador.',
           'Derechos del titular: Podés ejercer en cualquier momento tus derechos de acceso, rectificación, actualización o supresión enviando un mensaje a laramorenamachado@gmail.com.',
@@ -1140,7 +1248,7 @@ export const CONFIG = {
       {
         title: '5. Legislación aplicable y jurisdicción',
         paragraphs: [
-          'El presente Aviso Legal se rige por las leyes de la República Argentina. Para cualquier controversia derivada de la interpretación, validez o cumplimiento de estos términos, la titular y el usuario se someten a la jurisdicción de los Tribunales Ordinarios de la ciudad de Rosario, Provincia de Santa Fe. [COMPLETAR] revisión legal de la renuncia a otros fueros frente a consumidores.',
+          'El presente Aviso Legal se rige por las leyes de la República Argentina. Para cualquier controversia derivada de la interpretación, validez o cumplimiento de estos términos, la titular y el usuario se someten a la jurisdicción de los Tribunales Ordinarios de la ciudad de Rosario, Provincia de Santa Fe.',
         ],
       },
     ] as LegalSectionBlock[],
@@ -1154,7 +1262,7 @@ export const CONFIG = {
       'Pago: por transferencia bancaria, fuera del Sitio. Después de verificar la matrícula y la transferencia, la titular da el alta.',
       'Vencimiento: el acceso termina en la fecha de pagado hasta, sin plazo de gracia.',
       'Baja: No hay renovación automática. Para dejar de contratar alcanza con no pagar el mes siguiente. El acceso rige hasta la fecha de pagado hasta.',
-      'Política de reembolsos y derecho de arrepentimiento: Debido a la naturaleza digital de los recursos ofrecidos en este Sitio, y conforme al artículo 1116 inciso b) del Código Civil y Comercial de la Nación, una vez que el usuario realiza el pago y se habilita su acceso, no se admiten cambios, cancelaciones ni devoluciones de dinero. El usuario acepta expresamente esta condición antes de pagar. Solo se realiza el reintegro si existe una falla técnica comprobable imputable al Sitio que impide el acceso al recurso contratado y no se resuelve en un plazo de 48 horas hábiles. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio. [COMPLETAR] revisión legal del alcance de la excepción.',
+      'Política de reembolsos y derecho de arrepentimiento: Debido a la naturaleza digital de los recursos ofrecidos en este Sitio, y conforme al artículo 1116 inciso b) del Código Civil y Comercial de la Nación, una vez que el usuario realiza el pago y se habilita su acceso, no se admiten cambios, cancelaciones ni devoluciones de dinero. El usuario acepta expresamente esta condición antes de pagar. Solo se realiza el reintegro si existe una falla técnica comprobable imputable al Sitio que impide el acceso al recurso contratado y no se resuelve en un plazo de 48 horas hábiles. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio.',
       'Precios, medios de pago y facturación: Todos los precios publicados en el Sitio están expresados en pesos argentinos (ARS) e incluyen los impuestos aplicables. Se pagan por mes, por transferencia bancaria, fuera del Sitio. Una vez acreditado el pago, se emite el comprobante fiscal electrónico (Factura C) conforme a la normativa de ARCA, y se envía al correo electrónico registrado por el usuario.',
       'Reclamos: Para reclamos, ingresá a https://autogestion.produccion.gob.ar/consumidores.',
     ],

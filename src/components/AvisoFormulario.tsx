@@ -2,7 +2,7 @@ import React from 'react';
 import type { LegalPageType } from './LegalPage';
 
 interface AvisoFormularioProps {
-  onOpenLegal: (page: LegalPageType) => void;
+  onOpenLegal: (page: LegalPageType, anchor?: string) => void;
   className?: string;
 }
 
@@ -14,7 +14,7 @@ export const AvisoFormulario: React.FC<AvisoFormularioProps> = ({ onOpenLegal, c
       href="#pie-legal"
       onClick={(e) => {
         e.preventDefault();
-        onOpenLegal('aviso-legal');
+        onOpenLegal('aviso-legal', 'politica-de-privacidad');
       }}
       className="font-bold underline underline-offset-4"
     >

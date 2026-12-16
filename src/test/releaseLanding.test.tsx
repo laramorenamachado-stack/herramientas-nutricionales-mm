@@ -1,0 +1,267 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import fs from 'node:fs';
+import path from 'node:path';
+
+import App from '../App';
+import { CONFIG } from '../config';
+import { ExperienciasDeUso } from '../components/ExperienciasDeUso';
+import { Footer } from '../components/Footer';
+
+/*
+ * Criterios verificables por código del RELEASE FINAL de la landing.
+ * Lo que depende de un navegador real (anchos, contraste medido, enlace público) se audita aparte.
+ */
+const RAIZ = path.resolve(import.meta.dirname, '../..');
+const fuente = (ruta: string) => fs.readFileSync(path.join(RAIZ, ruta), 'utf8');
+
+beforeEach(() => {
+  window.localStorage.clear();
+  window.location.hash = '';
+  vi.spyOn(window, 'scrollTo').mockImplementation(() => {});
+  window.HTMLElement.prototype.scrollIntoView = vi.fn();
+});
+afterEach(() => {
+  cleanup();
+  vi.restoreAllMocks();
+});
+
+const montar = () => render(<App />);
+
+describe('Release: hero y estructura', () => {
+  it('R1. Hero: eslogan arriba del titular, titular y subtítulo exactos, CTA principal y secundario', () => {
+    montar();
+    const h1 = screen.getByRole('heading', { level: 1 });
+    expect(h1).toHaveTextContent('Menos tiempo preparando materiales. Más tiempo para tus consultantes.');
+    const eslogan = screen.getByTestId('eslogan-hero');
+    expect(eslogan).toHaveTextContent(CONFIG.BRAND.tagline);
+    expect(eslogan.compareDocumentPosition(h1) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(screen.getByText('Una membresía de recursos digitales e interactivos para nutricionistas que buscan organizar sus consultas y facilitar la educación alimentaria')).toBeInTheDocument();
+    const inicio = document.getElementById('inicio')!;
+    expect(within(inicio).getAllByRole('link', { name: /Sumarme a la lista de espera/ })[0]).toHaveAttribute('href', CONFIG.FORM_URL);
+    expect(within(inicio).getByRole('link', { name: 'Ver los packs' })).toHaveAttribute('href', '#packs');
+  });
+
+  it('R2. Hero: datos de la oferta derivados de la configuración', () => {
+    montar();
+    const lista = screen.getByTestId('datos-hero');
+    expect(lista).toHaveTextContent('Desde $40.000 por mes');
+    expect(lista).toHaveTextContent('50 recursos digitales');
+    expect(lista).toHaveTextContent('3 packs acumulativos');
+    expect(lista).toHaveTextContent('2 herramientas interactivas para probar');
+  });
+
+  it('R3. El eslogan no se repite en la landing fuera del hero y de «Sobre Morena»', () => {
+    const { container } = montar();
+    const apariciones = (container.textContent!.match(new RegExp(CONFIG.BRAND.tagline, 'g')) ?? []).length;
+    expect(apariciones).toBe(2);
+  });
+
+  it('R4. Orden de la landing y anclas del menú existentes', () => {
+    montar();
+    const ids = ['inicio', 'problema-y-transformacion', 'packs', 'encontra-tu-pack', 'comparacion-economica', 'vista-previa', 'experiencias-de-uso', 'como-accedes', 'sobre-morena', 'preguntas-frecuentes', 'lista-de-espera'];
+    const nodos = ids.map((id) => document.getElementById(id));
+    nodos.forEach((n, i) => expect(n, ids[i]).not.toBeNull());
+    for (let i = 1; i < nodos.length; i += 1) {
+      expect(nodos[i - 1]!.compareDocumentPosition(nodos[i]!) & Node.DOCUMENT_POSITION_FOLLOWING, `${ids[i - 1]} antes de ${ids[i]}`).toBeTruthy();
+    }
+  });
+
+  it('R5. Sin mención comercial de renovación automática en lo que se ve en la landing', () => {
+    const { container } = montar();
+    expect(container.textContent).not.toMatch(/renovaci[oó]n autom[aá]tica/i);
+    expect(JSON.stringify(CONFIG.FAQ_ITEMS)).not.toMatch(/renovaci[oó]n autom[aá]tica/i);
+    expect(JSON.stringify(CONFIG.PACKS)).not.toMatch(/renovaci[oó]n autom[aá]tica/i);
+  });
+});
+
+describe('Release: packs, cuestionario y comparaciones', () => {
+  it('R6. Packs: precios sin cambios, Educativo destacado sin afirmaciones de popularidad y con líneas de orientación', () => {
+    montar();
+    expect(CONFIG.PACKS.map((p) => p.price)).toEqual([40000, 80000, 160000]);
+    expect(screen.getByText('Opción recomendada para ampliar tus recursos educativos')).toBeInTheDocument();
+    const packs = document.getElementById('packs')!;
+    expect(packs.textContent).not.toMatch(/más vendido|el preferido|más elegido|los nutricionistas eligen/i);
+    expect(packs.textContent).toContain('Orientado a profesionales que buscan organizar sus consultas');
+  });
+
+  it('R7. Cuestionario: permite volver, explica el resultado y se puede reiniciar', async () => {
+    const user = userEvent.setup();
+    montar();
+    const quiz = document.getElementById('encontra-tu-pack')!;
+    const q = within(quiz);
+    expect(q.queryByRole('button', { name: /Volver a la pregunta anterior/ })).not.toBeInTheDocument();
+    const respuestas = CONFIG.QUIZ_QUESTIONS;
+    for (let i = 0; i < respuestas.length; i += 1) {
+      if (i === 1) expect(q.getByRole('button', { name: /Volver a la pregunta anterior/ })).toBeInTheDocument();
+      await user.click(q.getByRole('button', { name: new RegExp(respuestas[i].options[0].label.slice(0, 12).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }));
+    }
+    expect(q.getByTestId('explicacion-quiz')).toBeInTheDocument();
+    expect(q.getByRole('button', { name: /Cambiar la última respuesta/ })).toBeInTheDocument();
+  });
+
+  it('R8. Comparación económica: tres filas con los importes de la especificación y supuesto declarado', () => {
+    montar();
+    const sec = document.getElementById('comparacion-economica')!;
+    const s = within(sec);
+    expect(s.getByTestId('fila-economica-basico')).toHaveTextContent(/\$150\.000.*\$40\.000.*\$110\.000/s);
+    expect(s.getByTestId('fila-economica-educativo')).toHaveTextContent(/\$370\.000.*\$80\.000.*\$290\.000/s);
+    expect(s.getByTestId('fila-economica-integral')).toHaveTextContent(/\$500\.000.*\$160\.000.*\$340\.000/s);
+    expect(sec.textContent).toMatch(/\$10\.000/);
+    expect(sec.querySelectorAll('s, del, .line-through')).toHaveLength(0);
+  });
+
+  it('R9. Selector individual: sin selección no recomienda; con recursos del Básico recomienda el Básico', async () => {
+    const user = userEvent.setup();
+    montar();
+    expect(screen.queryByTestId('recomendacion-economica')?.textContent ?? '').not.toMatch(/Pack/);
+    const checks = screen.getAllByRole('checkbox');
+    expect(checks.length).toBeGreaterThan(0);
+    for (const c of checks.slice(0, 5)) await user.click(c);
+    const rec = screen.getByTestId('recomendacion-economica');
+    expect(rec.textContent).toMatch(/Pack (Básico|Educativo|Integral)/);
+  });
+});
+
+describe('Release: demostración, experiencias y acceso', () => {
+  it('R10. Demostración: subtítulo, descripciones, destacados y desde qué pack se incluyen', () => {
+    montar();
+    expect(screen.getByRole('heading', { name: 'Probá dos herramientas antes de sumarte' })).toBeInTheDocument();
+    expect(screen.getByText(/descubrí cómo podrían integrarse a tu práctica profesional/)).toBeInTheDocument();
+    const desc = screen.getByTestId('descripcion-herramienta');
+    expect(desc.textContent).toMatch(/71 preparaciones/);
+    expect(desc.textContent).toMatch(/Incluid[ao] desde el Pack Básico/);
+  });
+
+  it('R11. Experiencias de uso: dos casos ilustrativos identificados como ficticios', () => {
+    montar();
+    const casos = screen.getAllByTestId('experiencia-de-uso');
+    expect(casos).toHaveLength(2);
+    casos.forEach((c) => {
+      expect(c).toHaveAttribute('data-tipo', 'ilustrativo');
+      expect(c).toHaveTextContent('Caso ilustrativo');
+    });
+    expect(casos[0]).toHaveTextContent('Valentina S.');
+    expect(casos[0]).toHaveTextContent('Nutrición clínica');
+    expect(casos[1]).toHaveTextContent('Camila M.');
+    expect(casos[1]).toHaveTextContent('Nutrición y salud digestiva');
+    expect(screen.getByText('Perfiles ficticios utilizados para ejemplificar posibles aplicaciones de las herramientas.')).toBeInTheDocument();
+  });
+
+  it('R12. Los casos ilustrativos no cuentan como testimonios reales y un caso real sin consentimiento no se muestra', () => {
+    expect(CONFIG.TESTIMONIOS).toHaveLength(0);
+    const original = CONFIG.EXPERIENCIAS_USO.slice();
+    CONFIG.EXPERIENCIAS_USO.splice(0, CONFIG.EXPERIENCIAS_USO.length, { ...original[0], id: 'x', tipo: 'real', nombre: 'Persona Real', consentimientoEscrito: false });
+    const { container } = render(<ExperienciasDeUso />);
+    expect(container.textContent).not.toContain('Persona Real');
+    CONFIG.EXPERIENCIAS_USO.splice(0, CONFIG.EXPERIENCIAS_USO.length, ...original);
+  });
+
+  it('R13. Proceso de acceso: título, aclaratoria, cuatro pasos y enlace a Morena', () => {
+    montar();
+    expect(screen.getByRole('heading', { name: 'Así obtenés acceso a tus recursos paso a paso' })).toBeInTheDocument();
+    expect(screen.getByText(/La página no cobra ni procesa pagos\. Todo el alta se realiza con verificación previa de matrícula/)).toBeInTheDocument();
+    const pasos = screen.getByTestId('pasos-acceso').querySelectorAll('li');
+    expect(pasos).toHaveLength(4);
+    expect(document.getElementById('como-accedes')!.textContent).not.toMatch(/\d+\s?(horas|días hábiles)/i);
+  });
+});
+
+describe('Release: Sobre Morena, FAQ, CTA final y pie', () => {
+  it('R14. Sobre Morena: texto de referencia, aclaración de imagen con IA y eslogan de cierre', () => {
+    montar();
+    const sec = document.getElementById('sobre-morena')!;
+    expect(sec.textContent).toMatch(/Soy Morena Machado, licenciada en Nutrición \(UCEL, egreso 2026\), de Rosario, Santa Fe, Argentina\. Desarrollé Herramientas Nutricionales MM con el objetivo de integrar/);
+    expect(sec.textContent).toContain(CONFIG.RESPONSIBLE.license);
+    expect(sec.textContent).toContain(CONFIG.BRAND.tagline);
+    expect(fuente('src/App.tsx')).toContain('Imagen profesional editada mediante IA');
+  });
+
+  it('R15. FAQ: agrupada en 8 temas, acordeones nativos accesibles y con las seis preguntas nuevas', () => {
+    montar();
+    const grupos = screen.getAllByTestId('grupo-faq');
+    expect(grupos).toHaveLength(8);
+    const preguntas = CONFIG.FAQ_ITEMS.map((i) => i.question);
+    for (const q of ['¿Puedo probar las herramientas antes de sumarme?', '¿Qué pack me conviene?', '¿Puedo utilizar las herramientas con mis consultantes?', '¿Cómo funciona el acceso mensual?', '¿Necesito instalar alguna aplicación?', '¿Puedo cambiar de pack?']) {
+      expect(preguntas).toContain(q);
+    }
+    const resumenes = document.querySelectorAll('#preguntas-frecuentes details > summary');
+    expect(resumenes.length).toBe(CONFIG.FAQ_ITEMS.length);
+  });
+
+  it('R16. FAQ: la respuesta sobre los datos locales no afirma que nadie más puede verlos', () => {
+    const texto = JSON.stringify(CONFIG.FAQ_ITEMS) + JSON.stringify(CONFIG.LEGAL_NOTICE);
+    expect(texto).not.toMatch(/nadie más (puede|lo)|nadie más ve/i);
+  });
+
+  it('R17. CTA final: textos de la especificación, enlace a la privacidad y destino del formulario', async () => {
+    const user = userEvent.setup();
+    montar();
+    const sec = document.getElementById('lista-de-espera')!;
+    expect(within(sec).getByRole('heading', { name: 'Sumate a una nueva forma de organizar tus consultas' })).toBeInTheDocument();
+    expect(sec.textContent).toContain('Elegí herramientas que se adapten a tu práctica profesional y recibí las novedades de apertura de la plataforma.');
+    expect(sec.textContent).toContain('Completá el formulario para reservar tu lugar en la lista de espera.');
+    expect(screen.getByTestId('aclaracion-cta-final')).toHaveTextContent('Después de completar el formulario, se verifica tu matrícula profesional y se coordina el acceso a tu pack.');
+    expect(within(sec).getByRole('link', { name: /Sumarme a la lista de espera/ })).toHaveAttribute('href', CONFIG.FORM_URL);
+    await user.click(screen.getByTestId('enlace-privacidad-cta'));
+    expect(screen.getByRole('heading', { level: 1, name: CONFIG.LEGAL_NOTICE.title })).toBeInTheDocument();
+    expect(document.getElementById('politica-de-privacidad')).not.toBeNull();
+  });
+
+  it('R18. El botón de acción aparece en el hero, la sección intermedia, después de las herramientas y el cierre', () => {
+    montar();
+    for (const id of ['inicio', 'problema-y-transformacion', 'vista-previa', 'lista-de-espera']) {
+      const sec = document.getElementById(id)!;
+      expect(within(sec).getAllByRole('link', { name: /Sumarme a la lista de espera/ }).length, id).toBeGreaterThan(0);
+    }
+  });
+
+  it('R19. Botón de arrepentimiento: visible sin sesión, compacto, abre el formulario y se conserva en el pie', async () => {
+    const user = userEvent.setup();
+    montar();
+    const bloque = screen.getByTestId('bloque-arrepentimiento');
+    expect(bloque).toHaveTextContent('Si ya contrataste una membresía y querés ejercer tu derecho de arrepentimiento, podés hacerlo desde este acceso.');
+    const botonBloque = within(bloque).getByRole('button', { name: 'Botón de arrepentimiento' });
+    const botonesPie = within(document.getElementById('pie-legal')!).getAllByRole('button', { name: 'Botón de arrepentimiento' });
+    expect(botonesPie).toHaveLength(1);
+    await user.click(botonBloque);
+    expect(screen.getByRole('dialog')).toBeInTheDocument();
+  });
+
+  it('R20. Pie: política de privacidad, declaración de imágenes con IA y aviso profesional', () => {
+    montar();
+    const pie = document.getElementById('pie-legal')!;
+    expect(within(pie).getByRole('link', { name: 'Política de privacidad' })).toBeInTheDocument();
+    expect(within(pie).getByTestId('declaracion-ia')).toHaveTextContent('Las imágenes de esta plataforma fueron generadas o editadas mediante inteligencia artificial con fines ilustrativos.');
+    expect(pie.textContent).toContain('Los recursos son material informativo de uso profesional y no reemplazan el criterio clínico del profesional.');
+  });
+
+  it('R21. Pie por separado: el enlace de privacidad pide el apartado correspondiente', async () => {
+    const abrir = vi.fn();
+    render(<Footer onOpenLegal={abrir} onOpenRepentance={() => {}} />);
+    await userEvent.setup().click(screen.getByTestId('enlace-politica-privacidad'));
+    expect(abrir).toHaveBeenCalledWith('aviso-legal', 'politica-de-privacidad');
+  });
+
+  it('R22. Sin marcadores [COMPLETAR] visibles en la landing, el pie ni el modal de arrepentimiento', () => {
+    const { container } = montar();
+    expect(container.textContent).not.toContain('[COMPLETAR]');
+    expect(fuente('src/components/RepentanceModal.tsx')).not.toContain('[COMPLETAR]');
+    expect(JSON.stringify(CONFIG.LEGAL_NOTICE)).not.toContain('[COMPLETAR]');
+    expect(JSON.stringify(CONFIG.TERMS_OF_CONTRACT)).not.toContain('[COMPLETAR]');
+  });
+
+  it('R23. Tipografías y colores de la identidad se conservan, y no hay claves de API ni Gemini en el código de la landing', () => {
+    const css = fuente('index.html');
+    expect(new Set([...css.matchAll(/family=([A-Za-z+]+)/g)].map((m) => m[1])).size).toBeLessThanOrEqual(2);
+    const codigo = ['src/App.tsx', 'src/config.ts', 'src/components/ExperienciasDeUso.tsx', 'src/components/ComparacionEconomica.tsx'].map(fuente).join('\n');
+    expect(codigo).not.toMatch(/AIza[0-9A-Za-z_-]{20,}|GEMINI_API_KEY|@google\/genai/);
+  });
+
+  it('R24. Las microinteracciones respetan prefers-reduced-motion', () => {
+    const css = ['src/index.css', 'src/styles.css', 'src/App.css'].filter((f) => fs.existsSync(path.join(RAIZ, f))).map(fuente).join('\n');
+    expect(css).toMatch(/prefers-reduced-motion:\s*reduce/);
+    expect(fuente('src/components/ComparacionEconomica.tsx')).toMatch(/motion-reduce:/);
+  });
+});

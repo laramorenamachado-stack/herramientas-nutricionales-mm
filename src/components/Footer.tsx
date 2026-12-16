@@ -4,7 +4,7 @@ import { CONFIG } from '../config';
 import { LegalPageType } from './LegalPage';
 
 interface FooterProps {
-  onOpenLegal: (page: LegalPageType) => void;
+  onOpenLegal: (page: LegalPageType, anchor?: string) => void;
   onOpenRepentance: () => void;
 }
 
@@ -48,6 +48,13 @@ export const Footer: React.FC<FooterProps> = ({
             <p className="mt-3 text-[17px] font-bold leading-[1.6] text-[#F1B85F]">
               Está prohibido compartir, copiar o distribuir los recursos.
             </p>
+            <p
+              data-testid="declaracion-ia"
+              className="mt-3 text-[16px] leading-[1.55] text-[#F8F4E4]"
+            >
+              Las imágenes de esta plataforma fueron generadas o editadas
+              mediante inteligencia artificial con fines ilustrativos.
+            </p>
 
             <div className="mt-6">
               <p className="text-[17px] font-bold uppercase tracking-wider text-[#FBE9C0]">
@@ -63,6 +70,17 @@ export const Footer: React.FC<FooterProps> = ({
                   className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
                 >
                   Aviso legal
+                </a>
+                <a
+                  href="#/aviso-legal"
+                  data-testid="enlace-politica-privacidad"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenLegal('aviso-legal', 'politica-de-privacidad');
+                  }}
+                  className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
+                >
+                  Política de privacidad
                 </a>
                 <a
                   href="#/condiciones-de-contratacion"

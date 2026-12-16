@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { CONFIG } from '../config';
 
@@ -7,9 +7,16 @@ export type LegalPageType = 'aviso-legal' | 'condiciones-de-contratacion';
 interface LegalPageProps {
   page: LegalPageType;
   onBackHome: () => void;
+  /** Id de un apartado al que desplazarse al abrir la página, por ejemplo la política de privacidad. */
+  anchor?: string;
 }
 
-function renderTextWithHighlights(text: string): React.ReactNode {
+/** La dirección del sitio se toma de donde se está sirviendo, así no queda desactualizada. */
+const conDireccion = (text: string): string =>
+  text.replace('{{URL_DEL_SITIO}}', typeof window !== 'undefined' ? window.location.origin : '');
+
+function renderTextWithHighlights(rawText: string): React.ReactNode {
+  const text = conDireccion(rawText);
   const tokenRegex =
     /(\[COMPLETAR\][^.]*\.?|https:\/\/autogestion\.produccion\.gob\.ar\/consumidores)/g;
   const parts = text.split(tokenRegex);
@@ -43,8 +50,16 @@ function renderTextWithHighlights(text: string): React.ReactNode {
   });
 }
 
-export const LegalPage: React.FC<LegalPageProps> = ({ page, onBackHome }) => {
+export const LegalPage: React.FC<LegalPageProps> = ({ page, onBackHome, anchor }) => {
   const isNotice = page === 'aviso-legal';
+
+  useEffect(() => {
+    if (!anchor) return;
+    const el = document.getElementById(anchor);
+    if (!el) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  }, [anchor, page]);
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
@@ -70,7 +85,11 @@ export const LegalPage: React.FC<LegalPageProps> = ({ page, onBackHome }) => {
 
           <div className="mt-8 space-y-8">
             {CONFIG.LEGAL_NOTICE.sections.map((sec) => (
-              <section key={sec.title} className="space-y-3">
+              <section
+                key={sec.title}
+                id={/privacidad/i.test(sec.title) ? 'politica-de-privacidad' : undefined}
+                className="scroll-mt-24 space-y-3"
+              >
                 <h2 className="font-display text-[24px] font-bold text-[#1F4036]">
                   {sec.title}
                 </h2>
