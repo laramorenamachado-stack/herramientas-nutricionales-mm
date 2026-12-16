@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { BarChart3, ChevronLeft, ChevronRight, FlaskConical, Hourglass, Minus, Sprout } from 'lucide-react';
 import { BRISTOL, INTENSIDADES, SINTOMAS } from '../catalogos';
+import { generarEjemplo } from '../logica/ejemplo';
 import { diaCorto, diasDeSemana, fechaConAnio, fechaCorta, fechaLarga, hoyIso, lunesDeSemana, rangoDePeriodo, sumarDias } from '../logica/fechas';
 import {
   deposicionesDe,
@@ -200,8 +201,7 @@ export function MiEvolucion({ registros: registrosPersonales, ahora = () => new 
   const registrosDeposicionDia = diaDeposicion ? cronologia.filter((r) => r.fecha === diaDeposicion) : [];
   const registrosDelTipo = bristolElegido ? cronologia.filter((r) => r.tipo === 'deposicion' && r.bristol === bristolElegido) : [];
 
-  const activarEjemplo = async () => {
-    const { generarEjemplo } = await import('../logica/ejemplo');
+  const activarEjemplo = () => {
     setEjemplo(generarEjemplo(hoy));
     setVerEjemplo(true);
     setLunes(lunesDeSemana(hoy));
