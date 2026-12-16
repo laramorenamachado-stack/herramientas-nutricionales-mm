@@ -257,20 +257,24 @@ describe('Integración de Lista de compras V7 en Herramientas Nutricionales', ()
     expect(window.localStorage.getItem('mm-uid-G-lista-compras')).toBe('{"step":2}');
   });
 
-  it('I12. El registro de síntomas se conserva: pestaña, formulario y guardado local con su clave de siempre', async () => {
+  it('I12. El registro de síntomas V2 reemplaza al formulario anterior: pestaña, registro de un síntoma y guardado local en su propia clave', async () => {
+    // Adaptada: el formulario anterior (campo «Nota», botón «Agregar registro», clave mm-<uid>-registro-sintomas) ya no existe.
+    // La expectativa se mantiene: la pestaña funciona, se puede guardar un registro, queda en el dispositivo y volver a la lista no pierde nada.
     const user = userEvent.setup();
     await montarSeccion({ userScopeId: 'uid-S' });
     await user.click(screen.getByRole('tab', { name: 'Registro de síntomas' }));
+    expect(await screen.findByTestId('registro-sintomas-v2')).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Registro de síntomas' })).toBeInTheDocument();
-    await user.type(screen.getByLabelText('Nota'), 'Nota de prueba de integración');
-    await user.click(screen.getByRole('button', { name: 'Agregar registro' }));
-    const guardado = JSON.parse(window.localStorage.getItem('mm-uid-S-registro-sintomas') ?? '[]') as Array<{ note: string }>;
-    expect(guardado).toHaveLength(1);
-    expect(guardado[0].note).toBe('Nota de prueba de integración');
-    // Y volver a la lista no pierde nada
+    await user.click(screen.getByRole('button', { name: /Registrar síntoma/ }));
+    await user.click(screen.getByRole('button', { name: 'Gases' }));
+    await user.click(screen.getByTestId('intensidad-2'));
+    await user.click(screen.getByRole('button', { name: 'Guardar síntomas' }));
+    const guardado = leerEnvoltorio('mm-rs2-uid-S-registros') as { registros: Array<{ tipo: string }> };
+    expect(guardado.registros).toHaveLength(1);
+    expect(guardado.registros[0].tipo).toBe('sintoma');
     await user.click(screen.getByRole('tab', { name: 'Lista de compras' }));
     expect(await screen.findByTestId('lista-compras-v7')).toBeInTheDocument();
-    expect(JSON.parse(window.localStorage.getItem('mm-uid-S-registro-sintomas') ?? '[]')).toHaveLength(1);
+    expect((leerEnvoltorio('mm-rs2-uid-S-registros') as { registros: unknown[] }).registros).toHaveLength(1);
   });
 
   it('I13. Paneles privados: con embeddedMode no aparecen la lista de espera ni los enlaces públicos, y los datos son del uid del panel', async () => {

@@ -28,9 +28,8 @@ jobs:
       - name: Instalar Bun
         uses: oven-sh/setup-bun@v2
 
-      # bun.lock se regenera con bun install en una computadora con red. Hasta entonces la instalación no es congelada.
       - name: Instalar dependencias
-        run: bun install
+        run: bun install --frozen-lockfile
 
       - name: Lint (verificación de tipos)
         run: bun run lint
