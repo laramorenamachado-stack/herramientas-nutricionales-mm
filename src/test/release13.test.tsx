@@ -64,8 +64,8 @@ describe('Release V1.3: sin recomendación predeterminada', () => {
       expect(c.className).not.toMatch(/ring-2|bg-\[#FBE9C0\]|border-\[#932741\]/);
     });
     // Mismo estilo en las tres: solo cambia cuántas filas ocupa la del Integral por su bloque de Calendu
-    // Adaptado en V1.4.3: en pantallas xl el Integral también reparte su bloque de Calendu en dos columnas (solo cambian clases de grilla).
-    expect(new Set(cartas.map((c) => c.className.replace(/lg:row-span-\d|xl:row-span-\d|xl:grid-cols-2|xl:gap-x-6/g, '').replace(/\s+/g, ' '))).size).toBe(1);
+    // Adaptado en V1.4.3: desde lg el Integral también reparte su bloque de Calendu en dos columnas (solo cambian clases de grilla).
+    expect(new Set(cartas.map((c) => c.className.replace(/lg:col-span-2|lg:row-span-\d|lg:mt-6|lg:grid-cols-2|lg:gap-x-6|xl:col-span-1|xl:mt-0/g, '').replace(/\s+/g, ' '))).size).toBe(1);
   });
 
   it('X2. El detalle de la escalera y el carrusel móvil no parten del Pack Educativo', () => {

@@ -519,7 +519,7 @@ export const PacksSection: React.FC = () => {
           ref={carouselRef}
           style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] xl:grid-rows-[auto_auto_auto_auto] xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,2.1fr)] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
+          className="no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-2 lg:grid-rows-[auto_auto_auto_auto_auto_auto_auto_auto] xl:grid-rows-[auto_auto_auto_auto] xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,2.1fr)] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
         >
           {CONFIG.PACKS.map((pack) => {
             const isRecommended = recommendedId === pack.id;
@@ -534,7 +534,7 @@ export const PacksSection: React.FC = () => {
                 aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
                 data-recomendado={isRecommended ? 'true' : undefined}
                 onClick={() => openPackInLadder(pack.id)}
-                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id === 'integral' ? 'lg:row-span-5 xl:row-span-4 xl:grid-cols-2 xl:gap-x-6' : 'lg:row-span-4'} xl:p-5 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id === 'integral' ? 'lg:col-span-2 lg:row-span-4 lg:mt-6 lg:grid-cols-2 lg:gap-x-6 xl:col-span-1 xl:mt-0' : 'lg:row-span-4'} xl:p-5 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
                   isRecommended
                     ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
                     : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
@@ -612,7 +612,7 @@ export const PacksSection: React.FC = () => {
                 {pack.id === 'integral' && (
                   <div
                     data-testid="bloque-calendu"
-                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5 xl:col-start-2 xl:row-span-4 xl:row-start-1 xl:mt-0 xl:self-start"
+                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5 lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-start"
                   >
                     <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
                       {CONFIG.CALENDU.kicker}
