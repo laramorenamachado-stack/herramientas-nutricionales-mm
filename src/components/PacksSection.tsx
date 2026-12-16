@@ -525,9 +525,8 @@ export const PacksSection: React.FC = () => {
         <div
           id="tarjetas-packs"
           ref={carouselRef}
-          style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className={`no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-stretch lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
+          className={`no-scrollbar relative mt-4 grid snap-x snap-mandatory auto-cols-[min(82vw,348px)] grid-flow-col grid-rows-[auto_auto_auto_auto_auto] items-stretch gap-x-5 gap-y-0 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 lg:mt-12 lg:auto-cols-auto lg:grid-flow-row lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-stretch lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
         >
           {CONFIG.PACKS.map((pack) => {
             const isRecommended = recommendedId === pack.id;
@@ -542,7 +541,7 @@ export const PacksSection: React.FC = () => {
                 aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
                 data-recomendado={isRecommended ? 'true' : undefined}
                 onClick={() => openPackInLadder(pack.id)}
-                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left lg:row-span-5 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                className={`pack-card-tilt grid min-w-0 cursor-pointer snap-center grid-rows-subgrid gap-0 row-span-5 rounded-2xl border p-6 text-left ${
                   isRecommended
                     ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
                     : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
@@ -671,7 +670,7 @@ export const PacksSection: React.FC = () => {
                   return (
                     <div
                       data-testid="bloque-recursos"
-                      className="mt-4 hidden rounded-xl border border-[#1F4036]/25 bg-white/60 p-3.5 lg:block"
+                      className="mt-4 rounded-xl border border-[#1F4036]/25 bg-white/60 p-3.5"
                       onClick={(e) => e.stopPropagation()}
                     >
                       <p className="text-[12px] font-bold uppercase tracking-wider text-[#1F4036]">Recursos incluidos</p>
@@ -1003,76 +1002,76 @@ export const PacksSection: React.FC = () => {
           </div>
 
           {/* Tabla comparativa exacta */}
-          <div className="mt-8 overflow-x-auto rounded-xl border border-[#1F4036]/25">
-            <table className="w-full border-collapse text-left text-[17px]">
-              <thead className="bg-[#1F4036] text-[#F8F4E4]">
-                <tr>
-                  <th scope="col" className="px-4 py-3.5 font-bold">
+          <div className="relative mt-8 overflow-x-auto rounded-xl border border-[#1F4036]/25">
+            <table role="table" className="w-full border-collapse text-left text-[17px] max-md:block max-md:text-[15px]">
+              <thead role="rowgroup" className="bg-[#1F4036] text-[#F8F4E4] max-md:block">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="col" role="columnheader" className="px-4 py-3.5 font-bold max-md:sr-only">
                     Comparativa
                   </th>
-                  <th scope="col" className="px-4 py-3.5 font-bold">
+                  <th scope="col" role="columnheader" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:py-3">
                     Pack Básico
                   </th>
-                  <th scope="col" className="px-4 py-3.5 font-bold">
+                  <th scope="col" role="columnheader" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:py-3">
                     Pack Educativo
                   </th>
-                  <th scope="col" className="px-4 py-3.5 font-bold">
+                  <th scope="col" role="columnheader" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:py-3">
                     Pack Integral
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#1F4036]/15 bg-[#F8F4E4] text-[#1A2B26]">
-                <tr>
-                  <th scope="row" className="px-4 py-3.5 font-bold">
+              <tbody role="rowgroup" className="divide-y divide-[#1F4036]/15 bg-[#F8F4E4] text-[#1A2B26] max-md:block">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="row" role="rowheader" className="px-4 py-3.5 font-bold max-md:col-span-3 max-md:bg-[#E6E8C8]/60 max-md:px-2.5 max-md:pb-1.5 max-md:pt-3">
                     Precio por mes
                   </th>
-                  <td className="px-4 py-3.5 tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {formatArsPrice(basicoPack.price)}
                   </td>
-                  <td className="px-4 py-3.5 font-bold tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 font-bold tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {formatArsPrice(educativoPack.price)}
                   </td>
-                  <td className="px-4 py-3.5 tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {formatArsPrice(integralPack.price)}
                   </td>
                 </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3.5 font-bold">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="row" role="rowheader" className="px-4 py-3.5 font-bold max-md:col-span-3 max-md:bg-[#E6E8C8]/60 max-md:px-2.5 max-md:pb-1.5 max-md:pt-3">
                     Recursos incluidos
                   </th>
-                  <td className="px-4 py-3.5 tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {basicoPack.resourcesCount}
                   </td>
-                  <td className="px-4 py-3.5 font-bold tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 font-bold tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {educativoPack.resourcesCount}
                   </td>
-                  <td className="px-4 py-3.5 tabular-nums">
+                  <td role="cell" className="px-4 py-3.5 tabular-nums max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">
                     {integralPack.resourcesCount}
                   </td>
                 </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3.5 font-bold">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="row" role="rowheader" className="px-4 py-3.5 font-bold max-md:col-span-3 max-md:bg-[#E6E8C8]/60 max-md:px-2.5 max-md:pb-1.5 max-md:pt-3">
                     Fuentes de nutrientes y patologías
                   </th>
-                  <td className="px-4 py-3.5">No</td>
-                  <td className="px-4 py-3.5 font-bold">Sí</td>
-                  <td className="px-4 py-3.5 font-bold">Sí</td>
+                  <td role="cell" className="px-4 py-3.5 max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">No</td>
+                  <td role="cell" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">Sí</td>
+                  <td role="cell" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">Sí</td>
                 </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3.5 font-bold">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="row" role="rowheader" className="px-4 py-3.5 font-bold max-md:col-span-3 max-md:bg-[#E6E8C8]/60 max-md:px-2.5 max-md:pb-1.5 max-md:pt-3">
                     Platos de vegetarianismo y guías por etapa de la vida
                   </th>
-                  <td className="px-4 py-3.5">No</td>
-                  <td className="px-4 py-3.5">No</td>
-                  <td className="px-4 py-3.5 font-bold">Sí</td>
+                  <td role="cell" className="px-4 py-3.5 max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">No</td>
+                  <td role="cell" className="px-4 py-3.5 max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">No</td>
+                  <td role="cell" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">Sí</td>
                 </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3.5 font-bold">
+                <tr role="row" className="max-md:grid max-md:grid-cols-3">
+                  <th scope="row" role="rowheader" className="px-4 py-3.5 font-bold max-md:col-span-3 max-md:bg-[#E6E8C8]/60 max-md:px-2.5 max-md:pb-1.5 max-md:pt-3">
                     Acceso a Calendu (aplicación externa)
                   </th>
-                  <td className="px-4 py-3.5">No</td>
-                  <td className="px-4 py-3.5">No</td>
-                  <td className="px-4 py-3.5 font-bold">Sí</td>
+                  <td role="cell" className="px-4 py-3.5 max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">No</td>
+                  <td role="cell" className="px-4 py-3.5 max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">No</td>
+                  <td role="cell" className="px-4 py-3.5 font-bold max-md:break-words max-md:px-1.5 max-md:pb-3 max-md:pt-1.5">Sí</td>
                 </tr>
               </tbody>
             </table>
