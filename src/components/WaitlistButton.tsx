@@ -26,7 +26,7 @@ export const WaitlistButton: React.FC<WaitlistButtonProps> = ({
       href={formUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#B4500F] px-7 py-3 text-[17px] font-bold text-white shadow-sm transition-transform duration-150 hover:bg-[#9C440C] active:scale-[0.98] whitespace-nowrap shrink-0 ${className}`}
+      className={`inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg bg-[#B4500F] px-5 py-3 text-center text-[17px] font-bold text-white shadow-sm transition-transform duration-150 hover:bg-[#9C440C] active:scale-[0.98] max-w-full sm:px-7 sm:whitespace-nowrap sm:shrink-0 motion-reduce:transition-none motion-reduce:active:scale-100 ${className}`}
     >
       <span>Sumarme a la lista de espera</span>
       <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />

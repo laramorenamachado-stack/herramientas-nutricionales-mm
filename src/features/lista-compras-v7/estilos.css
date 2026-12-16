@@ -1,0 +1,45 @@
+/*
+ * Estilos propios de Lista de compras digital V7 dentro de la plataforma.
+ * No redefinen html, body ni etiquetas globales. Todo cuelga de .mm-v7-raiz, que es la raíz del módulo y también la raíz de la capa de modales.
+ * Las utilidades de Tailwind son las mismas que usa la plataforma y no necesitan aislamiento.
+ */
+@keyframes mm-v7-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mm-v7-raiz {
+  /* La plataforma fija line-height 1.6 en html. V7 se aprobó con el interlineado base de Tailwind. */
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mm-v7-raiz h1,
+.mm-v7-raiz h2,
+.mm-v7-raiz h3,
+.mm-v7-raiz .font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.mm-v7-raiz .mm-enter {
+  /* UX-09. Con fill-mode backwards no queda ninguna transformación al terminar la animación y los elementos fixed se anclan a la pantalla. */
+  animation: mm-v7-fade-in 180ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mm-v7-raiz .mm-enter {
+    animation: none;
+  }
+  .mm-v7-raiz *,
+  .mm-v7-raiz *::before,
+  .mm-v7-raiz *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}

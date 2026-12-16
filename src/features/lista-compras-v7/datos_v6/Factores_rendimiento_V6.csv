@@ -1,0 +1,11 @@
+﻿alimento,estado_origen,unidad,factor_cocido_sobre_neto_compra,estado_compra,operacion,fuente,limitacion
+Garbanzos,cocido,g,2.50,seco,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Porotos colorados,cocido,g,2.50,seco,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Arroz,cocido,g,3.60,seco,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Arroz integral,cocido,g,1.70,seco,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Carne vacuna (bife),cocido,g,0.65,crudo,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Pollo,cocido,g,0.70,crudo,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Merluza,cocido,g,0.80,crudo,dividir,"UCEL, Dietoterapia del Adulto, guía de TP, p. 12; Suárez y López (2009), modificado de Tanoira y Jiménez",Estimación general; método no especificado
+Quinoa,cocido,g,2.51,seco,dividir,"USDA Food Buying Guide, sección 4, Quinoa dry, https://foodbuyingguide.fns.usda.gov/files/Reports/USDA_FBG_Section4_GrainsYieldTable.pdf#page=5",Absorción 2 partes agua por 1 quinoa
+Choclo,cocido,g,,escurrido,identidad,"F3: decisión de presentación comercial, no factor",Solo presentación indicada
+Jamón cocido,cocido,g,,listo_para_consumir,identidad,F4: sin conversión,Solo presentación indicada

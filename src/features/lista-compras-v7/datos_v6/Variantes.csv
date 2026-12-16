@@ -1,0 +1,16 @@
+codigoBase,tipo,nombre,alimentos,estado,aprobacionCulinaria
+D1,sin_tacc,"Wrap relleno de huevo, queso y espinaca (variante sin TACC)",Tortilla sin TACC|Huevo|Queso Port Salut|Espinaca,pendiente_validacion,True
+D2,sin_tacc,Bowl de yogur con granola (variante sin TACC),Yogur alto en proteínas|Granola sin TACC|Leche en polvo|Frutilla,pendiente_validacion,True
+D3,sin_tacc,"Tostadas de pan sin TACC con ricota, espinaca y huevo (variante sin TACC)",Pan sin TACC|Ricota|Espinaca|Huevo,pendiente_validacion,True
+D4,sin_tacc,"Panqueques de harina de arroz, banana y mantequilla de maní (variante sin TACC)",Harina de arroz|Huevo|Leche|Yogur alto en proteínas|Pasta de maní sin azúcar|Banana,pendiente_validacion,True
+D13,sin_tacc,Tostadas sin TACC con hummus y tomate (variante sin TACC),Pan sin TACC|Garbanzos|Pasta de maní sin azúcar|Tomate|Aceite,pendiente_validacion,True
+D15,sin_tacc,"Tostadas sin TACC con pollo, queso y tomate (variante sin TACC)",Pan sin TACC|Pollo|Queso cremoso|Tomate,pendiente_validacion,True
+D16,sin_tacc,Panqueques de manzana y harina de arroz (variante sin TACC),Harina de arroz|Manzana|Huevo|Leche|Aceite,pendiente_validacion,True
+A3,sin_tacc,"Tacos sin TACC rellenos de porotos colorados y soja texturizada con cebolla, morrón y zanahoria (variante sin TACC)",Tortilla sin TACC|Porotos colorados|Soja texturizada|Cebolla|Morrón|Zanahoria,pendiente_validacion,True
+A9,sin_tacc,Revuelto de zapallitos con queso y dos rodajas de pan sin TACC,Zapallito|Queso cremoso|Pan sin TACC|Huevo,pendiente_validacion,True
+A10,sin_tacc,"Tarta de ricota, acelga y soja texturizada con ensalada de lechuga y tomate (variante sin TACC)",Masa de tarta sin TACC|Ricota|Acelga|Huevo|Lechuga|Tomate|Soja texturizada,pendiente_validacion,True
+M1,sin_tacc,"Sándwich de pollo con queso, palta y tomate (variante sin TACC)",Pan sin TACC|Pollo|Queso Port Salut|Palta|Tomate,pendiente_validacion,True
+M2,sin_tacc,Porridge de quinoa pop con frutillas y coco rallado (variante sin TACC),Quinoa pop|Leche en polvo|Leche descremada|Pasta de maní sin azúcar|Frutilla|Coco rallado,pendiente_validacion,True
+M14,sin_tacc,Tostadas sin TACC con pasta de maní y banana (variante sin TACC),Pan sin TACC|Pasta de maní sin azúcar|Banana,pendiente_validacion,True
+M16,sin_tacc,Muffins de harina de arroz y manzana (variante sin TACC),Harina de arroz|Manzana|Huevo|Leche|Polvo de hornear,pendiente_validacion,True
+C3,sin_tacc,"Tarta de verduras con soja texturizada, queso gratinado y tomates cherry (variante sin TACC)",Masa de tarta sin TACC|Zucchini|Zanahoria|Cebolla|Queso cremoso|Soja texturizada|Tomates cherry,pendiente_validacion,True

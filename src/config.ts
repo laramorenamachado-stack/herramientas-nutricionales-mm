@@ -5,14 +5,21 @@ export interface PackConfig {
   resourcesLabel: string;
   resourcesCount: number;
   price: number;
+  /** Obsoleto desde V1.3: ningún pack se destaca por defecto. Se mantiene en false. */
   featured: boolean;
   imageUrl: string;
+  /** Texto alternativo descriptivo de la fotografía del pack. */
+  imageAlt?: string;
   description: string;
   items: string[];
   itemGroups?: {
     title: string;
     items: string[];
   }[];
+  /** A quién está orientado el pack. Se muestra bajo el nombre. */
+  orientadoA?: string;
+  /** Qué hereda del pack anterior. Se muestra en la tarjeta cuando corresponde. */
+  incluye?: string;
   inheritedLine?: string;
   whyChooseTitle?: string;
   whyChooseItems?: string[];
@@ -26,6 +33,25 @@ export interface IndividualResourceGroup {
   resources: { id: string; name: string }[];
 }
 
+/**
+ * Experiencia de uso mostrada en la sección «Cómo podrían integrarse estas herramientas a tu consulta».
+ * Los casos 'ilustrativo' son perfiles ficticios y se identifican como tales en pantalla.
+ * Para reemplazarlos por testimonios reales: cambiar `tipo` a 'real', cargar el nombre real, poner
+ * `consentimientoEscrito: true` solo si existe la autorización escrita de la persona y revisar el texto.
+ * Un caso 'real' sin consentimiento escrito no se muestra.
+ */
+export interface ExperienciaDeUso {
+  id: string;
+  tipo: 'ilustrativo' | 'real';
+  consentimientoEscrito?: boolean;
+  iniciales: string;
+  nombre: string;
+  perfil: string;
+  ubicacion: string;
+  texto: string;
+  herramienta: 'compras' | 'sintomas';
+}
+
 export interface TestimonialItem {
   id: string;
   text: string;
@@ -35,6 +61,8 @@ export interface TestimonialItem {
 }
 
 export interface LegalSectionBlock {
+  /** Identificador para enlazar el apartado desde el pie de página. */
+  id?: string;
   title: string;
   paragraphs: string[];
   bullets?: string[];
@@ -46,7 +74,10 @@ export interface QuizQuestion {
   options: {
     id: string;
     label: string;
-    packId: PackConfig['id'];
+    /** Pack al que apunta la respuesta. null: la respuesta no orienta hacia ningún pack. */
+    packId: PackConfig['id'] | null;
+    /** Peso de la respuesta en la recomendación. Por defecto 1. */
+    peso?: number;
   }[];
 }
 
@@ -122,7 +153,7 @@ export const CONFIG = {
   ADMIN_EMAIL: 'laramorenamachado@gmail.com',
 
   FORM_URL:
-    'https://docs.google.com/forms/d/e/1FAIpQLSfasuqUJi-JfkrEr6Vz-x8A9--pKxSzKuWeSlbm4C1b6rx86Q/viewform?usp=header',
+    'https://docs.google.com/forms/d/e/1FAIpQLSfasuqUJi-JfkrEr6Vz-x8A9--pKxSzKuWeSlbm4C1b6rx86Q/viewform',
 
   BRAND: {
     name: 'Lic. Morena Machado, Herramientas Nutricionales',
@@ -158,10 +189,23 @@ export const CONFIG = {
   },
 
   CALENDU: {
+    /** Beneficio exclusivo del Pack Integral. Aplicación externa, no desarrollada por Herramientas Nutricionales. */
+    kicker: 'Beneficio exclusivo',
+    title: 'Gestión de turnos con Calendu',
+    subtitle:
+      'Complementá tus herramientas nutricionales con una solución de gestión de turnos que facilite la organización cotidiana de tu consulta.',
+    beneficios: [
+      'Organización de la agenda profesional.',
+      'Gestión de turnos desde una plataforma digital.',
+      'Complemento de las herramientas de planificación y seguimiento nutricional.',
+    ],
+    text: 'Activación asociada a la adquisición del pack.',
+    externo: 'Aplicación externa a Herramientas Nutricionales MM.',
+    appCtaLabel: 'Acceder a Calendu',
     webLabel: 'Conocé Calendu',
-    webUrl: 'https://www.calendu.com.ar',
+    webUrl: 'https://www.calendu.com.ar/',
     appLabel: 'Calendu APP',
-    appUrl: 'https://app.calendu.com.ar',
+    appUrl: 'https://app.calendu.com.ar/',
   },
 
   GOOGLE_REVIEWS_URL: '',
@@ -177,9 +221,11 @@ export const CONFIG = {
       resourcesCount: 15,
       price: 40000,
       featured: false,
-      imageUrl: '/assets/aistudio/Pack_b_sico_de_herramientas_nutricionales_85c1cbb1.png',
+      imageUrl: '/assets/packs/pack-basico.webp',
+      imageAlt:
+        'Tablet apoyada sobre un escritorio que muestra el recurso «Rotulado nutricional: información e ingredientes», con una tabla de información nutricional y la lista de ingredientes, ilustrativas.',
       description:
-        'Quince recursos digitales para usar en consulta desde el primer día. Ideal si querés empezar con lo básico y sumar recursos de a poco.',
+        'Herramientas esenciales para organizar tus consultas y comenzar a utilizar recursos de educación alimentaria desde el primer día.',
       items: [
         'Guías alimentarias',
         'Plato Harvard',
@@ -205,10 +251,13 @@ export const CONFIG = {
       resourcesLabel: '37, los 22 propios más los 15 del Pack Básico',
       resourcesCount: 37,
       price: 80000,
-      featured: true,
-      imageUrl: '/assets/aistudio/Pack_educativo_de_nutrici_n_en_casa_65b23f34.png',
+      featured: false,
+      incluye: 'Incluye todo el Pack Básico y 22 recursos propios.',
+      imageUrl: '/assets/packs/pack-educativo.webp',
+      imageAlt:
+        'Tablet apoyada sobre una mesa con alimentos, que muestra el recurso «Fuentes de hierro» con lentejas, garbanzos, tofu, espinaca, quinoa y semillas.',
       description:
-        'Veintidós recursos digitales sobre fuentes de nutrientes y patologías, para explicar cada tema con claridad en la consulta. Incluye todo el Pack Básico.',
+        'Ampliá tus materiales de educación alimentaria con recursos específicos sobre nutrientes y patologías.',
       itemGroups: [
         {
           title: 'Fuentes de nutrientes',
@@ -286,13 +335,16 @@ export const CONFIG = {
       name: 'Pack Integral',
       bajada: 'Todo para equipar tu consultorio',
       resourcesLabel:
-        '50, los 13 propios más los 37 del Pack Educativo, más el acceso a Calendu',
+        '50, los 13 propios más los 37 del Pack Educativo',
       resourcesCount: 50,
       price: 160000,
       featured: false,
-      imageUrl: '/assets/aistudio/Pack_Integral_1200x900_d9b2ad89.png',
+      incluye: 'Incluye todo el Pack Educativo y 13 recursos propios.',
+      imageUrl: '/assets/packs/pack-integral.webp',
+      imageAlt:
+        'Notebook que muestra el recurso «Plato vegetariano» con sus grupos de alimentos y, a su lado, una tablet con una representación conceptual de un gestor de turnos. No es una captura oficial de Calendu.',
       description:
-        'Herramientas de educación alimentaria nutricional digitales. Ideal si aún no tenés recursos, si recién te recibís, si comenzás en un lugar nuevo y querés equiparte con algo completo.',
+        'Una propuesta integral que incorpora vegetarianismo, etapas de la vida y herramientas de gestión profesional.',
       itemGroups: [
         {
           title: 'Vegetariano',
@@ -320,7 +372,7 @@ export const CONFIG = {
         {
           title: 'Gestor de turnos Calendu',
           items: [
-            'Calendu es una aplicación para gestionar turnos, pensada para profesionales de la salud. Enlaces: Conocé Calendu (www.calendu.com.ar) y Calendu APP (https://app.calendu.com.ar).',
+            'Gestión de turnos con Calendu, aplicación externa para profesionales de la salud.',
           ],
         },
       ],
@@ -338,7 +390,7 @@ export const CONFIG = {
         'Guía Integral para el abordaje nutricional en Lactancia materna y alimentación complementaria',
         'Guía Integral para el abordaje nutricional en Embarazo',
         'Guía Integral para el abordaje nutricional en Pediatría',
-        'Gestor de turnos Calendu: Calendu es una aplicación para gestionar turnos, pensada para profesionales de la salud. Enlaces: Conocé Calendu (www.calendu.com.ar) y Calendu APP (https://app.calendu.com.ar).',
+        'Beneficio exclusivo: gestión de turnos con Calendu, una aplicación externa para profesionales de la salud.',
       ],
       inheritedLine:
         'Todo el Pack Educativo, que a su vez incluye el Pack Básico',
@@ -348,64 +400,91 @@ export const CONFIG = {
   QUIZ_QUESTIONS: [
     {
       id: 'q1',
-      question: '¿En qué etapa estás?',
+      question: '¿Qué necesitás resolver primero?',
       options: [
         {
           id: 'q1-a',
-          label: 'Recién me recibo o empiezo en un lugar nuevo',
-          packId: 'integral',
-        },
-        {
-          id: 'q1-b',
-          label: 'Ya atiendo y quiero ordenar mi consulta',
+          label: 'Organizar mi consulta con herramientas esenciales',
           packId: 'basico',
         },
         {
-          id: 'q1-c',
-          label: 'Ya atiendo y quiero renovar el material',
+          id: 'q1-b',
+          label: 'Explicar nutrientes y patologías con material específico',
           packId: 'educativo',
+        },
+        {
+          id: 'q1-c',
+          label: 'Cubrir vegetarianismo y distintas etapas de la vida',
+          packId: 'integral',
         },
       ],
     },
     {
       id: 'q2',
-      question: '¿Qué querés resolver primero?',
+      question: '¿Qué temas atendés con más frecuencia?',
       options: [
         {
           id: 'q2-a',
-          label: 'Tener lo básico listo',
+          label: 'Alimentación general y hábitos',
           packId: 'basico',
         },
         {
           id: 'q2-b',
-          label: 'Explicar nutrientes y patologías con material específico',
+          label: 'Patologías y deficiencias de nutrientes',
           packId: 'educativo',
         },
         {
           id: 'q2-c',
-          label: 'Equiparme con todo, incluida la agenda de turnos',
+          label: 'Vegetarianismo, embarazo, lactancia, pediatría, menopausia o entrenamiento',
           packId: 'integral',
         },
       ],
     },
     {
       id: 'q3',
-      question: '¿Cuánto material querés tener?',
+      question: '¿Te interesa contar con un gestor de turnos?',
       options: [
         {
           id: 'q3-a',
-          label: 'Pocos recursos para empezar',
-          packId: 'basico',
+          label: 'Sí, quiero acceder a Calendu',
+          packId: 'integral',
+          // Calendu solo se incluye en el Pack Integral: este interés define el resultado.
+          peso: 3,
         },
         {
           id: 'q3-b',
-          label: 'Una selección amplia por tema',
-          packId: 'educativo',
+          label: 'No por ahora',
+          packId: null,
         },
         {
           id: 'q3-c',
-          label: 'Todo junto en un solo pack',
+          label: 'Quiero conocerlo antes de decidir',
+          packId: null,
+        },
+      ],
+    },
+    {
+      id: 'q4',
+      question: '¿En qué etapa profesional estás?',
+      options: [
+        {
+          id: 'q4-a',
+          label: 'Recién me recibo o empiezo en un lugar nuevo',
           packId: 'integral',
+          // La etapa pesa menos que cualquier respuesta sobre recursos: por sí sola no define el pack.
+          peso: 0.5,
+        },
+        {
+          id: 'q4-b',
+          label: 'Ya atiendo y quiero ordenar mi consulta',
+          packId: 'basico',
+          peso: 0.5,
+        },
+        {
+          id: 'q4-c',
+          label: 'Ya atiendo y quiero renovar el material',
+          packId: 'educativo',
+          peso: 0.5,
         },
       ],
     },
@@ -509,11 +588,54 @@ export const CONFIG = {
   // Lista vacía por ahora: la sección Opiniones no se muestra hasta que Morena cargue testimonios con consentimiento escrito.
   TESTIMONIOS: [] as TestimonialItem[],
 
+  // Casos ilustrativos con perfiles ficticios. No son testimonios ni opiniones de clientes.
+  EXPERIENCIAS_USO: [
+    {
+      id: 'valentina-s',
+      tipo: 'ilustrativo',
+      iniciales: 'VS',
+      nombre: 'Valentina S.',
+      perfil: 'Nutrición clínica',
+      ubicacion: 'Rosario, Santa Fe',
+      texto:
+        'La lista de compras digital me parece un recurso muy práctico para trasladar las recomendaciones nutricionales a la vida cotidiana de los consultantes. Es intuitiva, visual y fácil de personalizar.',
+      herramienta: 'compras',
+    },
+    {
+      id: 'camila-m',
+      tipo: 'ilustrativo',
+      iniciales: 'CM',
+      nombre: 'Camila M.',
+      perfil: 'Nutrición y salud digestiva',
+      ubicacion: 'Córdoba, Argentina',
+      texto:
+        'El registro de síntomas, junto con la escala de Bristol y los gráficos de evolución, me parece especialmente útil para organizar la información y facilitar el seguimiento en consulta.',
+      herramienta: 'sintomas',
+    },
+  ] as ExperienciaDeUso[],
+
+  /*
+   * Proceso de alta, en el orden real: lista de espera, verificación de matrícula, pago por transferencia y acceso.
+   * No promete plazos de activación, porque no están definidos.
+   */
   ACCESS_STEPS: [
-    'El profesional se suma a la lista de espera.',
-    'Morena verifica su matrícula.',
-    'El profesional paga por transferencia bancaria.',
-    'Morena le da acceso a su pack.',
+    {
+      titulo: 'Sumate a la lista de espera',
+      texto: 'Completá el formulario con tus datos y el pack que te interesa.',
+    },
+    {
+      titulo: 'Verificación profesional',
+      texto: 'Morena verifica tu matrícula profesional.',
+    },
+    {
+      titulo: 'Realizá el pago',
+      texto: 'Aboná tu membresía mediante transferencia bancaria.',
+    },
+    {
+      titulo: 'Accedé a tus recursos',
+      texto:
+        'Una vez habilitado tu acceso, ingresá a tu panel y explorá las herramientas de tu pack.',
+    },
   ],
 
   SHOPPING_CATEGORIES: [
@@ -1035,32 +1157,106 @@ export const CONFIG = {
     },
   ] as DishItem[],
 
+  /*
+   * Preguntas frecuentes, agrupadas por tema. Las respuestas describen solo lo que la plataforma hace hoy y las
+   * condiciones reales de contratación. Las condiciones de contratación son la fuente de las políticas.
+   */
   FAQ_ITEMS: [
     {
-      question: '¿Puedo imprimir o descargar los recursos?',
-      answer: 'No. Viven dentro de la microapp.',
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Para quién es la membresía?',
+      answer:
+        'Nació para profesionales de la nutrición y también está orientada a otros profesionales de la salud. Antes de habilitar tu acceso, Morena verifica tu matrícula profesional.',
     },
     {
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Cómo funciona el acceso mensual?',
+      answer:
+        'La membresía es mensual. Cuando Morena verifica tu matrícula y vos pagás por transferencia bancaria, se habilita tu acceso. El acceso rige hasta la fecha hasta la que figura pagado.',
+    },
+    {
+      group: 'Funcionamiento de la plataforma',
+      question: '¿Necesito instalar alguna aplicación?',
+      answer:
+        'No. Los recursos se abren en el navegador, dentro de esta plataforma, y el ingreso es con una cuenta de Google. El Pack Integral suma el acceso a Calendu, un servicio de terceros que tiene su propia aplicación.',
+    },
+    {
+      group: 'Demostración y elección de packs',
+      question: '¿Qué incluye cada pack?',
+      answer:
+        'El Pack Básico tiene 15 recursos digitales por $40.000 por mes. El Pack Educativo suma 22 recursos propios a los del Básico, 37 en total, por $80.000 por mes. El Pack Integral suma 13 recursos propios a los del Educativo, 50 en total, por $160.000 por mes, y agrega el acceso a Calendu como beneficio exclusivo. Calendu es una aplicación externa de gestión de turnos y no se cuenta entre los 50 recursos.',
+    },
+    {
+      group: 'Demostración y elección de packs',
+      question: '¿Qué incluye la gestión de turnos con Calendu?',
+      answer:
+        'Es un beneficio exclusivo del Pack Integral y su activación está asociada a la adquisición del pack. No tiene cargos adicionales por consultante dentro del modelo comercial propuesto y, si querés cambiar de pack, podés solicitarlo mediante contacto directo. Calendu es una aplicación externa y no se cuenta entre los 50 recursos digitales.',
+    },
+    {
+      group: 'Demostración y elección de packs',
+      question: '¿Puedo probar las herramientas antes de sumarme?',
+      answer:
+        'Sí. En la sección «Probá dos herramientas antes de sumarte» podés usar la Lista de compras digital y el Registro de síntomas dentro de esta misma página, sin crear una cuenta.',
+    },
+    {
+      group: 'Demostración y elección de packs',
+      question: '¿Qué pack me conviene?',
+      answer:
+        'Respondé el cuestionario «Encontrá tu pack» y mirá cómo se suman los packs en la comparación. Si necesitás pocos recursos, armá tu selección en «¿Necesitás solo algunos recursos?» y la página te indica si algún pack incluye lo que elegiste y cuánto costaría cada opción.',
+    },
+    {
+      group: 'Recursos individuales',
       question: '¿Puedo comprar un recurso solo?',
-      answer: 'Sí. Cada recurso cuesta $10.000 por mes.',
+      answer:
+        'Sí. Cada recurso cuesta $10.000 por mes. Podés armar tu selección en «¿Necesitás solo algunos recursos?».',
     },
     {
-      question: '¿Alguien ve lo que escribo o elijo en las herramientas?',
-      answer: 'No. Se guarda solo en tu dispositivo.',
+      group: 'Uso profesional',
+      question: '¿Tengo que pagar un adicional por cada consultante?',
+      answer:
+        'No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales y, si querés, darles acceso a tus consultantes desde tu panel para que los vean para uso propio mientras tu membresía esté activa. Eso no tiene un costo adicional. Los accesos de consultantes son personales y no autorizan a distribuir los recursos.',
     },
     {
-      question: '¿Qué pasa si me doy de baja?',
-      answer: 'Se restringe tu acceso a los recursos.',
+      group: 'Uso profesional',
+      question: '¿Puedo imprimir o descargar los recursos?',
+      answer:
+        'No. Los recursos viven dentro de la plataforma y no se descargan ni se imprimen. La excepción es el resumen de tu propio Registro de síntomas, que podés imprimir o guardar como PDF para llevarlo a la consulta.',
     },
     {
+      group: 'Acceso y pago',
       question: '¿Cómo pago?',
       answer:
         'Por transferencia bancaria, después de que Morena verifique tu matrícula.',
     },
     {
+      group: 'Cambios y baja',
+      question: '¿Puedo cambiar de pack?',
+      answer:
+        'Sí. Podés solicitar un cambio de pack a través de nuestros canales de contacto. Te informaremos las condiciones correspondientes antes de realizar el cambio.',
+    },
+    {
+      group: 'Cambios y baja',
+      question: '¿Qué pasa si me doy de baja?',
+      answer:
+        'Se restringe tu acceso a los recursos. Para dejar de contratar alcanza con no pagar el mes siguiente.',
+    },
+    {
+      group: 'Privacidad',
+      question: '¿Alguien ve lo que escribo o elijo en las herramientas?',
+      answer:
+        'Lo que registrás en las herramientas se guarda en este navegador y no se envía a ningún servidor. Si otra persona usa el mismo dispositivo y navegador, puede verlo, y si borrás los datos del navegador se pierden. Podés eliminar tus registros cuando quieras desde la herramienta.',
+    },
+    {
+      group: 'Privacidad',
+      question: '¿Cómo se tratan los datos que dejo en el formulario?',
+      answer:
+        'Se usan para gestionar tu solicitud y contactarte sobre el acceso a la plataforma. El formulario se aloja en Google Forms y no pide datos clínicos de tus consultantes. La política de privacidad, que podés leer desde el pie de esta página, distingue los datos del formulario, los del acceso con Firebase y los que las herramientas guardan en tu navegador.',
+    },
+    {
+      group: 'Devoluciones y facturación',
       question: '¿Hay devolución o factura?',
       answer:
-        'Una vez habilitado tu acceso no hay devoluciones, salvo una falla técnica que impida el acceso y no se resuelva en 48 horas hábiles. Se emite Factura C al correo registrado. Las condiciones completas están en Condiciones de contratación. Para reclamos: Defensa del Consumidor, https://autogestion.produccion.gob.ar/consumidores El Sitio tiene botón de arrepentimiento, en el pie de la página.',
+        'Las solicitudes de devolución o los inconvenientes con el acceso y el funcionamiento de las herramientas se gestionan mediante contacto directo, sin limitar los derechos que la ley reconoce a los consumidores. Se emite Factura C al correo registrado. Las condiciones completas están en Condiciones de contratación. Para reclamos: Defensa del Consumidor, https://autogestion.produccion.gob.ar/consumidores El Sitio tiene botón de arrepentimiento, en el pie de la página.',
     },
   ],
 
@@ -1071,13 +1267,13 @@ export const CONFIG = {
       {
         title: '1. Datos del titular',
         paragraphs: [
-          'El presente sitio web, Herramientas Nutricionales, en adelante el Sitio ([COMPLETAR] dirección web al publicar), es propiedad y está gestionado por la Lic. Morena Machado, Licenciada en Nutrición, Matrícula Profesional N.º 21267 otorgada por el Colegio de Graduados en Nutrición de la Provincia de Santa Fe (2.ª Circunscripción, Rosario), con domicilio profesional en la ciudad de Rosario, Provincia de Santa Fe, República Argentina, CUIT N.º 27-40905029-3, correo electrónico de contacto laramorenamachado@gmail.com y WhatsApp +54 9 341 601 6149.',
+          'El presente sitio web, Herramientas Nutricionales, en adelante el Sitio ({{URL_DEL_SITIO}}), es propiedad y está gestionado por la Lic. Morena Machado, Licenciada en Nutrición, Matrícula Profesional N.º 21267 otorgada por el Colegio de Graduados en Nutrición de la Provincia de Santa Fe (2.ª Circunscripción, Rosario), con domicilio profesional en la ciudad de Rosario, Provincia de Santa Fe, República Argentina, CUIT N.º 27-40905029-3, correo electrónico de contacto laramorenamachado@gmail.com y WhatsApp +54 9 341 601 6149.',
         ],
       },
       {
         title: '2. Objeto del Sitio y alcance educativo',
         paragraphs: [
-          'El Sitio ofrece a profesionales de la nutrición y a sus consultantes recursos visuales y educativos sobre alimentación, listos para usar en consulta: guías y láminas digitales, platos nutricionales digitales, guías por nutriente, por patología y por etapa de la vida, y herramientas interactivas [COMPLETAR] revisión legal (en adelante, los Materiales). El acceso es por membresía mensual, en packs o en recursos individuales, y lo otorga la titular después de verificar la matrícula del profesional y la transferencia.',
+          'El Sitio ofrece a profesionales de la nutrición y a sus consultantes recursos visuales y educativos sobre alimentación, listos para usar en consulta: guías y láminas digitales, platos nutricionales digitales, guías por nutriente, por patología y por etapa de la vida, y herramientas interactivas (en adelante, los Materiales). El acceso es por membresía mensual, en packs o en recursos individuales, y lo otorga la titular después de verificar la matrícula del profesional y la transferencia.',
           'Descargo de responsabilidad profesional:',
         ],
         bullets: [
@@ -1085,7 +1281,7 @@ export const CONFIG = {
           'No constituyen consulta ni tratamiento: El acceso a los Materiales no constituye una consulta nutricional ni reemplaza la evaluación, el diagnóstico, la prescripción dietoterápica o el seguimiento individualizado de un Licenciado en Nutrición o de un médico habilitado.',
           'Responsabilidad del profesional: Los Materiales son una herramienta de apoyo. El profesional que los usa en su consulta decide cuáles elegir, los adecúa a cada persona y es responsable de la atención que brinda.',
           'Particularidades individuales: Los contenidos generales no se adecuan a todas las personas, por ejemplo con patologías previas, alergias, intolerancias o requerimientos clínicos específicos. Ante cualquier duda sobre su salud, consulte siempre de manera presencial o virtual con un profesional matriculado.',
-          'Servicios de terceros: El Pack Integral incluye acceso a Calendu, un servicio de terceros. Sus condiciones, sus precios y el tratamiento de los datos que cargues allí son los de Calendu. La titular no accede ni administra esos datos. [COMPLETAR] revisión legal.',
+          'Servicios de terceros: El acceso a Calendu se contempla como beneficio incluido en el Pack Integral dentro del modelo comercial simulado, con activación coordinada mediante contacto directo. Calendu es una aplicación externa: el tratamiento de los datos que cargues allí corresponde a Calendu y la titular no accede ni administra esos datos.',
         ],
       },
       {
@@ -1101,16 +1297,17 @@ export const CONFIG = {
         ],
       },
       {
+        id: 'politica-de-privacidad',
         title: '4. Datos personales (política de privacidad)',
         paragraphs: [
-          'En cumplimiento con la Ley N.º 25.326 de Protección de los Datos Personales:',
+          'Herramientas Nutricionales tiene como finalidad facilitar la planificación alimentaria, la organización de compras y el registro de información vinculada al seguimiento nutricional. Los datos proporcionados mediante los formularios de contacto se utilizan para responder consultas y gestionar solicitudes relacionadas con las herramientas ofrecidas. En esta versión académica no deben introducirse datos personales sensibles ni información clínica identificable de pacientes reales. El tratamiento de datos personales en una futura implementación comercial deberá adecuarse a la Ley Nacional 25.326 de Protección de Datos Personales de la República Argentina. Se distinguen tres tipos de datos según dónde se tratan: los del formulario de lista de espera, los del acceso con cuenta y los que las herramientas guardan en tu navegador.',
         ],
         bullets: [
-          'Lista de espera: Si completás el formulario de lista de espera, que se aloja en Google Forms, se registran tu nombre y apellido, correo, profesión, matrícula y pack de interés. Se usan para contactarte por la apertura y el alta de la membresía.',
-          'Acceso al Sitio: El ingreso es con una cuenta de Google y lo habilita la titular con un alta manual. Se guardan correo, rol, pack o recursos contratados, matrícula (solo profesionales), estado, fechas de pago y vencimiento y fecha de aceptación de este aviso. El correo de los consultantes lo carga el profesional que los invita. Google, por Firebase, procesa estos datos.',
-          'Datos de salud: El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor y ni la titular ni nadie más puede verlo. Podés borrarlo cuando quieras con el botón Borrar todo.',
+          'Formulario de lista de espera (Google Forms): Si completás el formulario, que se aloja en Google Forms, se registran tu nombre y apellido, correo electrónico, profesión, número de matrícula, pack de interés, recursos individuales si corresponde y tu consentimiento para el tratamiento de los datos. Se usan para gestionar tu solicitud y contactarte sobre el acceso a la plataforma. La inscripción no es una compra, no implica un pago y no activa una membresía. El formulario no solicita datos clínicos de consultantes.',
+          'Acceso y gestión de cuentas (Firebase): El ingreso es con una cuenta de Google y lo habilita la titular con un alta manual. Se guardan correo, rol, pack o recursos contratados, matrícula (solo profesionales), estado, fechas de pago y vencimiento y fecha de aceptación de este aviso. El correo de los consultantes lo carga el profesional que los invita. Google, por Firebase, procesa estos datos.',
+          'Herramientas interactivas (almacenamiento local del navegador): La Lista de compras digital y el Registro de síntomas guardan lo que cargás en tu dispositivo. El Sitio no recopila ni almacena en sus servidores datos de salud, como historial clínico, peso o patologías. Lo que escribís en las herramientas interactivas, incluidas las condiciones que elegís en la lista de compras para filtrar alimentos, se guarda solo en tu dispositivo, en el almacenamiento local de tu navegador. No se envía a ningún servidor ni la titular tiene acceso a esos datos. Quien use el mismo dispositivo y navegador puede verlos, y si borrás el almacenamiento del navegador se pierden. Podés borrarlos cuando quieras con el botón Borrar todo.',
           'Avisos de nuevos materiales: Si tildás la casilla opcional del primer ingreso, la titular te envía por correo avisos de nuevos materiales. La casilla no condiciona el acceso. Podés retirar tu consentimiento cuando quieras escribiendo a laramorenamachado@gmail.com.',
-          'Confidencialidad: Los datos no se venden ni se ceden a terceros. Google actúa como proveedor del servicio. [COMPLETAR] revisión legal sobre transferencia internacional y ubicación de los servidores.',
+          'Confidencialidad: Los datos no se venden ni se ceden a terceros. Google actúa como proveedor del servicio.',
           'Conservación: Los datos se conservan durante 6 meses desde la baja y después se suprimen.',
           'Cookies y almacenamiento: El Sitio no usa cookies de seguimiento, analítica ni publicidad. Carga tipografías desde Google Fonts y guarda en tu dispositivo lo que escribís en las herramientas. La sesión de inicio de sesión se guarda en el navegador.',
           'Derechos del titular: Podés ejercer en cualquier momento tus derechos de acceso, rectificación, actualización o supresión enviando un mensaje a laramorenamachado@gmail.com.',
@@ -1120,7 +1317,36 @@ export const CONFIG = {
       {
         title: '5. Legislación aplicable y jurisdicción',
         paragraphs: [
-          'El presente Aviso Legal se rige por las leyes de la República Argentina. Para cualquier controversia derivada de la interpretación, validez o cumplimiento de estos términos, la titular y el usuario se someten a la jurisdicción de los Tribunales Ordinarios de la ciudad de Rosario, Provincia de Santa Fe. [COMPLETAR] revisión legal de la renuncia a otros fueros frente a consumidores.',
+          'El presente Aviso Legal se rige por las leyes de la República Argentina. Para cualquier controversia derivada de la interpretación, validez o cumplimiento de estos términos, la titular y el usuario se someten a la jurisdicción de los Tribunales Ordinarios de la ciudad de Rosario, Provincia de Santa Fe.',
+        ],
+      },
+      {
+        id: 'terminos-y-condiciones',
+        title: '6. Términos y condiciones',
+        paragraphs: [
+          'Herramientas Nutricionales ofrece recursos digitales destinados a complementar la práctica profesional de la nutrición y facilitar la organización de las recomendaciones alimentarias y el seguimiento de los consultantes.',
+          'Las herramientas están diseñadas como recursos de apoyo y no sustituyen la evaluación nutricional individualizada ni el criterio profesional.',
+          'El acceso y las funcionalidades de cada herramienta dependerán del pack seleccionado.',
+          'Los precios, beneficios y condiciones comerciales no operativas corresponden al modelo de negocio representado en este proyecto académico.',
+        ],
+      },
+      {
+        id: 'cambios-y-devoluciones',
+        title: '7. Política de cambios y devoluciones',
+        paragraphs: [
+          'Los cambios de pack podrán solicitarse mediante los canales de contacto disponibles.',
+          'Las solicitudes de devolución o los inconvenientes relacionados con el acceso y funcionamiento de las herramientas serán gestionados mediante contacto directo.',
+          'En una futura implementación comercial, estas condiciones deberán ajustarse a la normativa de defensa del consumidor aplicable, sin limitar los derechos reconocidos legalmente.',
+          'Esta política representa una propuesta comercial dentro de la simulación académica.',
+        ],
+      },
+      {
+        id: 'responsabilidad-profesional',
+        title: '8. Aviso de responsabilidad profesional',
+        paragraphs: [
+          'La lista de compras digital, el registro de síntomas, la escala de Bristol y los gráficos de evolución constituyen herramientas complementarias para la práctica nutricional.',
+          'No realizan diagnósticos, no prescriben tratamientos y no sustituyen la atención de un profesional de la salud.',
+          'La interpretación de los registros y la adecuación de las recomendaciones alimentarias corresponden al profesional responsable.',
         ],
       },
     ] as LegalSectionBlock[],
@@ -1134,7 +1360,7 @@ export const CONFIG = {
       'Pago: por transferencia bancaria, fuera del Sitio. Después de verificar la matrícula y la transferencia, la titular da el alta.',
       'Vencimiento: el acceso termina en la fecha de pagado hasta, sin plazo de gracia.',
       'Baja: No hay renovación automática. Para dejar de contratar alcanza con no pagar el mes siguiente. El acceso rige hasta la fecha de pagado hasta.',
-      'Política de reembolsos y derecho de arrepentimiento: Debido a la naturaleza digital de los recursos ofrecidos en este Sitio, y conforme al artículo 1116 inciso b) del Código Civil y Comercial de la Nación, una vez que el usuario realiza el pago y se habilita su acceso, no se admiten cambios, cancelaciones ni devoluciones de dinero. El usuario acepta expresamente esta condición antes de pagar. Solo se realiza el reintegro si existe una falla técnica comprobable imputable al Sitio que impide el acceso al recurso contratado y no se resuelve en un plazo de 48 horas hábiles. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio. [COMPLETAR] revisión legal del alcance de la excepción.',
+      'Cambios, devoluciones y derecho de arrepentimiento: Los cambios de pack podrán solicitarse mediante los canales de contacto disponibles. Las solicitudes de devolución o los inconvenientes relacionados con el acceso y funcionamiento de las herramientas serán gestionados mediante contacto directo, sin limitar los derechos reconocidos legalmente al consumidor. Esto no limita el uso del BOTÓN DE ARREPENTIMIENTO del Sitio.',
       'Precios, medios de pago y facturación: Todos los precios publicados en el Sitio están expresados en pesos argentinos (ARS) e incluyen los impuestos aplicables. Se pagan por mes, por transferencia bancaria, fuera del Sitio. Una vez acreditado el pago, se emite el comprobante fiscal electrónico (Factura C) conforme a la normativa de ARCA, y se envía al correo electrónico registrado por el usuario.',
       'Reclamos: Para reclamos, ingresá a https://autogestion.produccion.gob.ar/consumidores.',
     ],

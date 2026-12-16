@@ -1,0 +1,12 @@
+alimento,marca,producto,tipo,validada,aprobadaReferencia,validacionDocumentalSinTACC,fuente,rnpa,fechaVerificacion
+Pan sin TACC,Frank’s,pan de molde Sin TACC,sin_tacc,False,True,False,https://franks.com.ar/producto/pan-de-molde/,,
+Granola sin TACC,Integra,granola Sin TACC con almendras,sin_tacc,False,True,False,https://www.ecodespensa.com.ar/productos/granola-sin-tacc-integra/,,
+Fideos de arroz,Soyarroz,fideos de arroz tradicionales 300 g,sin_tacc,False,True,False,https://newgarden.com.ar/fideos-de-arroz-tradicional-soyarroz-x-300-g-sin-tacc.html,,
+Masa de tarta sin TACC,La Salteña,tapas de pascualina libres de gluten,sin_tacc,False,True,False,https://www.lasaltena.com.ar/productos/pascualinas-libre-de-gluten/,,
+Yogur alto en proteínas,KAY,Yogur griego natural 170 g,yogur_alto_en_proteinas,False,True,False,https://www.tiendakay.com.ar/productos/yogur-griego-natural-170-gramos/,,
+Yogur alto en proteínas,Dahí,yogur proteico 190 g,yogur_alto_en_proteinas,True,True,False,https://nutrinfo.com/vademecum/16444,,
+Salsa de soja sin TACC,Dos Anclas,salsa de soja Sin TACC,sin_tacc,False,True,False,Etiqueta recopilada anteriormente; respaldo vigente pendiente,,
+Quinoa pop,Yin Yang,quinoa pop,sin_tacc,False,True,False,"Rótulo Yin Yang recuperado previamente; porción 30 g: 91 kcal, P 3 g, HC 19 g; grasas y fibra no significativas. Criterio cero de etiquetado aprobado por usuaria 15/12/2026. https://yinyangargentina.com.ar/producto/quinoa-pop-sin-azucar/; sello informado por usuaria; registro ANMAT no comprobado.",,
+Tortilla sin TACC,Jasmine,tortillas Sin TACC,sin_tacc,False,False,False,Referencia anterior; sustituida por Cabronas para el cálculo nutricional.,,
+Tortilla sin TACC,Cabronas,"Fajitas Sin TACC, 10 x 22 g",sin_tacc,False,True,False,"Rótulo Cabronas aportado por usuaria 15/12/2026; porción 22 g, 10 porciones; evidencia_cabronas.webp",,
+Galletas de arroz integral Sin TACC,Dos Hermanos,Galletas de arroz integral sin sal agregada,sin_tacc,False,True,False,Rótulo transcrito en conversación; pendiente cotejo directo,,

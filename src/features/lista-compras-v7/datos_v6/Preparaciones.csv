@@ -1,0 +1,72 @@
+codigo,origen,idOriginal,estado,comida,nombre,marcas,alimentos
+D1,original,,validada,Desayuno,"Wrap relleno de huevo, queso y espinaca",proteico|sinTACC,Fajita|Huevo|Queso Port Salut|Espinaca
+D2,original,,validada,Desayuno,Bowl de yogur con granola,proteico|sinTACC,Yogur alto en proteínas|Granola|Leche en polvo|Frutilla
+D3,original,,validada,Desayuno,"Tostadas de pan integral con ricota, espinaca y huevo",proteico|sinTACC,Pan integral|Ricota|Espinaca|Huevo
+D4,original,,validada,Desayuno,"Panqueques de avena, banana y mantequilla de maní",proteico|sinTACC,Avena|Huevo|Leche|Yogur alto en proteínas|Pasta de maní sin azúcar|Banana
+D5,adicional,,pendiente_validacion,Desayuno,"Omelette de huevo, claras, queso y tomate",,Huevo|Claras|Queso cremoso|Tomate
+D6,adicional,,pendiente_validacion,Desayuno,"Bowl de ricota, banana y nueces",,Ricota|Banana|Nueces
+D7,adicional,,pendiente_validacion,Desayuno,Tostadas sin TACC con huevo revuelto y palta,,Pan sin TACC|Huevo|Claras|Palta
+D8,adicional,,pendiente_validacion,Desayuno,Panqueques de harina de garbanzos rellenos de queso,,Harina de garbanzos|Huevo|Queso cremoso|Agua
+D9,adicional,,pendiente_validacion,Desayuno,Revuelto de tofu con tomate y espinaca,,Tofu|Tomate|Espinaca|Aceite
+D10,adicional,,pendiente_validacion,Desayuno,Galletas de arroz con ricota y frutillas,,Galletas de arroz|Ricota|Frutilla
+D11,adicional,,pendiente_validacion,Desayuno,Pudding de chía con yogur alto en proteínas y frutas,,Yogur alto en proteínas|Chía|Frutilla
+D12,adicional,,pendiente_validacion,Desayuno,"Licuado de banana, leche, yogur alto en proteínas y cacao",,Leche|Yogur alto en proteínas|Banana|Cacao
+D13,adicional,,pendiente_validacion,Desayuno,Tostadas integrales con hummus y tomate,,Pan integral|Garbanzos|Pasta de maní sin azúcar|Tomate|Aceite
+D14,adicional,,pendiente_validacion,Desayuno,"Porridge de quinoa con leche, manzana y nueces",,Quinoa|Leche|Manzana|Nueces
+D15,adicional,,pendiente_validacion,Desayuno,"Tostadas integrales con pollo, queso y tomate",,Pan integral|Pollo|Queso cremoso|Tomate
+D16,adicional,,pendiente_validacion,Desayuno,Panqueques de manzana y avena,,Avena|Manzana|Huevo|Leche|Aceite
+A1,original,,validada,Almuerzo,"Medallones de lentejas con queso, con ensalada de hojas verdes, tomate y zanahoria",sinTACC,Lentejas|Queso cremoso|Lechuga|Tomate|Zanahoria
+A2,original,,validada,Almuerzo,"Fideos de arroz salteados con tofu, brócoli, zanahoria y cebolla",,Fideos de arroz|Tofu|Brócoli|Zanahoria|Cebolla
+A3,original,,validada,Almuerzo,"Tacos integrales rellenos de porotos colorados y soja texturizada con cebolla, morrón y zanahoria",,Fajita|Porotos colorados|Soja texturizada|Cebolla|Morrón|Zanahoria
+A4,original,,validada,Almuerzo,"Arroz integral con atún, huevo duro, zanahoria, cebolla y morrón",sinTACC,Arroz integral|Atún|Huevo|Zanahoria|Cebolla|Morrón
+A4B,alternativa,A4,pendiente_validacion,Almuerzo,"Bowl de arroz integral, atún y huevo",,Arroz integral|Atún|Huevo|Tomate|Pepino|Aceite
+A5,original,,validada,Almuerzo,"Bife de carne con ensalada de lechuga, tomate y zanahoria",sinTACC,Carne vacuna (bife)|Lechuga|Tomate|Zanahoria
+A5B,alternativa,A5,pendiente_validacion,Almuerzo,"Bife de carne con ensalada de huevo, zanahoria, tomate y choclo",,Carne vacuna (bife)|Huevo|Zanahoria|Tomate|Choclo|Aceite
+A6,original,,validada,Almuerzo,"Wok de fideos de arroz con tofu, brócoli, morrón y cebolla",sinTACC,Fideos de arroz|Tofu|Brócoli|Morrón|Cebolla
+A7,original,,validada,Almuerzo,Pescado al horno con ensalada de verduras grilladas,proteico,Merluza|Zucchini|Morrón|Berenjena
+A8,original,,validada,Almuerzo,"Pizza de masa integral con pollo desmenuzado, salsa de tomate y queso",proteico,Harina integral|Pollo|Salsa de tomate|Queso cremoso|Levadura seca|Agua|Aceite
+A9,original,,validada,Almuerzo,Revuelto de zapallitos con queso y dos rodajas de pan integral,proteico,Zapallito|Queso cremoso|Pan integral|Huevo
+A9B,alternativa,A9,pendiente_validacion,Almuerzo,"Revuelto de zapallitos con queso, huevo, cebolla y morrón",,Zapallito|Huevo|Queso cremoso|Cebolla|Morrón|Aceite
+A10,original,,validada,Almuerzo,"Tarta de ricota, acelga y soja texturizada con ensalada de lechuga y tomate",proteico,Masa de tarta|Ricota|Acelga|Huevo|Lechuga|Tomate|Soja texturizada
+A11,original,,validada,Almuerzo,"Tofu salteado con quinoa, brócoli, zanahoria y morrón",proteico|sinTACC,Tofu|Quinoa|Brócoli|Zanahoria|Morrón
+A12,original,,validada,Almuerzo,"Ensalada tibia de garbanzos con huevo duro, tomate y hojas verdes",proteico|sinTACC,Garbanzos|Huevo|Tomate|Lechuga
+A13,original,,validada,Almuerzo,Tortilla de papa y zucchini con queso y ensalada de lechuga y tomate,proteico|sinTACC,Papa|Zucchini|Huevo|Queso cremoso|Lechuga|Tomate
+A14,original,,validada,Almuerzo,"Bowl de quinoa con porotos colorados, huevo duro, choclo y palta",proteico|sinTACC,Quinoa|Porotos colorados|Huevo|Choclo|Palta
+A15,adicional,,pendiente_validacion,Almuerzo,Pollo grillé con quinoa y vegetales asados,,Pollo|Quinoa|Zucchini|Morrón|Zanahoria|Aceite
+A16,adicional,,pendiente_validacion,Almuerzo,"Morrones rellenos de soja texturizada, arroz y queso",,Morrón|Soja texturizada|Arroz|Queso cremoso|Cebolla|Salsa de tomate|Aceite
+M1,original,,validada,Merienda,"Sándwich de pollo con queso, palta y tomate",proteico|sinTACC,Pan integral|Pollo|Queso Port Salut|Palta|Tomate
+M2,original,,validada,Merienda,Porridge de avena con frutillas y coco rallado,proteico|sinTACC,Avena|Leche en polvo|Leche descremada|Pasta de maní sin azúcar|Frutilla|Coco rallado
+M3,original,,validada,Merienda,"Omelet de jamón, queso, tomate y palta",proteico,Huevo|Jamón cocido|Palta|Tomate|Queso Port Salut
+M4,original,,validada,Merienda,Yogur alto en proteínas con frutas frescas y pasta de maní,proteico|sinTACC,Yogur alto en proteínas|Frutilla|Banana|Pasta de maní sin azúcar
+M5,original,,validada,Merienda,"Ensalada de huevo duro, queso cremoso, tomates cherry y remolacha",proteico|sinTACC,Huevo|Queso cremoso|Tomates cherry|Remolacha
+M6,original,,validada,Merienda,Galletas de arroz integral con ricota y tomate,proteico|sinTACC,Galletas de arroz integral Sin TACC|Ricota|Tomate
+M7,adicional,,pendiente_validacion,Merienda,"Muffins de ricota, huevo y harina de arroz",,Ricota|Huevo|Harina de arroz|Polvo de hornear
+M8,adicional,,pendiente_validacion,Merienda,"Licuado de banana, yogur alto en proteínas y cacao",,Yogur alto en proteínas|Banana|Leche|Cacao
+M9,adicional,,pendiente_validacion,Merienda,"Panqueques de banana, huevo y avena con yogur alto en proteínas",,Banana|Huevo|Yogur alto en proteínas|Avena|Aceite
+M10,adicional,,pendiente_validacion,Merienda,Hummus con bastones de zanahoria y pepino,,Garbanzos|Pasta de maní sin azúcar|Zanahoria|Pepino|Aceite
+M11,adicional,,pendiente_validacion,Merienda,Galletas de arroz con huevo y queso untable,,Galletas de arroz|Huevo|Claras|Queso untable
+M12,adicional,,pendiente_validacion,Merienda,Crepes de harina de garbanzos y espinaca rellenos de ricota,,Harina de garbanzos|Ricota|Huevo|Agua|Aceite|Espinaca
+M13,adicional,,pendiente_validacion,Merienda,"Bowl de yogur alto en proteínas, manzana y almendras",,Yogur alto en proteínas|Manzana|Almendras
+M14,adicional,,pendiente_validacion,Merienda,Tostadas integrales con pasta de maní y banana,,Pan integral|Pasta de maní sin azúcar|Banana
+M15,adicional,,pendiente_validacion,Merienda,Tostadas sin TACC con atún y palta,,Pan sin TACC|Atún|Palta
+M16,adicional,,pendiente_validacion,Merienda,Muffins de avena y manzana,,Avena|Manzana|Huevo|Leche|Polvo de hornear
+C1,original,,validada,Cena,"Omelet de huevo con espinaca, champiñones, zanahoria y cebolla",sinTACC,Huevo|Espinaca|Champiñones|Zanahoria|Cebolla
+C2,original,,validada,Cena,"Bowl de arroz integral con tofu salteado, brócoli, zanahoria, zucchini y tomate",,Arroz integral|Tofu|Brócoli|Zanahoria|Zucchini|Tomate
+C3,original,,validada,Cena,"Tarta de verduras con soja texturizada, queso gratinado y tomates cherry",sinTACC,Masa de tarta|Zucchini|Zanahoria|Cebolla|Queso cremoso|Soja texturizada|Tomates cherry
+C4,original,,validada,Cena,"Albóndigas de carne picada con arroz, zanahoria, zucchini y salsa de tomate",sinTACC,Carne picada|Arroz|Zanahoria|Zucchini|Salsa de tomate
+C5,original,,validada,Cena,Pechuga de pollo grillé con puré mixto de papa y calabaza,sinTACC,Pollo|Papa|Calabaza
+C6,original,,validada,Cena,"Garbanzos salteados con cebolla, papas y brócoli al horno",sinTACC,Garbanzos|Cebolla|Papa|Brócoli
+C7,original,,validada,Cena,"Pizza con masa sin TACC, mozzarella, tomate, berenjena asada, aceitunas verdes, huevo duro y soja texturizada",sinTACC,Premezcla sin TACC|Mozzarella|Berenjena|Tomate|Aceitunas|Huevo|Soja texturizada
+C8,original,,validada,Cena,Omelette de dos huevos con queso cremoso y rodajas de tomate,proteico,Huevo|Queso cremoso|Tomate
+C9,original,,validada,Cena,"Ensalada de pollo desmenuzado con quinoa, arroz, queso en cubos y verduras asadas",proteico,Pollo|Quinoa|Arroz|Queso cremoso|Zucchini|Morrón|Berenjena
+C9B,alternativa,C9,pendiente_validacion,Cena,"Ensalada de pollo, quinoa y vegetales",,Pollo|Quinoa|Tomate|Rúcula|Zanahoria|Palta|Aceite
+C10,original,,validada,Cena,"Ensalada completa de lentejas con tofu, huevo duro y zanahoria rallada",proteico,Lentejas|Tofu|Huevo|Zanahoria
+C11,original,,validada,Cena,"Hamburguesas caseras de legumbres con soja texturizada y ensalada de choclo, huevo y zanahoria",proteico,Lentejas|Soja texturizada|Choclo|Huevo|Zanahoria
+C11B,alternativa,C11,pendiente_validacion,Cena,Hamburguesas de lentejas y soja texturizada con batatas al horno,,Lentejas|Soja texturizada|Huevo|Harina de garbanzos|Batata|Lechuga|Aceite
+C12,original,,validada,Cena,"Milanesa de berenjena y espinaca gratinadas con queso, con ensalada de choclo y tomates cherry",proteico|sinTACC,Berenjena|Espinaca|Queso cremoso|Choclo|Tomates cherry|Huevo|Rebozador
+C12B,alternativa,C12,pendiente_validacion,Cena,"Zucchini rellenos de ricota y espinaca, gratinados con queso",,Zucchini|Ricota|Espinaca|Queso cremoso|Huevo|Aceite
+C13,original,,validada,Cena,"Guiso de lentejas con zanahoria en cubos, puré de calabaza y cebolla salteada",proteico|sinTACC,Lentejas|Zanahoria|Calabaza|Cebolla
+C13B,alternativa,C13,pendiente_validacion,Cena,"Lentejas guisadas con zanahoria, cebolla y huevo duro",,Lentejas|Huevo|Zanahoria|Cebolla|Salsa de tomate|Aceite
+C14,original,,validada,Cena,"Salteado de tofu con zucchini, morrón y choclo",proteico|sinTACC,Tofu|Zucchini|Morrón|Choclo
+C15,original,,validada,Cena,"Ensalada de quinoa con garbanzos, queso cremoso en cubos, tomates cherry y zanahoria",proteico|sinTACC,Quinoa|Garbanzos|Queso cremoso|Tomates cherry|Zanahoria
+C16,adicional,,pendiente_validacion,Cena,"Pizza con base de harina de garbanzos, ricota, espinaca, queso y soja texturizada",,Harina de garbanzos|Ricota|Queso cremoso|Espinaca|Salsa de tomate|Soja texturizada|Agua|Aceite

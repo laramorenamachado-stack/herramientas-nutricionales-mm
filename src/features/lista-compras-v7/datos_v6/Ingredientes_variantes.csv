@@ -1,0 +1,76 @@
+codigo,alimento,cantidad,unidad,estado,medidaCasera,rendimiento,rendimientoRevisado,referenciaComposicion,observacion,cantidadAprobada
+D1,Tortilla sin TACC,40,g,no_aplica,,,False,tortilla sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D1,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D1,Queso Port Salut,40,g,no_aplica,,,False,queso port salut,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D1,Espinaca,40,g,no_aplica,3/4 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D2,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D2,Granola sin TACC,40,g,no_aplica,,,False,granola sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D2,Leche en polvo,20,g,no_aplica,,,False,leche en polvo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D2,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D3,Pan sin TACC,50,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D3,Ricota,100,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D3,Espinaca,30,g,no_aplica,2/3 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D3,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D4,Harina de arroz,40,g,no_aplica,,,False,harina de arroz,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D4,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D4,Leche,50,ml,no_aplica,,,False,leche,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D4,Yogur alto en proteínas,100,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D4,Pasta de maní sin azúcar,20,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D4,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D13,Pan sin TACC,60,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D13,Garbanzos,100,g,cocido,1/2 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D13,Pasta de maní sin azúcar,10,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D13,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D13,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D15,Pan sin TACC,60,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D15,Pollo,80,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D15,Queso cremoso,30,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D15,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D16,Harina de arroz,50,g,no_aplica,,,False,harina de arroz,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+D16,Manzana,120,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D16,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D16,Leche,50,ml,no_aplica,1/4 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+D16,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A3,Tortilla sin TACC,80,g,no_aplica,,,False,tortilla sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+A3,Porotos colorados,100,g,cocido,,,False,porotos cocidos,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Soja texturizada,30,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Cebolla,20,g,no_aplica,,,False,cebolla,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Morrón,20,g,no_aplica,,,False,morrón,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Zanahoria,20,g,no_aplica,,,False,zanahoria,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A9,Zapallito,200,g,no_aplica,,,False,zapallito,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A9,Queso cremoso,60,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A9,Pan sin TACC,50,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+A9,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A10,Masa de tarta sin TACC,60,g,no_aplica,,,False,masa de tarta sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+A10,Ricota,120,g,no_aplica,,,False,ricota,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A10,Acelga,100,g,no_aplica,,,False,acelga,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A10,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A10,Lechuga,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,lechuga,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+A10,Tomate,80,g,no_aplica,,,False,tomate,Gramaje aprobado por Morena 15/12/2026,True
+A10,Soja texturizada,10,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+M1,Pan sin TACC,50,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+M1,Pollo,80,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M1,Queso Port Salut,40,g,no_aplica,,,False,queso port salut,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M1,Palta,40,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M1,Tomate,50,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M2,Quinoa pop,40,g,no_aplica,,,False,quinoa pop,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+M2,Leche en polvo,20,g,no_aplica,,,False,leche en polvo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M2,Leche descremada,200,ml,no_aplica,,,False,leche descremada,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M2,Pasta de maní sin azúcar,15,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M2,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M2,Coco rallado,10,g,no_aplica,,,False,coco rallado,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M14,Pan sin TACC,60,g,no_aplica,,,False,pan sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+M14,Pasta de maní sin azúcar,20,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M14,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M16,Harina de arroz,50,g,no_aplica,,,False,harina de arroz,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+M16,Manzana,100,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M16,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M16,Leche,50,ml,no_aplica,1/4 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+M16,Polvo de hornear,3,g,no_aplica,,,False,polvo de hornear,Gramaje operativo aprobado por Morena (igual a la preparación base),True
+C3,Masa de tarta sin TACC,60,g,no_aplica,,,False,masa de tarta sin TACC,Sustitución aprobada. Gramaje aprobado como estimación operativa sin ensayo experimental (decisión del 14/12/2026). Sin medida casera: pendiente de resolución nutricional,True
+C3,Zucchini,60,g,no_aplica,,,False,zucchini,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Zanahoria,40,g,no_aplica,,,False,zanahoria,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Cebolla,30,g,no_aplica,,,False,cebolla,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Queso cremoso,40,g,no_aplica,,,False,queso cremoso,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Soja texturizada,30,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Tomates cherry,80,g,no_aplica,,,False,tomates cherry,Gramaje operativo aprobado por Morena (igual a la preparación base),True

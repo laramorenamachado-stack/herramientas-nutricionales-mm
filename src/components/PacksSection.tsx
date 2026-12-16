@@ -1,5 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDown, Check, ChevronDown, RotateCcw } from 'lucide-react';
+import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw, CalendarDays, MonitorSmartphone, LockKeyhole, CalendarCheck, ExternalLink } from 'lucide-react';
+import { ComparacionEconomica } from './ComparacionEconomica';
+import { mensajeRecomendacion, recomendarPack } from '../utils/comparacionPacks';
+import { recomendarPackQuiz, type RespuestaQuiz } from '../utils/recomendacionQuiz';
 import {
   CONFIG,
   PackConfig,
@@ -68,41 +71,27 @@ export const PacksSection: React.FC = () => {
 
   // a) Mini cuestionario Encontrá tu pack (3 preguntas, no se guarda ni se envía)
   const [quizStep, setQuizStep] = useState<number>(0);
-  const [quizAnswers, setQuizAnswers] = useState<PackId[]>([]);
+  const [quizAnswers, setQuizAnswers] = useState<RespuestaQuiz[]>([]);
+  const tabsRef = useRef<HTMLDivElement | null>(null);
+  const quizRef = useRef<HTMLDivElement | null>(null);
+  // Altura del carrusel móvil: sigue a la tarjeta visible y no reserva la del pack más largo
+  const [calenduAbierto, setCalenduAbierto] = useState(false);
+  const [carouselHeight, setCarouselHeight] = useState<number | undefined>(undefined);
 
   // b/c) Carrusel móvil
-  const [activeMobileIndex, setActiveMobileIndex] = useState(1);
+  // Ningún pack parte con ventaja: el carrusel empieza en el primero y solo el cuestionario cambia el foco.
+  const [activeMobileIndex, setActiveMobileIndex] = useState(0);
 
-  // d) Escalera de packs (al cargar muestra el Pack Educativo)
-  const [activeLadderId, setActiveLadderId] = useState<PackId>('educativo');
+  // d) Escalera de packs (al cargar muestra el primer pack, sin recomendación predeterminada)
+  const [activeLadderId, setActiveLadderId] = useState<PackId>('basico');
 
   // e) Armá tu combinación (50 recursos, solo en memoria)
   const [selectedResourceIds, setSelectedResourceIds] = useState<string[]>([]);
   const [totalAnimKey, setTotalAnimKey] = useState(0);
 
-  // Centrar la tarjeta del medio al cargar en celular
-  useEffect(() => {
-    const container = carouselRef.current;
-    const middleCard = packRefs.current.educativo;
-    if (!container || !middleCard) return;
-
-    const centerMiddleCard = () => {
-      if (window.innerWidth < 768) {
-        const targetScrollLeft =
-          middleCard.offsetLeft -
-          (container.clientWidth - middleCard.clientWidth) / 2;
-        container.scrollLeft = Math.max(0, targetScrollLeft);
-        setActiveMobileIndex(1);
-      }
-    };
-
-    const raf = requestAnimationFrame(centerMiddleCard);
-    return () => cancelAnimationFrame(raf);
-  }, []);
-
   const handleCarouselScroll = () => {
     const container = carouselRef.current;
-    if (!container || window.innerWidth >= 768) return;
+    if (!container || window.innerWidth >= 1024) return;
     const children = Array.from(container.children) as HTMLElement[];
     const containerCenter = container.scrollLeft + container.clientWidth / 2;
 
@@ -135,6 +124,20 @@ export const PacksSection: React.FC = () => {
     setActiveMobileIndex(index);
   };
 
+  // Lleva a la tarjeta de un pack. En celular y tablet activa antes su pestaña.
+  const irAlPack = (packId: PackId) => {
+    const reduced = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    const behavior: ScrollBehavior = reduced ? 'auto' : 'smooth';
+    if (window.innerWidth < 1024) {
+      scrollToPackIndex(CONFIG.PACKS.findIndex((p) => p.id === packId));
+      tabsRef.current?.scrollIntoView?.({ behavior, block: 'start' });
+    } else {
+      packRefs.current[packId]?.scrollIntoView?.({ behavior, block: 'start' });
+    }
+  };
+
   const openPackInLadder = (packId: PackId) => {
     setActiveLadderId(packId);
     const reduced = window.matchMedia(
@@ -147,15 +150,24 @@ export const PacksSection: React.FC = () => {
     });
   };
 
-  // Lógica del mini cuestionario (empate => Pack Educativo)
-  const handleQuizAnswer = (packId: PackId) => {
-    const nextAnswers = [...quizAnswers.slice(0, quizStep), packId];
+  // Lógica del cuestionario: cada respuesta suma su peso al pack al que apunta
+  const handleQuizAnswer = (opt: {
+    label: string;
+    packId: PackId | null;
+    peso?: number;
+  }) => {
+    const respuesta: RespuestaQuiz = {
+      label: opt.label,
+      packId: opt.packId,
+      peso: opt.peso,
+    };
+    const nextAnswers = [...quizAnswers.slice(0, quizStep), respuesta];
     setQuizAnswers(nextAnswers);
-    if (quizStep < CONFIG.QUIZ_QUESTIONS.length - 1) {
-      setQuizStep(quizStep + 1);
-    } else {
-      setQuizStep(CONFIG.QUIZ_QUESTIONS.length);
-    }
+    setQuizStep(
+      quizStep < CONFIG.QUIZ_QUESTIONS.length - 1
+        ? quizStep + 1
+        : CONFIG.QUIZ_QUESTIONS.length
+    );
   };
 
   const resetQuiz = () => {
@@ -163,26 +175,14 @@ export const PacksSection: React.FC = () => {
     setQuizStep(0);
   };
 
-  const recommendedPack = useMemo<PackConfig>(() => {
-    const scores: Record<PackId, number> = {
-      basico: 0,
-      educativo: 0,
-      integral: 0,
-    };
-    quizAnswers.forEach((p) => {
-      scores[p] += 1;
-    });
-
-    const maxScore = Math.max(scores.basico, scores.educativo, scores.integral);
-    const winners = (['basico', 'educativo', 'integral'] as PackId[]).filter(
-      (id) => scores[id] === maxScore
-    );
-
-    const winnerId: PackId = winners.length > 1 ? 'educativo' : winners[0];
-    return (
-      CONFIG.PACKS.find((p) => p.id === winnerId) || CONFIG.PACKS[1]
-    );
-  }, [quizAnswers]);
+  const resultadoQuiz = useMemo(
+    () => recomendarPackQuiz(quizAnswers),
+    [quizAnswers]
+  );
+  const recommendedPack =
+    CONFIG.PACKS.find((p) => p.id === resultadoQuiz.packId) || CONFIG.PACKS[0];
+  const quizTie = resultadoQuiz.empate;
+  const quizMatches = resultadoQuiz.coincidencias;
 
   // e) Armá tu combinación (50 recursos)
   const toggleResource = (id: string) => {
@@ -214,26 +214,12 @@ export const PacksSection: React.FC = () => {
     integralPack.price / CONFIG.INDIVIDUAL_RESOURCE_PRICE
   ); // 16
 
-  const thresholdMessage = useMemo(() => {
-    if (selectedCount >= integralThreshold) {
-      return `Con ${integralThreshold} pagás lo mismo que el ${integralPack.name}, que trae ${integralPack.resourcesCount}.`;
-    }
-    if (selectedCount >= educativoThreshold) {
-      return `Con ${educativoThreshold} pagás lo mismo que el ${educativoPack.name}, que trae ${educativoPack.resourcesCount}.`;
-    }
-    if (selectedCount >= basicoThreshold) {
-      return `Con ${basicoThreshold} pagás lo mismo que el ${basicoPack.name}, que trae ${basicoPack.resourcesCount}.`;
-    }
-    return null;
-  }, [
-    selectedCount,
-    basicoThreshold,
-    educativoThreshold,
-    integralThreshold,
-    basicoPack,
-    educativoPack,
-    integralPack,
-  ]);
+  // Recomienda el pack más barato que incluye todo lo elegido y no cuesta más que comprarlo por separado
+  const recomendacion = useMemo(
+    () => recomendarPack(selectedResourceIds),
+    [selectedResourceIds]
+  );
+  const thresholdMessage = mensajeRecomendacion(recomendacion);
 
   const comboBarPct = Math.min(
     100,
@@ -247,6 +233,56 @@ export const PacksSection: React.FC = () => {
   const currentQuestion = !isQuizResult
     ? CONFIG.QUIZ_QUESTIONS[quizStep]
     : null;
+
+  useEffect(() => {
+    const medir = () => {
+      if (window.innerWidth >= 1024) {
+        setCarouselHeight(undefined);
+        return;
+      }
+      const activa = packRefs.current[CONFIG.PACKS[activeMobileIndex].id];
+      // 20 px: relleno superior e inferior del carrusel
+      if (activa && activa.offsetHeight > 0) setCarouselHeight(activa.offsetHeight + 20);
+    };
+    medir();
+    window.addEventListener('resize', medir);
+    const activa = packRefs.current[CONFIG.PACKS[activeMobileIndex].id];
+    const observador =
+      typeof ResizeObserver !== 'undefined' && activa
+        ? new ResizeObserver(medir)
+        : null;
+    if (observador && activa) observador.observe(activa);
+    return () => {
+      window.removeEventListener('resize', medir);
+      observador?.disconnect();
+    };
+  }, [activeMobileIndex]);
+
+  // Único destaque de las tarjetas: el pack sugerido, y solo mientras hay un resultado del cuestionario
+  const recommendedId: PackId | null = isQuizResult ? recommendedPack.id : null;
+
+  // Al terminar el cuestionario: lleva al pack sugerido. En celular y tablet activa su pestaña.
+  useEffect(() => {
+    if (!recommendedId) return;
+    const reduced = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    const behavior: ScrollBehavior = reduced ? 'auto' : 'smooth';
+    const index = CONFIG.PACKS.findIndex((p) => p.id === recommendedId);
+    const raf = requestAnimationFrame(() => {
+      if (window.innerWidth < 1024) {
+        scrollToPackIndex(index);
+        tabsRef.current?.scrollIntoView?.({ behavior, block: 'start' });
+      } else {
+        packRefs.current[recommendedId]?.scrollIntoView?.({
+          behavior,
+          block: 'start',
+        });
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [recommendedId]);
 
   return (
     <section
@@ -264,19 +300,27 @@ export const PacksSection: React.FC = () => {
             Elegí el pack que mejor acompaña tus consultas
           </h2>
           <p className="mt-3 text-[17px] leading-[1.6] text-[#4A5A4E]">
-            Cada pack se paga por mes. Los recursos son digitales, se ven dentro
-            de la microapp con la cuenta del usuario y no se descargan.
+            Tres packs acumulativos con precio mensual. Cada uno incluye al anterior.
           </p>
         </div>
 
         {/* a) Mini cuestionario Encontrá tu pack */}
-        <div className="mt-10 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
+        <div id="encontra-tu-pack" ref={quizRef} className="mt-10 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-[17px] font-bold text-[#5F6B31]">
               Encontrá tu pack
             </p>
             <p className="mt-1 text-[17px] text-[#4A5A4E]">
               Tus respuestas no se guardan ni se envían.
+            </p>
+            <p className="mt-1">
+              <a
+                href="#tarjetas-packs"
+                data-testid="omitir-cuestionario"
+                className="inline-flex min-h-[44px] items-center text-[16px] font-bold text-[#4A5A4E] underline underline-offset-4 hover:text-[#932741]"
+              >
+                Ver todos los packs
+              </a>
             </p>
 
             <div
@@ -316,7 +360,7 @@ export const PacksSection: React.FC = () => {
                   <button
                     key={opt.id}
                     type="button"
-                    onClick={() => handleQuizAnswer(opt.packId)}
+                    onClick={() => handleQuizAnswer(opt)}
                     className="flex min-h-[88px] flex-col justify-center rounded-xl border-2 border-[#1F4036]/25 bg-[#F8F4E4] p-5 text-left transition-colors duration-200 hover:border-[#1F4036] hover:bg-[#FBE9C0]/60 active:scale-[0.99]"
                   >
                     <span className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
@@ -325,6 +369,19 @@ export const PacksSection: React.FC = () => {
                   </button>
                 ))}
               </div>
+
+              {quizStep > 0 && (
+                <div className="mt-4 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setQuizStep(quizStep - 1)}
+                    className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                  >
+                    <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <span>Volver a la pregunta anterior</span>
+                  </button>
+                </div>
+              )}
             </div>
           ) : (
             <div className="panel-slide mx-auto mt-6 max-w-xl rounded-2xl border-2 border-[#1F4036] bg-[#F8F4E4] p-6 text-center shadow-sm">
@@ -340,14 +397,49 @@ export const PacksSection: React.FC = () => {
               <p className="mt-3 text-[22px] font-bold tabular-nums text-[#1A2B26]">
                 {formatArsPrice(recommendedPack.price)}
               </p>
+              {recommendedPack.id === 'integral' && (
+                <p className="mt-2 text-[16px] leading-[1.5] text-[#4A5A4E]">
+                  Suma el acceso a Calendu, una aplicación externa de gestión de
+                  turnos que no se cuenta entre los 50 recursos.
+                </p>
+              )}
+
+              <div className="mt-4 text-left" data-testid="explicacion-quiz">
+                <p className="text-[17px] font-bold text-[#1F4036]">
+                  Por qué se ajusta a tus respuestas
+                </p>
+                {quizTie && (
+                  <p className="mt-1 text-[17px] leading-[1.55] text-[#4A5A4E]">
+                    Tus respuestas se reparten entre packs distintos. Como los
+                    packs son acumulativos, el {recommendedPack.name} cubre lo
+                    que marcaste en cada uno.
+                  </p>
+                )}
+                {quizMatches.length > 0 && (
+                  <ul className="mt-1 list-disc space-y-1 pl-5 text-[17px] leading-[1.55] text-[#4A5A4E]">
+                    {quizMatches.map((m) => (
+                      <li key={m}>{m}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
 
               <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
                 <button
                   type="button"
-                  onClick={() => openPackInLadder(recommendedPack.id)}
+                  onClick={() => irAlPack(recommendedPack.id)}
                   className="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-[#1F4036] px-6 py-2.5 text-[17px] font-bold text-[#F8F4E4] transition-colors hover:bg-[#1A2B26]"
                 >
                   Ver este pack
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setQuizStep(CONFIG.QUIZ_QUESTIONS.length - 1)}
+                  className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                >
+                  <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span>Cambiar la última respuesta</span>
                 </button>
 
                 <button
@@ -363,9 +455,44 @@ export const PacksSection: React.FC = () => {
           )}
         </div>
 
+        {/* Resultado del cuestionario: único foco sobre las tarjetas */}
+        {recommendedId && (
+          <div
+            role="status"
+            aria-live="polite"
+            data-testid="banner-recomendacion"
+            className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center text-[17px] text-[#1A2B26] lg:mt-10"
+          >
+            <p>
+              Pack sugerido según tus respuestas:{' '}
+              <strong className="text-[#932741]">{recommendedPack.name}</strong>
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                resetQuiz();
+                quizRef.current?.scrollIntoView?.({
+                  behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+                  block: 'start',
+                });
+              }}
+              className="inline-flex min-h-[44px] items-center gap-2 font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+            >
+              <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>Volver a responder</span>
+            </button>
+          </div>
+        )}
+
         {/* Controles táctiles para carrusel móvil */}
+        {/* Contenedor visual: selector, tarjetas y características comunes */}
         <div
-          className="mt-10 flex items-center justify-center gap-2 md:hidden"
+          data-testid="contenedor-packs"
+          className="mt-6 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/45 p-3 sm:p-6 lg:p-8"
+        >
+        <div
+          ref={tabsRef}
+          className="mt-8 flex items-center justify-center gap-2 lg:hidden"
           role="tablist"
           aria-label="Navegar entre packs en celular"
         >
@@ -387,14 +514,16 @@ export const PacksSection: React.FC = () => {
           ))}
         </div>
 
-        {/* b) y c) Tres tarjetas de packs (sin botón ni enlace debajo; al tocar baja a la escalera) */}
+        {/* b) y c) Tres tarjetas de packs con la misma jerarquía (sin botón ni enlace debajo; al tocar baja a la escalera) */}
         <div
+          id="tarjetas-packs"
           ref={carouselRef}
+          style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 md:mt-12 md:grid md:grid-cols-[1fr_1.12fr_1fr] md:items-stretch md:gap-6 md:overflow-visible md:px-0 md:pb-0"
+          className={`no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] ${calenduAbierto ? 'lg:items-start' : 'lg:items-stretch'} lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
         >
           {CONFIG.PACKS.map((pack) => {
-            const isMiddle = pack.featured;
+            const isRecommended = recommendedId === pack.id;
             const imageUrl = pack.imageUrl.trim();
 
             return (
@@ -403,76 +532,167 @@ export const PacksSection: React.FC = () => {
                 ref={(el) => {
                   packRefs.current[pack.id] = el;
                 }}
-                tabIndex={0}
-                role="button"
-                aria-label={`${pack.name}, ${formatArsPrice(
-                  pack.price
-                )}. Tocá o presioná Enter para abrir su detalle en la escalera de packs`}
+                aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
+                data-recomendado={isRecommended ? 'true' : undefined}
                 onClick={() => openPackInLadder(pack.id)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    openPackInLadder(pack.id);
-                  }
-                }}
-                className={`pack-card-tilt flex shrink-0 snap-center cursor-pointer flex-col rounded-2xl p-6 text-left md:w-auto md:max-w-none ${
-                  isMiddle
-                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[3px] border-[#932741] bg-[#FBE9C0] shadow-md md:my-0 md:px-7 md:py-9'
-                    : 'my-2 w-[82vw] max-w-[348px] border border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm md:my-5 md:py-7'
+                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id !== 'integral' && calenduAbierto ? 'lg:row-span-4' : 'lg:row-span-5'} lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                  isRecommended
+                    ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
+                    : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
                 }`}
               >
-                <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
-                  {imageUrl ? (
-                    <img
-                      src={imageUrl}
-                      alt={pack.name}
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="block aspect-[4/3] w-full object-cover"
-                    />
-                  ) : (
-                    <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
-                      <span className="text-[17px] font-bold text-[#1A2B26]">
-                        [COMPLETAR] imagen del pack
-                      </span>
-                    </div>
-                  )}
+                {/* 1. Fotografía y nombre */}
+                <div>
+                  <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
+                    {imageUrl ? (
+                      <img
+                        src={imageUrl}
+                        alt={pack.imageAlt ?? pack.name}
+                        width={1200}
+                        height={900}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        className="block aspect-[4/3] w-full object-cover"
+                      />
+                    ) : (
+                      <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
+                        <span className="text-[17px] font-bold text-[#1A2B26]">
+                          Imagen del pack
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                  <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
+                    {pack.name}
+                    {isRecommended && (
+                      <span className="sr-only"> (pack sugerido según tus respuestas)</span>
+                    )}
+                  </h3>
                 </div>
 
-                <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
-                  {pack.name}
-                </h3>
-
+                {/* 2. Beneficio principal */}
                 <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
                   {pack.bajada}
                 </p>
 
-                <p className="mt-4 text-[22px] font-bold tabular-nums text-[#1A2B26]">
-                  {formatArsPrice(pack.price)}
-                </p>
+                {/* 3 y 4. Precio mensual y cantidad de recursos */}
+                <div className="mt-4">
+                  <p className="text-[24px] font-bold tabular-nums text-[#1A2B26]">
+                    {formatArsPrice(pack.price)}
+                  </p>
+                  <div
+                    className="my-2.5 h-[2px] w-12 bg-[#E8742A]"
+                    aria-hidden="true"
+                  />
+                  <p
+                    data-testid="recursos-pack"
+                    className="text-[17px] font-bold text-[#1F4036]"
+                  >
+                    {pack.resourcesCount} recursos digitales
+                  </p>
+                </div>
 
-                <div
-                  className="my-4 h-[2px] w-12 bg-[#E8742A]"
-                  aria-hidden="true"
-                />
+                {/* 5 y 6. Descripción breve y recursos acumulativos */}
+                <div className="mt-4">
+                  <p className="text-[15px] leading-[1.55] text-[#1A2B26]">
+                    {pack.description}
+                  </p>
+                  {pack.incluye && (
+                    <p
+                      data-testid="incluye-pack"
+                      className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
+                    >
+                      {pack.incluye}
+                    </p>
+                  )}
 
-                <p className="text-[17px] font-bold text-[#1F4036]">
-                  Recursos: {pack.resourcesLabel}
-                </p>
+                </div>
 
-                <p className="mt-3 text-[15px] leading-[1.5] text-[#4A5A4E]">
-                  Membresía mensual · Acceso online dentro de la microapp
-                </p>
+                {/* 7. Beneficio exclusivo, solo en el Pack Integral: recuadro compacto desplegable */}
+                {pack.id === 'integral' && (
+                  <div
+                    data-testid="bloque-calendu"
+                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
+                      {CONFIG.CALENDU.kicker}
+                    </p>
+                    <div className="mt-1 flex items-start gap-2">
+                      <CalendarCheck className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]" strokeWidth={1.75} aria-hidden="true" />
+                      <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">{CONFIG.CALENDU.title}</p>
+                    </div>
+                    <button
+                      type="button"
+                      aria-expanded={calenduAbierto}
+                      aria-controls="calendu-detalle"
+                      onClick={() => setCalenduAbierto((v) => !v)}
+                      className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                    >
+                      {calenduAbierto ? 'Ver menos' : 'Ver más'}
+                      <ChevronDown className={`h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none ${calenduAbierto ? 'rotate-180' : ''}`} aria-hidden="true" />
+                    </button>
+                    <div id="calendu-detalle" hidden={!calenduAbierto}>
+                      <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">{CONFIG.CALENDU.subtitle}</p>
+                      <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
+                        {CONFIG.CALENDU.beneficios.map((b) => (
+                          <li key={b}>{b}</li>
+                        ))}
+                      </ul>
+                      <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
+                        {CONFIG.CALENDU.text} {CONFIG.CALENDU.externo}
+                      </p>
+                      <a
+                        href={CONFIG.CALENDU.webUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                      >
+                        {CONFIG.CALENDU.webLabel}
+                        <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        <span className="sr-only">(se abre en una pestaña nueva)</span>
+                      </a>
+                    </div>
+                  </div>
+                )}
               </article>
             );
           })}
         </div>
 
+        {/* Franja informativa común: única aparición de las condiciones de acceso dentro de la sección de packs */}
+        <ul
+          data-testid="franja-comun"
+          aria-label="Condiciones comunes a todos los packs"
+          className="mx-auto mt-8 flex max-w-5xl flex-col items-center justify-center gap-x-10 gap-y-3 text-[#1F4036] sm:flex-row sm:flex-wrap lg:flex-nowrap"
+        >
+          {[
+            { Icono: CalendarDays, texto: 'Membresía mensual' },
+            { Icono: MonitorSmartphone, texto: 'Acceso online a la plataforma' },
+            { Icono: LockKeyhole, texto: 'Recursos digitales no descargables' },
+          ].map(({ Icono, texto }) => (
+            <li key={texto} className="flex items-center gap-2.5 text-[16px] font-bold leading-snug sm:text-[17px]">
+              <Icono className="h-5 w-5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+              <span>{texto}</span>
+            </li>
+          ))}
+        </ul>
+
+        <p
+          data-testid="nota-franja"
+          className="mx-auto mt-3 max-w-3xl text-center text-[14px] leading-[1.5] text-[#4A5A4E]"
+        >
+          Los materiales educativos no se descargan. Las herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas.
+        </p>
+        </div>
+
+
         {/* d) Escalera de packs + Panel de detalle + Tabla comparativa */}
         <div
           id="escalera-packs"
           ref={ladderRef}
-          className="section-reveal mt-16 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
+          className="section-reveal mt-16 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
         >
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-3xl">
@@ -525,17 +745,8 @@ export const PacksSection: React.FC = () => {
               }`}
             >
               <span className="block text-[17px] font-bold">
-                3. Pack Integral · 50 recursos, más el acceso a Calendu ·{' '}
+                3. Pack Integral · 50 recursos y acceso a Calendu ·{' '}
                 {formatArsPrice(integralPack.price)}
-              </span>
-              <span
-                className={`block text-[15px] ${
-                  activeLadderId === 'integral'
-                    ? 'text-[#FBE9C0]'
-                    : 'text-[#4A5A4E]'
-                }`}
-              >
-                Membresía mensual · Acceso online dentro de la microapp
               </span>
             </button>
 
@@ -554,15 +765,6 @@ export const PacksSection: React.FC = () => {
                   2. Pack Educativo · 37 recursos ·{' '}
                   {formatArsPrice(educativoPack.price)}
                 </span>
-                <span
-                  className={`block text-[15px] ${
-                    activeLadderId === 'educativo'
-                      ? 'text-[#FBE9C0]'
-                      : 'text-[#4A5A4E]'
-                  }`}
-                >
-                  Membresía mensual · Acceso online dentro de la microapp
-                </span>
               </button>
 
               <div className="mt-3 rounded-xl border border-[#1F4036]/40 bg-[#F8F4E4] p-3.5">
@@ -579,15 +781,6 @@ export const PacksSection: React.FC = () => {
                   <span className="block text-[17px] font-bold">
                     1. Pack Básico · 15 recursos ·{' '}
                     {formatArsPrice(basicoPack.price)}
-                  </span>
-                  <span
-                    className={`block text-[15px] ${
-                      activeLadderId === 'basico'
-                        ? 'text-[#F8F4E4]'
-                        : 'text-[#4A5A4E]'
-                    }`}
-                  >
-                    Membresía mensual · Acceso online dentro de la microapp
                   </span>
                 </button>
               </div>
@@ -621,14 +814,21 @@ export const PacksSection: React.FC = () => {
               Recursos: {activeLadderPack.resourcesLabel}
             </p>
 
+            {activeLadderPack.orientadoA && (
+              <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
+                {activeLadderPack.orientadoA}
+              </p>
+            )}
+
             <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
               {activeLadderPack.description}
             </p>
+            {activeLadderPack.incluye && (
+              <p className="mt-2 text-[17px] font-bold leading-[1.6] text-[#1F4036]">
+                {activeLadderPack.incluye}
+              </p>
+            )}
 
-            <p className="mt-2 text-[15px] text-[#4A5A4E]">
-              Membresía mensual · Acceso online dentro de la microapp · Los
-              recursos son digitales y no se descargan.
-            </p>
 
             {activeLadderPack.itemGroups ? (
               <div
@@ -644,32 +844,41 @@ export const PacksSection: React.FC = () => {
                       {grp.title}
                     </p>
                     {grp.title === 'Gestor de turnos Calendu' ? (
-                      <div className="mt-3 space-y-2.5 text-[17px] leading-[1.6] text-[#1A2B26]">
-                        <p>
-                          Calendu es una aplicación para gestionar turnos,
-                          pensada para profesionales de la salud.
+                      <div
+                        data-testid="detalle-calendu"
+                        className="mt-3 space-y-2.5 text-[17px] leading-[1.6] text-[#1A2B26]"
+                      >
+                        <p className="flex items-center gap-2 font-bold text-[#782438]">
+                          <CalendarCheck className="h-5 w-5 shrink-0" aria-hidden="true" />
+                          {CONFIG.CALENDU.kicker}: {CONFIG.CALENDU.title}
+                        </p>
+                        <p>{CONFIG.CALENDU.subtitle} {CONFIG.CALENDU.text}</p>
+                        <p className="text-[16px] text-[#4A5A4E]">
+                          {CONFIG.CALENDU.externo} No se cuenta entre los 50
+                          recursos nutricionales y las condiciones de uso son las
+                          de Calendu.
                         </p>
                         <ul className="space-y-1.5 text-[16px]">
                           <li>
-                            Conocé Calendu:{' '}
                             <a
                               href={CONFIG.CALENDU.webUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
+                              className="inline-flex min-h-[44px] items-center font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
                             >
-                              www.calendu.com.ar
+                              {CONFIG.CALENDU.webLabel}
+                              <span className="sr-only"> (se abre en una pestaña nueva)</span>
                             </a>
                           </li>
                           <li>
-                            Calendu APP:{' '}
                             <a
                               href={CONFIG.CALENDU.appUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="break-all font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
+                              className="inline-flex min-h-[44px] items-center font-bold text-[#1F4036] underline underline-offset-4 hover:text-[#932741]"
                             >
-                              https://app.calendu.com.ar
+                              {CONFIG.CALENDU.appCtaLabel}
+                              <span className="sr-only"> (se abre en una pestaña nueva)</span>
                             </a>
                           </li>
                         </ul>
@@ -815,7 +1024,7 @@ export const PacksSection: React.FC = () => {
                 </tr>
                 <tr>
                   <th scope="row" className="px-4 py-3.5 font-bold">
-                    Gestor de turnos Calendu
+                    Acceso a Calendu (aplicación externa)
                   </th>
                   <td className="px-4 py-3.5">No</td>
                   <td className="px-4 py-3.5">No</td>
@@ -825,6 +1034,9 @@ export const PacksSection: React.FC = () => {
             </table>
           </div>
         </div>
+
+        {/* d2) Comparación económica interactiva, sobre una escala común */}
+        <ComparacionEconomica />
 
         {/* e) Bloque Armá tu combinación (50 recursos, fondo oliva claro, sin botón propio) */}
         <div className="mt-12">
@@ -850,7 +1062,7 @@ export const PacksSection: React.FC = () => {
                 <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
                   Cada recurso cuesta{' '}
                   {formatArsPrice(CONFIG.INDIVIDUAL_RESOURCE_PRICE)}. Son 50
-                  recursos individuales. El gestor de turnos Calendu no se vende
+                  recursos individuales. El acceso a Calendu no se vende
                   suelto. Comprar recursos individuales no incluye ningún pack.
                 </p>
               </div>
@@ -906,14 +1118,25 @@ export const PacksSection: React.FC = () => {
                   </div>
                 </div>
 
-                {thresholdMessage && (
-                  <p
-                    role="status"
-                    className="mt-3 rounded-md border border-[#932741] bg-[#FBE9C0] px-3 py-2 text-[17px] font-bold leading-[1.5] text-[#1A2B26]"
-                  >
-                    {thresholdMessage}
-                  </p>
-                )}
+                <div role="status" aria-live="polite" data-testid="recomendacion-economica">
+                  {thresholdMessage && (
+                    <div className="mt-3 rounded-md border border-[#932741] bg-[#FBE9C0] px-3 py-2">
+                      <p className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
+                        {thresholdMessage}
+                      </p>
+                      {recomendacion.tipo === 'pack' && (
+                        <button
+                          type="button"
+                          onClick={() => openPackInLadder(recomendacion.packId)}
+                          className="mt-2 inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+                        >
+                          <span>Ver el {recomendacion.nombre}</span>
+                          <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
 
                 {selectedCount > 0 && (
                   <button

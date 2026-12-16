@@ -1,0 +1,4620 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > cocinar-paso-2 1`] = `
+<div>
+  <section
+    aria-labelledby="cocinar-titulo"
+    class="mm-enter space-y-6"
+  >
+    <div
+      class="space-y-4"
+    >
+      <div
+        class="flex items-center justify-between gap-3"
+      >
+        <button
+          class="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-left h-4 w-4"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m12 19-7-7 7-7"
+            />
+            <path
+              d="M19 12H5"
+            />
+          </svg>
+          <span>
+            Inicio
+          </span>
+        </button>
+        <span
+          class="tabular-nums text-xs font-bold text-[#4A5A4E]"
+        >
+          Paso 
+          2
+           de 4
+        </span>
+      </div>
+      <div
+        aria-label="Progreso de cocinar con lo que tengo: paso 2 de 4"
+        aria-valuemax="4"
+        aria-valuemin="1"
+        aria-valuenow="2"
+        class="flex items-center gap-2"
+        role="progressbar"
+      >
+        <button
+          aria-label="Ir al paso 1: Elegí tu enfoque alimentario"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]"
+          />
+        </button>
+        <button
+          aria-label="Ir al paso 2: Mis alimentos"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#B4500F]"
+          />
+        </button>
+        <button
+          aria-label="Ir al paso 3: Qué cocinar"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+        <button
+          aria-label="Ir al paso 4: Detalle de la preparación"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          disabled=""
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+      </div>
+      <h2
+        class="font-display text-2xl font-semibold leading-tight text-[#1F4036]"
+        id="cocinar-titulo"
+      >
+        Mis alimentos
+      </h2>
+    </div>
+    <div
+      class="space-y-5"
+    >
+      <div
+        class="flex flex-wrap items-center justify-between gap-3 rounded-xl bg-[#E6E8C8]/70 px-4 py-3"
+      >
+        <p
+          class="text-sm text-[#1A2B26]"
+        >
+          Tildá los alimentos que tenés hoy en casa.
+        </p>
+        <span
+          class="tabular-nums text-sm font-bold text-[#1F4036]"
+        >
+          1
+           de 
+          66
+           tildados
+        </span>
+      </div>
+      <div
+        class="space-y-5"
+      >
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Frutas y verduras
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Espinaca
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Frutas frescas
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Banana
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Frutilla
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Palta
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Tomate
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Tomates cherry
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Hojas verdes
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Lechuga
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Zanahoria
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Cebolla
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Morrón
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Brócoli
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Zucchini
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Zapallito
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Acelga
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Champiñones
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Calabaza
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Verduras
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Berenjena
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Remolacha
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Verduras para asar
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Carnes y huevos
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="true"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036] bg-[#E6E8C8] text-[#1A2B26]"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Huevo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036] bg-[#1F4036] text-white"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pollo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pollo o pavo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pechuga de pollo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Carne vacuna (bife)
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Carne picada
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Lomito
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pescado
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Atún
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Lácteos
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Yogur griego
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Leche
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Leche descremada
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Leche en polvo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Queso Port Salut
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Queso
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Queso fresco
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Ricota
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Cereales, papa y legumbres
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Fajita
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pan integral
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pan
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Harina de avena
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Avena
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Granola
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Masa de pizza integral
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Masa de tarta
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Tacos integrales
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Arroz integral
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Arroz
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Fideos de arroz
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Quinoa
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Papa
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Choclo
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Lentejas
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Garbanzos
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Porotos colorados
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Legumbres
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Soja texturizada
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Tofu
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Premezcla sin TACC
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Grasas, frutos secos y semillas
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Coco rallado
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pasta de maní sin azúcar
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Pasta de maní sin azúcar o frutos secos
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Aceitunas
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div
+          class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+        >
+          <h3
+            class="font-display text-lg font-semibold text-[#932741]"
+          >
+            Otros
+          </h3>
+          <div
+            class="mt-3 grid select-none grid-cols-1 gap-2 sm:grid-cols-2"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl border px-3.5 py-2.5 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/15 bg-[#F8F4E4]/45 text-[#1A2B26] hover:bg-[#FBE9C0]/40"
+              type="button"
+            >
+              <div
+                class="flex flex-wrap items-center gap-1.5"
+              >
+                <span
+                  class="text-sm font-bold"
+                >
+                  Salsa de tomate
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-[#1F4036]/30 bg-white text-transparent"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex items-center justify-between gap-3 pt-2"
+    >
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-[#1F4036]/25 bg-white px-5 py-2.5 text-sm font-bold text-[#1A2B26] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-arrow-left h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m12 19-7-7 7-7"
+          />
+          <path
+            d="M19 12H5"
+          />
+        </svg>
+        <span>
+          Anterior
+        </span>
+      </button>
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#B4500F] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#99420B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <span>
+          Siguiente
+        </span>
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-right h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </button>
+    </div>
+  </section>
+</div>
+`;
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > panel-detalle 1`] = `
+<div>
+  <div
+    aria-labelledby="detalle-prep-titulo"
+    aria-modal="true"
+    class="fixed inset-0 z-50 flex items-center justify-center p-2 pt-[max(0.5rem,env(safe-area-inset-top))] pr-[max(0.5rem,env(safe-area-inset-right))] pb-[max(0.5rem,env(safe-area-inset-bottom))] pl-[max(0.5rem,env(safe-area-inset-left))] sm:p-6 bg-[#1A2B26]/55"
+    role="dialog"
+  >
+    <div
+      class="mm-enter flex h-[calc(100dvh-1rem)] w-full max-w-[600px] flex-col overflow-hidden rounded-2xl bg-[#F8F4E4] shadow-2xl sm:h-auto sm:max-h-[90dvh] focus:outline-none"
+      tabindex="-1"
+    >
+      <div
+        class="flex shrink-0 items-center justify-between gap-3 border-b border-[#1F4036]/15 bg-[#F8F4E4] px-4 py-3 sm:px-6"
+      >
+        <button
+          class="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[#1F4036]/20 bg-white px-4 py-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-left h-4 w-4"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m12 19-7-7 7-7"
+            />
+            <path
+              d="M19 12H5"
+            />
+          </svg>
+          <span>
+            Volver
+          </span>
+        </button>
+        <span
+          class="text-xs font-bold tracking-wide text-[#932741]"
+        >
+          Desayuno
+        </span>
+      </div>
+      <div
+        class="min-w-0 flex-1 select-none space-y-7 overflow-y-auto overflow-x-hidden overscroll-contain p-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:p-6 sm:pb-[max(1.5rem,env(safe-area-inset-bottom))]"
+        data-testid="detalle-contenido"
+      >
+        <div>
+          <div
+            class="w-full"
+          >
+            <div
+              class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FBE9C0]/40"
+            >
+              <img
+                alt="Wrap relleno de huevo, queso y espinaca"
+                class="h-full w-full object-cover"
+                referrerpolicy="no-referrer"
+                src="/assets/aistudio/foto-D1_e16fe718.webp"
+              />
+            </div>
+          </div>
+          <p
+            class="mt-4 text-xs font-bold tracking-wide text-[#932741]"
+          >
+            Desayuno
+          </p>
+          <h3
+            class="mt-1 font-display text-2xl font-semibold leading-snug text-[#1F4036]"
+            id="detalle-prep-titulo"
+          >
+            Wrap relleno de huevo, queso y espinaca
+          </h3>
+          <div
+            class="mt-3 flex flex-wrap gap-2"
+          >
+            <span
+              class="rounded-lg px-2.5 py-1 text-xs font-bold border border-[#782438] bg-[#782438] text-white"
+            >
+              Proteico
+            </span>
+            <span
+              class="rounded-lg px-2.5 py-1 text-xs font-bold border border-[#35658C] bg-[#35658C] text-white"
+            >
+              Sin TACC
+            </span>
+            <span
+              class="rounded-lg px-2.5 py-1 text-xs font-bold border border-[#477447] bg-[#477447] text-white"
+            >
+              Vegetariano
+            </span>
+          </div>
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <h4
+            class="font-display text-xl font-semibold text-[#1F4036]"
+          >
+            Alimentos
+          </h4>
+          <ul
+            class="divide-y divide-[#1F4036]/10 rounded-2xl border border-[#1F4036]/15 bg-white"
+          >
+            <li
+              class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm bg-white"
+            >
+              <div
+                class="flex flex-wrap items-center gap-2"
+              >
+                <span
+                  class="font-bold text-[#1A2B26]"
+                >
+                  Fajita
+                </span>
+              </div>
+            </li>
+            <li
+              class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm bg-white"
+            >
+              <div
+                class="flex flex-wrap items-center gap-2"
+              >
+                <span
+                  class="font-bold text-[#1A2B26]"
+                >
+                  Huevo
+                </span>
+              </div>
+            </li>
+            <li
+              class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm bg-white"
+            >
+              <div
+                class="flex flex-wrap items-center gap-2"
+              >
+                <span
+                  class="font-bold text-[#1A2B26]"
+                >
+                  Queso Port Salut
+                </span>
+              </div>
+            </li>
+            <li
+              class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm bg-white"
+            >
+              <div
+                class="flex flex-wrap items-center gap-2"
+              >
+                <span
+                  class="font-bold text-[#1A2B26]"
+                >
+                  Espinaca
+                </span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <div>
+            <h4
+              class="font-display text-xl font-semibold text-[#1F4036]"
+            >
+              Ingredientes
+            </h4>
+            <p
+              class="mt-1 text-sm leading-relaxed text-[#4A5A4E]"
+            >
+              Cantidades para 1 persona [COMPLETAR] confirmar para cada receta
+            </p>
+          </div>
+          <div
+            class="rounded-2xl border-2 border-dotted border-[#932741]/65 bg-[#FBE9C0]/40 p-4 text-sm font-bold text-[#932741]"
+          >
+            [COMPLETAR] ingredientes con cantidades
+          </div>
+        </div>
+        <div
+          class="space-y-3"
+        >
+          <h4
+            class="font-display text-xl font-semibold text-[#1F4036]"
+          >
+            Preparación
+          </h4>
+          <div
+            class="rounded-2xl border-2 border-dotted border-[#932741]/65 bg-[#FBE9C0]/40 p-4 text-sm font-bold text-[#932741]"
+          >
+            [COMPLETAR] pasos de la preparación
+          </div>
+        </div>
+      </div>
+      <div
+        class="shrink-0 border-t border-[#1F4036]/15 bg-[#F8F4E4] px-4 py-3 sm:px-6"
+      >
+        <button
+          aria-pressed="false"
+          class="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] bg-[#B4500F] text-white hover:bg-[#99420B]"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-plus h-4 w-4"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="M12 5v14"
+            />
+          </svg>
+          <span>
+            Sumar
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > pantalla-inicio 1`] = `
+<div>
+  <section
+    aria-labelledby="inicio-titulo"
+    class="mm-enter space-y-6"
+  >
+    <div
+      class="space-y-2"
+    >
+      <h2
+        class="font-display text-2xl font-semibold leading-tight text-[#1F4036] sm:text-3xl"
+        id="inicio-titulo"
+      >
+        ¿Qué querés hacer hoy?
+      </h2>
+      <p
+        class="text-sm leading-relaxed text-[#4A5A4E] sm:text-base"
+      >
+        Elegí una opción para organizar tus compras o aprovechar lo que ya tenés en casa.
+      </p>
+    </div>
+    <div
+      class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5"
+    >
+      <button
+        class="group flex min-h-[168px] w-full flex-col justify-between rounded-2xl border border-[#1F4036]/15 bg-white p-5 text-left shadow-xs transition-colors hover:border-[#1F4036]/40 hover:bg-[#FBE9C0]/35 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] sm:p-6"
+        type="button"
+      >
+        <div>
+          <div
+            class="flex items-center justify-between gap-3"
+          >
+            <span
+              class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#E6E8C8] text-[#1F4036]"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-calendar-days h-5 w-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M8 2v4"
+                />
+                <path
+                  d="M16 2v4"
+                />
+                <rect
+                  height="18"
+                  rx="2"
+                  width="18"
+                  x="3"
+                  y="4"
+                />
+                <path
+                  d="M3 10h18"
+                />
+                <path
+                  d="M8 14h.01"
+                />
+                <path
+                  d="M12 14h.01"
+                />
+                <path
+                  d="M16 14h.01"
+                />
+                <path
+                  d="M8 18h.01"
+                />
+                <path
+                  d="M12 18h.01"
+                />
+                <path
+                  d="M16 18h.01"
+                />
+              </svg>
+            </span>
+            <span
+              aria-hidden="true"
+              class="h-1.5 w-10 rounded-full bg-[#E8742A]"
+            />
+          </div>
+          <h3
+            class="mt-4 font-display text-xl font-semibold text-[#1F4036]"
+          >
+            Planificar mis comidas
+          </h3>
+          <p
+            class="mt-2 text-sm leading-relaxed text-[#4A5A4E]"
+          >
+            Elegí tu enfoque, organizá tus comidas y generá tu lista de compras.
+          </p>
+        </div>
+        <div
+          class="mt-5 inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-[#B4500F]"
+        >
+          <span>
+            Empezar a planificar
+          </span>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-0.5"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
+        </div>
+      </button>
+      <button
+        class="group flex min-h-[168px] w-full flex-col justify-between rounded-2xl border border-[#1F4036]/15 bg-white p-5 text-left shadow-xs transition-colors hover:border-[#1F4036]/40 hover:bg-[#E6E8C8]/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] sm:p-6"
+        type="button"
+      >
+        <div>
+          <div
+            class="flex items-center justify-between gap-3"
+          >
+            <span
+              class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#FBE9C0] text-[#1F4036]"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-chef-hat h-5 w-5"
+                fill="none"
+                height="24"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                />
+                <path
+                  d="M6 17h12"
+                />
+              </svg>
+            </span>
+            <span
+              aria-hidden="true"
+              class="h-1.5 w-10 rounded-full bg-[#F1B85F]"
+            />
+          </div>
+          <h3
+            class="mt-4 font-display text-xl font-semibold text-[#1F4036]"
+          >
+            Cocinar con lo que tengo
+          </h3>
+          <p
+            class="mt-2 text-sm leading-relaxed text-[#4A5A4E]"
+          >
+            Indicá qué alimentos tenés y descubrí preparaciones que podés realizar.
+          </p>
+        </div>
+        <div
+          class="mt-5 inline-flex min-h-[44px] items-center gap-2 text-sm font-bold text-[#B4500F]"
+        >
+          <span>
+            Ver qué puedo cocinar
+          </span>
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-0.5"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M5 12h14"
+            />
+            <path
+              d="m12 5 7 7-7 7"
+            />
+          </svg>
+        </div>
+      </button>
+    </div>
+    <div
+      class="pt-1"
+    >
+      <button
+        class="inline-flex min-h-[44px] w-full items-center justify-between gap-3 rounded-xl border border-[#1F4036]/20 bg-[#E6E8C8]/65 px-4 py-3 text-left text-sm font-bold text-[#1F4036] transition-colors hover:bg-[#E6E8C8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] sm:w-auto sm:min-w-[280px]"
+        type="button"
+      >
+        <span
+          class="inline-flex items-center gap-2.5"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-shopping-bag h-4 w-4 shrink-0"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M16 10a4 4 0 0 1-8 0"
+            />
+            <path
+              d="M3.103 6.034h17.794"
+            />
+            <path
+              d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"
+            />
+          </svg>
+          <span>
+            Mi lista
+          </span>
+        </span>
+        <span
+          class="text-xs font-normal text-[#4A5A4E]"
+        >
+          Vacía
+        </span>
+      </button>
+    </div>
+  </section>
+</div>
+`;
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > pantalla-mi-lista 1`] = `
+<div>
+  <section
+    aria-labelledby="lista-titulo"
+    class="mm-enter space-y-5"
+  >
+    <div
+      class="space-y-1"
+    >
+      <h2
+        class="font-display text-2xl font-semibold text-[#1F4036]"
+        id="lista-titulo"
+      >
+        Mi lista
+      </h2>
+      <p
+        class="text-sm text-[#4A5A4E]"
+      >
+        Tocá cada alimento para pasarlo de Comprar a Ya lo tengo.
+      </p>
+    </div>
+    <div
+      aria-label="Vista de la lista"
+      class="grid grid-cols-2 gap-1 rounded-2xl bg-[#E6E8C8]/60 p-1"
+      role="group"
+    >
+      <button
+        aria-pressed="true"
+        class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] bg-[#1F4036] text-[#F8F4E4]"
+        type="button"
+      >
+        <span>
+          Vista general
+        </span>
+      </button>
+      <button
+        aria-pressed="false"
+        class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-3 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] text-[#1F4036] hover:bg-white/70"
+        type="button"
+      >
+        <span>
+          Lista de compras
+        </span>
+      </button>
+    </div>
+    <div
+      class="rounded-2xl border border-[#1F4036]/15 bg-white p-4 sm:p-5"
+    >
+      <div
+        class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"
+      >
+        <span
+          class="tabular-nums text-base font-bold text-[#782438]"
+        >
+          1
+           
+          pendiente
+        </span>
+        <span
+          class="tabular-nums text-sm font-bold text-[#1F4036]"
+          data-testid="progreso-porcentaje"
+        >
+          0
+           % completado
+        </span>
+      </div>
+      <div
+        aria-label="Progreso de compras: 0 de 1"
+        aria-valuemax="1"
+        aria-valuemin="0"
+        aria-valuenow="0"
+        aria-valuetext="0 % completado, 1 pendiente"
+        class="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-[#E6E8C8]"
+        role="progressbar"
+      >
+        <div
+          class="h-full rounded-full bg-[#1F4036] transition-[width] duration-200"
+          style="width: 0%;"
+        />
+      </div>
+      <div
+        class="mt-4 flex items-center justify-between gap-3 border-t border-[#1F4036]/10 pt-3"
+      >
+        <span
+          class="text-sm font-bold text-[#1A2B26]"
+          id="switch-pendientes-label"
+        >
+          Mostrar solo pendientes
+        </span>
+        <button
+          aria-checked="false"
+          aria-labelledby="switch-pendientes-label"
+          class="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+          role="switch"
+          type="button"
+        >
+          <span
+            aria-hidden="true"
+            class="relative inline-block h-6 w-11 rounded-full border transition-colors border-[#4A5A4E] bg-[#F5F2E3]"
+          >
+            <span
+              class="absolute top-0.5 h-4 w-4 rounded-full transition-all left-0.5 bg-[#4A5A4E]"
+            />
+          </span>
+        </button>
+      </div>
+    </div>
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      class="sr-only"
+      data-testid="aviso-compra-completa"
+    />
+    <div
+      class="space-y-3"
+    >
+      <div
+        class="overflow-hidden rounded-2xl border border-[#1F4036]/15 bg-white"
+      >
+        <button
+          aria-expanded="true"
+          class="flex min-h-[48px] w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-[#FBE9C0]/30 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#1F4036]"
+          type="button"
+        >
+          <span
+            class="font-display text-lg font-semibold text-[#782438]"
+          >
+            Frutas y verduras
+          </span>
+          <span
+            class="flex items-center gap-2 text-xs font-bold text-[#4A5A4E]"
+          >
+            <span
+              class="tabular-nums"
+            >
+              1
+            </span>
+            <svg
+              aria-hidden="true"
+              class="lucide lucide-chevron-up h-4 w-4"
+              fill="none"
+              height="24"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              width="24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="m18 15-6-6-6 6"
+              />
+            </svg>
+          </span>
+        </button>
+        <ul
+          class="select-none border-t border-[#1F4036]/10"
+        >
+          <li
+            class="border-b last:border-b-0 border-white/20 bg-[#782438]"
+            data-estado="pendiente"
+          >
+            <button
+              aria-pressed="false"
+              class="flex min-h-[56px] w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] text-white focus-visible:outline-white"
+              type="button"
+            >
+              <div
+                class="flex min-w-0 flex-1 items-start gap-3"
+              >
+                <span
+                  aria-hidden="true"
+                  class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border-2 border-white bg-transparent text-transparent"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-check h-4 w-4"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M20 6 9 17l-5-5"
+                    />
+                  </svg>
+                </span>
+                <div
+                  class="min-w-0 flex-1"
+                >
+                  <div
+                    class="flex flex-wrap items-center gap-1.5"
+                  >
+                    <span
+                      class="text-sm font-bold text-white"
+                    >
+                      Espinaca
+                    </span>
+                  </div>
+                  <div
+                    class="mt-1 flex flex-wrap gap-1.5"
+                  >
+                    <span
+                      class="rounded-md px-1.5 py-0.5 text-xs font-bold bg-white text-[#782438]"
+                    >
+                      Desayuno
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <span
+                class="shrink-0 rounded-lg px-2.5 py-1 text-xs font-bold bg-white text-[#782438]"
+              >
+                Comprar
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="space-y-2 pt-2"
+    >
+      <button
+        class="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#1F4036] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#183229] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-rotate-ccw h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+          />
+          <path
+            d="M3 3v5h5"
+          />
+        </svg>
+        <span>
+          Armar otra lista
+        </span>
+      </button>
+    </div>
+  </section>
+</div>
+`;
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > planificar-etapa-1 1`] = `
+<div>
+  <section
+    aria-labelledby="planificar-titulo"
+    class="mm-enter space-y-6"
+  >
+    <div
+      class="space-y-4"
+    >
+      <div
+        class="flex items-center justify-between gap-3"
+      >
+        <button
+          class="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-left h-4 w-4"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m12 19-7-7 7-7"
+            />
+            <path
+              d="M19 12H5"
+            />
+          </svg>
+          <span>
+            Inicio
+          </span>
+        </button>
+        <span
+          class="tabular-nums text-xs font-bold text-[#4A5A4E]"
+        >
+          Etapa 
+          1
+           de 5
+        </span>
+      </div>
+      <div
+        aria-label="Progreso de planificación: etapa 1 de 5"
+        aria-valuemax="5"
+        aria-valuemin="1"
+        aria-valuenow="1"
+        class="flex items-center gap-2"
+        role="progressbar"
+      >
+        <button
+          aria-label="Ir a etapa 1: Elegí tu enfoque alimentario"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#B4500F]"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 2: Seleccioná las comidas que querés organizar"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 3: Elegí las preparaciones"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 4: Mirá tu preparación"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 5: Generá tu lista de compras"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+      </div>
+      <h2
+        class="font-display text-2xl font-semibold leading-tight text-[#1F4036]"
+        id="planificar-titulo"
+      >
+        Elegí tu enfoque alimentario
+      </h2>
+    </div>
+    <div
+      class="rounded-2xl border border-[#1F4036]/15 bg-white p-5 sm:p-6"
+    >
+      <div
+        class="space-y-4"
+      >
+        <p
+          class="text-sm leading-relaxed text-[#4A5A4E]"
+        >
+          Podés combinar más de un enfoque según tus necesidades, o elegir Sin enfoque específico.
+        </p>
+        <div
+          aria-label="Enfoques alimentarios"
+          class="grid grid-cols-1 gap-3 rounded-2xl bg-[#F8F4E4] p-3 sm:p-4 md:grid-cols-2"
+          role="group"
+        >
+          <button
+            aria-pressed="false"
+            class="flex min-h-[44px] w-full flex-col justify-between rounded-2xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/20 bg-white text-[#1A2B26] hover:bg-[#E6E8C8]/45"
+            type="button"
+          >
+            <div
+              class="flex w-full items-start justify-between gap-3"
+            >
+              <div
+                class="flex min-w-0 items-center gap-2.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#477447] text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-leaf h-5 w-5"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"
+                    />
+                    <path
+                      d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="font-display text-base font-semibold leading-snug text-[#1F4036]"
+                >
+                  Vegetariano
+                </span>
+              </div>
+            </div>
+            <p
+              class="mt-2.5 text-xs leading-relaxed sm:text-sm text-[#4A5A4E]"
+            >
+              Preparaciones sin carnes ni pescados, que incluyen alimentos de origen vegetal, huevos y lácteos.
+            </p>
+          </button>
+          <button
+            aria-pressed="false"
+            class="flex min-h-[44px] w-full flex-col justify-between rounded-2xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/20 bg-white text-[#1A2B26] hover:bg-[#E6E8C8]/45"
+            type="button"
+          >
+            <div
+              class="flex w-full items-start justify-between gap-3"
+            >
+              <div
+                class="flex min-w-0 items-center gap-2.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#35658C] text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-wheat-off h-5 w-5"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m2 22 10-10"
+                    />
+                    <path
+                      d="m16 8-1.17 1.17"
+                    />
+                    <path
+                      d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"
+                    />
+                    <path
+                      d="m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97"
+                    />
+                    <path
+                      d="M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62"
+                    />
+                    <path
+                      d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"
+                    />
+                    <path
+                      d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z"
+                    />
+                    <path
+                      d="m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98"
+                    />
+                    <path
+                      d="M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28"
+                    />
+                    <line
+                      x1="2"
+                      x2="22"
+                      y1="2"
+                      y2="22"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="font-display text-base font-semibold leading-snug text-[#1F4036]"
+                >
+                  Sin TACC
+                </span>
+              </div>
+            </div>
+            <p
+              class="mt-2.5 text-xs leading-relaxed sm:text-sm text-[#4A5A4E]"
+            >
+              Preparaciones elaboradas con ingredientes libres de gluten.
+            </p>
+          </button>
+          <button
+            aria-pressed="false"
+            class="flex min-h-[44px] w-full flex-col justify-between rounded-2xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036]/20 bg-white text-[#1A2B26] hover:bg-[#E6E8C8]/45"
+            type="button"
+          >
+            <div
+              class="flex w-full items-start justify-between gap-3"
+            >
+              <div
+                class="flex min-w-0 items-center gap-2.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#782438] text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-dumbbell h-5 w-5"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z"
+                    />
+                    <path
+                      d="m2.5 21.5 1.4-1.4"
+                    />
+                    <path
+                      d="m20.1 3.9 1.4-1.4"
+                    />
+                    <path
+                      d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z"
+                    />
+                    <path
+                      d="m9.6 14.4 4.8-4.8"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="font-display text-base font-semibold leading-snug text-[#1F4036]"
+                >
+                  Proteico
+                </span>
+              </div>
+            </div>
+            <p
+              class="mt-2.5 text-xs leading-relaxed sm:text-sm text-[#4A5A4E]"
+            >
+              Preparaciones con alto aporte de proteínas.
+            </p>
+          </button>
+          <button
+            aria-pressed="true"
+            class="flex min-h-[44px] w-full flex-col justify-between rounded-2xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#716C62] bg-[#716C62] text-white"
+            type="button"
+          >
+            <div
+              class="flex w-full items-start justify-between gap-3"
+            >
+              <div
+                class="flex min-w-0 items-center gap-2.5"
+              >
+                <span
+                  aria-hidden="true"
+                  class="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white/20 text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    class="lucide lucide-utensils h-5 w-5"
+                    fill="none"
+                    height="24"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="24"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"
+                    />
+                    <path
+                      d="M7 2v20"
+                    />
+                    <path
+                      d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"
+                    />
+                  </svg>
+                </span>
+                <span
+                  class="font-display text-base font-semibold leading-snug text-white"
+                >
+                  Sin enfoque específico
+                </span>
+              </div>
+              <span
+                aria-hidden="true"
+                class="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/25 text-white"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-check h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20 6 9 17l-5-5"
+                  />
+                </svg>
+              </span>
+            </div>
+            <p
+              class="mt-2.5 text-xs leading-relaxed sm:text-sm text-white"
+            >
+              Explorá todas las preparaciones disponibles, sin aplicar filtros alimentarios.
+            </p>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex items-center justify-between gap-3 pt-2"
+    >
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-[#1F4036]/25 bg-white px-5 py-2.5 text-sm font-bold text-[#1A2B26] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-arrow-left h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m12 19-7-7 7-7"
+          />
+          <path
+            d="M19 12H5"
+          />
+        </svg>
+        <span>
+          Anterior
+        </span>
+      </button>
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#B4500F] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#99420B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <span>
+          Siguiente
+        </span>
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-right h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </button>
+    </div>
+  </section>
+</div>
+`;
+
+exports[`banderas en false, instantáneas y accesibilidad de modales y pestañas > 18. Con todas las banderas de flags.ts en false, ningún componente renderiza elementos nuevos > planificar-etapa-3 1`] = `
+<div>
+  <section
+    aria-labelledby="planificar-titulo"
+    class="mm-enter space-y-6"
+  >
+    <div
+      class="space-y-4"
+    >
+      <div
+        class="flex items-center justify-between gap-3"
+      >
+        <button
+          class="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+          type="button"
+        >
+          <svg
+            aria-hidden="true"
+            class="lucide lucide-arrow-left h-4 w-4"
+            fill="none"
+            height="24"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            width="24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="m12 19-7-7 7-7"
+            />
+            <path
+              d="M19 12H5"
+            />
+          </svg>
+          <span>
+            Inicio
+          </span>
+        </button>
+        <span
+          class="tabular-nums text-xs font-bold text-[#4A5A4E]"
+        >
+          Etapa 
+          3
+           de 5
+        </span>
+      </div>
+      <div
+        aria-label="Progreso de planificación: etapa 3 de 5"
+        aria-valuemax="5"
+        aria-valuemin="1"
+        aria-valuenow="3"
+        class="flex items-center gap-2"
+        role="progressbar"
+      >
+        <button
+          aria-label="Ir a etapa 1: Elegí tu enfoque alimentario"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 2: Seleccioná las comidas que querés organizar"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 3: Elegí las preparaciones"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#B4500F]"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 4: Mirá tu preparación"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+        <button
+          aria-label="Ir a etapa 5: Generá tu lista de compras"
+          class="flex min-h-[44px] flex-1 items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] disabled:cursor-not-allowed"
+          type="button"
+        >
+          <span
+            class="block h-2.5 w-full rounded-full transition-colors bg-[#1F4036]/20"
+          />
+        </button>
+      </div>
+      <h2
+        class="font-display text-2xl font-semibold leading-tight text-[#1F4036]"
+        id="planificar-titulo"
+      >
+        Elegí las preparaciones
+      </h2>
+    </div>
+    <div
+      class="space-y-5"
+    >
+      <div
+        aria-label="Comidas seleccionadas"
+        class="flex flex-wrap gap-2"
+        role="tablist"
+      >
+        <button
+          aria-controls="panel-comida-Desayuno"
+          aria-selected="true"
+          class="inline-flex min-h-[44px] items-center gap-2 rounded-xl border px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border-[#1F4036] bg-[#1F4036] text-white"
+          id="tab-comida-Desayuno"
+          role="tab"
+          tabindex="0"
+          type="button"
+        >
+          <span>
+            Desayuno
+          </span>
+          <span
+            class="tabular-nums rounded-md px-1.5 py-0.5 text-xs bg-white/20 text-white"
+          >
+            1
+          </span>
+        </button>
+      </div>
+      <div
+        aria-labelledby="tab-comida-Desayuno"
+        id="panel-comida-Desayuno"
+        role="tabpanel"
+      >
+        <div
+          class="grid grid-cols-1 gap-4 md:grid-cols-2"
+        >
+          <article
+            class="flex flex-col justify-between rounded-2xl border p-4 transition-colors border-[#1F4036] bg-[#E6E8C8]/55"
+          >
+            <div>
+              <div
+                class="w-full"
+              >
+                <div
+                  class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FBE9C0]/40"
+                >
+                  <img
+                    alt="Wrap relleno de huevo, queso y espinaca"
+                    class="h-full w-full object-cover"
+                    referrerpolicy="no-referrer"
+                    src="/assets/aistudio/foto-D1_e16fe718.webp"
+                  />
+                </div>
+              </div>
+              <h3
+                class="mt-3 font-display text-lg font-semibold leading-snug text-[#1F4036]"
+              >
+                Wrap relleno de huevo, queso y espinaca
+              </h3>
+              <div
+                class="mt-2 flex flex-wrap gap-1.5"
+              >
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#782438] bg-[#782438] text-white"
+                >
+                  Proteico
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#35658C] bg-[#35658C] text-white"
+                >
+                  Sin TACC
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#477447] bg-[#477447] text-white"
+                >
+                  Vegetariano
+                </span>
+              </div>
+              <p
+                class="mt-2.5 select-none text-sm leading-relaxed text-[#4A5A4E]"
+              >
+                <span>
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Fajita
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Huevo
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Queso Port Salut
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Espinaca
+                  </span>
+                </span>
+              </p>
+            </div>
+            <div
+              class="mt-4 flex items-center justify-between gap-2 pt-2"
+            >
+              <button
+                class="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#1F4036]/25 bg-white px-4 py-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+                type="button"
+              >
+                Ver en detalle
+              </button>
+              <button
+                aria-pressed="true"
+                class="inline-flex min-h-[44px] min-w-[112px] items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] border border-[#932741] bg-white text-[#932741] hover:bg-[#FBE9C0]/50"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-trash2 lucide-trash-2 h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M10 11v6"
+                  />
+                  <path
+                    d="M14 11v6"
+                  />
+                  <path
+                    d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"
+                  />
+                  <path
+                    d="M3 6h18"
+                  />
+                  <path
+                    d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+                  />
+                </svg>
+                <span>
+                  Quitar
+                </span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="flex flex-col justify-between rounded-2xl border p-4 transition-colors border-[#1F4036]/15 bg-white"
+          >
+            <div>
+              <div
+                class="w-full"
+              >
+                <div
+                  class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FBE9C0]/40"
+                >
+                  <img
+                    alt="Bowl de yogur con granola"
+                    class="h-full w-full object-cover"
+                    referrerpolicy="no-referrer"
+                    src="/assets/aistudio/foto-D2_c1e9b408.webp"
+                  />
+                </div>
+              </div>
+              <h3
+                class="mt-3 font-display text-lg font-semibold leading-snug text-[#1F4036]"
+              >
+                Bowl de yogur con granola
+              </h3>
+              <div
+                class="mt-2 flex flex-wrap gap-1.5"
+              >
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#782438] bg-[#782438] text-white"
+                >
+                  Proteico
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#35658C] bg-[#35658C] text-white"
+                >
+                  Sin TACC
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#477447] bg-[#477447] text-white"
+                >
+                  Vegetariano
+                </span>
+              </div>
+              <p
+                class="mt-2.5 select-none text-sm leading-relaxed text-[#4A5A4E]"
+              >
+                <span>
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Yogur griego
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Granola
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Leche en polvo
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Frutas frescas
+                  </span>
+                </span>
+              </p>
+            </div>
+            <div
+              class="mt-4 flex items-center justify-between gap-2 pt-2"
+            >
+              <button
+                class="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#1F4036]/25 bg-white px-4 py-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+                type="button"
+              >
+                Ver en detalle
+              </button>
+              <button
+                aria-pressed="false"
+                class="inline-flex min-h-[44px] min-w-[112px] items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] bg-[#B4500F] text-white hover:bg-[#99420B]"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-plus h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 12h14"
+                  />
+                  <path
+                    d="M12 5v14"
+                  />
+                </svg>
+                <span>
+                  Sumar
+                </span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="flex flex-col justify-between rounded-2xl border p-4 transition-colors border-[#1F4036]/15 bg-white"
+          >
+            <div>
+              <div
+                class="w-full"
+              >
+                <div
+                  class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FBE9C0]/40"
+                >
+                  <img
+                    alt="Tostadas de pan integral con ricota, espinaca y huevo"
+                    class="h-full w-full object-cover"
+                    referrerpolicy="no-referrer"
+                    src="/assets/aistudio/foto-D3_ff3a4ad5.webp"
+                  />
+                </div>
+              </div>
+              <h3
+                class="mt-3 font-display text-lg font-semibold leading-snug text-[#1F4036]"
+              >
+                Tostadas de pan integral con ricota, espinaca y huevo
+              </h3>
+              <div
+                class="mt-2 flex flex-wrap gap-1.5"
+              >
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#782438] bg-[#782438] text-white"
+                >
+                  Proteico
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#35658C] bg-[#35658C] text-white"
+                >
+                  Sin TACC
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#477447] bg-[#477447] text-white"
+                >
+                  Vegetariano
+                </span>
+              </div>
+              <p
+                class="mt-2.5 select-none text-sm leading-relaxed text-[#4A5A4E]"
+              >
+                <span>
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Pan integral
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Ricota
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Espinaca
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Huevo
+                  </span>
+                </span>
+              </p>
+            </div>
+            <div
+              class="mt-4 flex items-center justify-between gap-2 pt-2"
+            >
+              <button
+                class="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#1F4036]/25 bg-white px-4 py-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+                type="button"
+              >
+                Ver en detalle
+              </button>
+              <button
+                aria-pressed="false"
+                class="inline-flex min-h-[44px] min-w-[112px] items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] bg-[#B4500F] text-white hover:bg-[#99420B]"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-plus h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 12h14"
+                  />
+                  <path
+                    d="M12 5v14"
+                  />
+                </svg>
+                <span>
+                  Sumar
+                </span>
+              </button>
+            </div>
+          </article>
+          <article
+            class="flex flex-col justify-between rounded-2xl border p-4 transition-colors border-[#1F4036]/15 bg-white"
+          >
+            <div>
+              <div
+                class="w-full"
+              >
+                <div
+                  class="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#FBE9C0]/40"
+                >
+                  <img
+                    alt="Panqueques de avena, banana y mantequilla de maní"
+                    class="h-full w-full object-cover"
+                    referrerpolicy="no-referrer"
+                    src="/assets/aistudio/foto-D4_ff01aa7a.webp"
+                  />
+                </div>
+              </div>
+              <h3
+                class="mt-3 font-display text-lg font-semibold leading-snug text-[#1F4036]"
+              >
+                Panqueques de avena, banana y mantequilla de maní
+              </h3>
+              <div
+                class="mt-2 flex flex-wrap gap-1.5"
+              >
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#782438] bg-[#782438] text-white"
+                >
+                  Proteico
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#35658C] bg-[#35658C] text-white"
+                >
+                  Sin TACC
+                </span>
+                <span
+                  class="rounded-md px-2 py-0.5 text-xs font-bold border border-[#477447] bg-[#477447] text-white"
+                >
+                  Vegetariano
+                </span>
+              </div>
+              <p
+                class="mt-2.5 select-none text-sm leading-relaxed text-[#4A5A4E]"
+              >
+                <span>
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Harina de avena
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Huevo
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Leche
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Yogur griego
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Pasta de maní sin azúcar o frutos secos
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Banana
+                  </span>
+                </span>
+                <span>
+                  , 
+                  <span
+                    class="text-[#1A2B26]"
+                  >
+                    Frutas frescas
+                  </span>
+                </span>
+              </p>
+            </div>
+            <div
+              class="mt-4 flex items-center justify-between gap-2 pt-2"
+            >
+              <button
+                class="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#1F4036]/25 bg-white px-4 py-2 text-sm font-bold text-[#1F4036] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+                type="button"
+              >
+                Ver en detalle
+              </button>
+              <button
+                aria-pressed="false"
+                class="inline-flex min-h-[44px] min-w-[112px] items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036] bg-[#B4500F] text-white hover:bg-[#99420B]"
+                type="button"
+              >
+                <svg
+                  aria-hidden="true"
+                  class="lucide lucide-plus h-4 w-4"
+                  fill="none"
+                  height="24"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 12h14"
+                  />
+                  <path
+                    d="M12 5v14"
+                  />
+                </svg>
+                <span>
+                  Sumar
+                </span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex items-center justify-between gap-3 pt-2"
+    >
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border border-[#1F4036]/25 bg-white px-5 py-2.5 text-sm font-bold text-[#1A2B26] hover:bg-[#E6E8C8]/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-arrow-left h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m12 19-7-7 7-7"
+          />
+          <path
+            d="M19 12H5"
+          />
+        </svg>
+        <span>
+          Anterior
+        </span>
+      </button>
+      <button
+        class="inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl bg-[#B4500F] px-5 py-2.5 text-sm font-bold text-white hover:bg-[#99420B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]"
+        type="button"
+      >
+        <span>
+          Siguiente
+        </span>
+        <svg
+          aria-hidden="true"
+          class="lucide lucide-chevron-right h-4 w-4"
+          fill="none"
+          height="24"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+          width="24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="m9 18 6-6-6-6"
+          />
+        </svg>
+      </button>
+    </div>
+  </section>
+</div>
+`;

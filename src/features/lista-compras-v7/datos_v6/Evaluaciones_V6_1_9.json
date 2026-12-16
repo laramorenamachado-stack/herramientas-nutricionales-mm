@@ -1,0 +1,2238 @@
+[
+  {
+    "code": "D1",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 396.13,
+      "proteinas_g": 25.28,
+      "hidratos_g": 22.25,
+      "grasas_g": 23.88,
+      "fibra_g": 2.08,
+      "hidratosDisponibles_g": 20.17
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D2",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 370,
+      "proteinas_g": 31.9,
+      "hidratos_g": 43.3,
+      "grasas_g": 10.1,
+      "fibra_g": 6,
+      "hidratosDisponibles_g": 37.3
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D3",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 455.86,
+      "proteinas_g": 29.98,
+      "hidratos_g": 28.56,
+      "grasas_g": 26.09,
+      "fibra_g": 3.55,
+      "hidratosDisponibles_g": 25
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D4",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 602.47,
+      "proteinas_g": 34.3,
+      "hidratos_g": 61.59,
+      "grasas_g": 27.23,
+      "fibra_g": 7.9,
+      "hidratosDisponibles_g": 53.69
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D5",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 344.6,
+      "proteinas_g": 32.56,
+      "hidratos_g": 5.38,
+      "grasas_g": 21.88,
+      "fibra_g": 0.96,
+      "hidratosDisponibles_g": 4.42
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D6",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 568,
+      "proteinas_g": 27.18,
+      "hidratos_g": 33.74,
+      "grasas_g": 37.28,
+      "fibra_g": 3.94,
+      "hidratosDisponibles_g": 29.8
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D7",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 443,
+      "proteinas_g": 27.83,
+      "hidratos_g": 32.73,
+      "grasas_g": 24.19,
+      "fibra_g": 4.19,
+      "hidratosDisponibles_g": 28.54
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D8",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 435.8,
+      "proteinas_g": 29.64,
+      "hidratos_g": 36.13,
+      "grasas_g": 22.07,
+      "fibra_g": 6.48,
+      "hidratosDisponibles_g": 29.65
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D9",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 396.7,
+      "proteinas_g": 40.49,
+      "hidratos_g": 12.08,
+      "grasas_g": 24.14,
+      "fibra_g": 7.36,
+      "hidratosDisponibles_g": 4.72
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D10",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 314,
+      "proteinas_g": 14.29,
+      "hidratos_g": 37.5,
+      "grasas_g": 13.03,
+      "fibra_g": 2.63,
+      "hidratosDisponibles_g": 34.87
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D11",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 237.8,
+      "proteinas_g": 24.1,
+      "hidratos_g": 24.12,
+      "grasas_g": 8.74,
+      "fibra_g": 8.88,
+      "hidratosDisponibles_g": 15.24
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D12",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 324.73,
+      "proteinas_g": 23.57,
+      "hidratos_g": 41.78,
+      "grasas_g": 8.36,
+      "fibra_g": 4.45,
+      "hidratosDisponibles_g": 37.33
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D13",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 403.17,
+      "proteinas_g": 18.52,
+      "hidratos_g": 60.76,
+      "grasas_g": 15.15,
+      "fibra_g": 12.6,
+      "hidratosDisponibles_g": 48.16
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D14",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 445.58,
+      "proteinas_g": 15.73,
+      "hidratos_g": 60.15,
+      "grasas_g": 18.87,
+      "fibra_g": 7.39,
+      "hidratosDisponibles_g": 53.22
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D15",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 376.87,
+      "proteinas_g": 37.95,
+      "hidratos_g": 31.71,
+      "grasas_g": 12.85,
+      "fibra_g": 4.43,
+      "hidratosDisponibles_g": 27.28
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D16",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 378.37,
+      "proteinas_g": 14.36,
+      "hidratos_g": 52.88,
+      "grasas_g": 15.78,
+      "fibra_g": 8.08,
+      "hidratosDisponibles_g": 44.8
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A1",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 328.1,
+      "proteinas_g": 25.65,
+      "hidratos_g": 42.08,
+      "grasas_g": 13.11,
+      "fibra_g": 14.91,
+      "hidratosDisponibles_g": 27.17
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A2",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 537.55,
+      "proteinas_g": 34.83,
+      "hidratos_g": 77.55,
+      "grasas_g": 15.17,
+      "fibra_g": 12.08,
+      "hidratosDisponibles_g": 65.47
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A3",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 454.8,
+      "proteinas_g": 23.35,
+      "hidratos_g": 92.1,
+      "grasas_g": 6.34,
+      "fibra_g": 15.15,
+      "hidratosDisponibles_g": 76.95
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A4",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 358,
+      "proteinas_g": 30.35,
+      "hidratos_g": 45.77,
+      "grasas_g": 8.42,
+      "fibra_g": 5.5,
+      "hidratosDisponibles_g": 40.27
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A4B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 365.4,
+      "proteinas_g": 29.86,
+      "hidratos_g": 35.82,
+      "grasas_g": 12.92,
+      "fibra_g": 3.3,
+      "hidratosDisponibles_g": 32.52
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A5",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 327.4,
+      "proteinas_g": 36.32,
+      "hidratos_g": 15.1,
+      "grasas_g": 15.46,
+      "fibra_g": 4.14,
+      "hidratosDisponibles_g": 10.96
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A5B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 500.8,
+      "proteinas_g": 43.58,
+      "hidratos_g": 27.28,
+      "grasas_g": 26.28,
+      "fibra_g": 4.7,
+      "hidratosDisponibles_g": 22.58
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A6",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 488,
+      "proteinas_g": 34.05,
+      "hidratos_g": 65.35,
+      "grasas_g": 14.95,
+      "fibra_g": 10.95,
+      "hidratosDisponibles_g": 54.4
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A7",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 192.6,
+      "proteinas_g": 35.64,
+      "hidratos_g": 9.88,
+      "grasas_g": 3.1,
+      "fibra_g": 4.25,
+      "hidratosDisponibles_g": 5.63
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A8",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 560.76,
+      "proteinas_g": 44.41,
+      "hidratos_g": 57.45,
+      "grasas_g": 21.68,
+      "fibra_g": 10.5,
+      "hidratosDisponibles_g": 46.96
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A9",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 496.56,
+      "proteinas_g": 31.37,
+      "hidratos_g": 31.17,
+      "grasas_g": 29.35,
+      "fibra_g": 4.89,
+      "hidratosDisponibles_g": 26.28
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A9B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 442.4,
+      "proteinas_g": 26.89,
+      "hidratos_g": 15.75,
+      "grasas_g": 31.78,
+      "fibra_g": 3.9,
+      "hidratosDisponibles_g": 11.85
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A10",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 568.3,
+      "proteinas_g": 31.72,
+      "hidratos_g": 44.82,
+      "grasas_g": 32.04,
+      "fibra_g": 6.58,
+      "hidratosDisponibles_g": 38.18
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A11",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 471.4,
+      "proteinas_g": 41.1,
+      "hidratos_g": 48.7,
+      "grasas_g": 18.45,
+      "fibra_g": 13.39,
+      "hidratosDisponibles_g": 35.31
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A12",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 427.4,
+      "proteinas_g": 29.62,
+      "hidratos_g": 55.22,
+      "grasas_g": 16.78,
+      "fibra_g": 15.58,
+      "hidratosDisponibles_g": 39.64
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A13",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 496.1,
+      "proteinas_g": 30.89,
+      "hidratos_g": 38.63,
+      "grasas_g": 27.09,
+      "fibra_g": 6.26,
+      "hidratosDisponibles_g": 32.37
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A14",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 566.5,
+      "proteinas_g": 33.26,
+      "hidratos_g": 73.9,
+      "grasas_g": 22.45,
+      "fibra_g": 15.98,
+      "hidratosDisponibles_g": 57.92
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A15",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 408.4,
+      "proteinas_g": 44.34,
+      "hidratos_g": 39.46,
+      "grasas_g": 11.32,
+      "fibra_g": 7.3,
+      "hidratosDisponibles_g": 32.16
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A16",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 452.3,
+      "proteinas_g": 38.4,
+      "hidratos_g": 54.32,
+      "grasas_g": 15.71,
+      "fibra_g": 14.76,
+      "hidratosDisponibles_g": 39.56
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M1",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 447.19,
+      "proteinas_g": 39.72,
+      "hidratos_g": 28.52,
+      "grasas_g": 22.03,
+      "fibra_g": 6.17,
+      "hidratosDisponibles_g": 22.35
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M2",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 451.65,
+      "proteinas_g": 22.6,
+      "hidratos_g": 62.79,
+      "grasas_g": 15.52,
+      "fibra_g": 7.47,
+      "hidratosDisponibles_g": 55.33
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M3",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 411.33,
+      "proteinas_g": 30.99,
+      "hidratos_g": 6.4,
+      "grasas_g": 30.55,
+      "fibra_g": 3.33,
+      "hidratosDisponibles_g": 3.07
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M4",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 358,
+      "proteinas_g": 26.14,
+      "hidratos_g": 38.9,
+      "grasas_g": 12.66,
+      "fibra_g": 5.22,
+      "hidratosDisponibles_g": 33.68
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M5",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 431.2,
+      "proteinas_g": 29.3,
+      "hidratos_g": 15.93,
+      "grasas_g": 29.47,
+      "fibra_g": 3.54,
+      "hidratosDisponibles_g": 12.39
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M6",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 397.9,
+      "proteinas_g": 19.16,
+      "hidratos_g": 36.52,
+      "grasas_g": 20.26,
+      "fibra_g": 1.8,
+      "hidratosDisponibles_g": 34.72
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M7",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 500.88,
+      "proteinas_g": 28.32,
+      "hidratos_g": 37.96,
+      "grasas_g": 26.52,
+      "fibra_g": 0.97,
+      "hidratosDisponibles_g": 37
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M8",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 297.99,
+      "proteinas_g": 25.37,
+      "hidratos_g": 38.84,
+      "grasas_g": 5.87,
+      "fibra_g": 4.45,
+      "hidratosDisponibles_g": 34.39
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M9",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 350.6,
+      "proteinas_g": 27.12,
+      "hidratos_g": 24.24,
+      "grasas_g": 16.84,
+      "fibra_g": 2.6,
+      "hidratosDisponibles_g": 21.64
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M10",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 353.05,
+      "proteinas_g": 15.76,
+      "hidratos_g": 51.18,
+      "grasas_g": 15.45,
+      "fibra_g": 13.47,
+      "hidratosDisponibles_g": 37.71
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M11",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 419,
+      "proteinas_g": 28.13,
+      "hidratos_g": 28.46,
+      "grasas_g": 21.67,
+      "fibra_g": 0.63,
+      "hidratosDisponibles_g": 27.83
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M12",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 491.2,
+      "proteinas_g": 31.04,
+      "hidratos_g": 38.88,
+      "grasas_g": 26.32,
+      "fibra_g": 6.48,
+      "hidratosDisponibles_g": 32.4
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M13",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 303.6,
+      "proteinas_g": 24.6,
+      "hidratos_g": 28.88,
+      "grasas_g": 12.22,
+      "fibra_g": 5.38,
+      "hidratosDisponibles_g": 23.5
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M14",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 362.87,
+      "proteinas_g": 12.21,
+      "hidratos_g": 55.48,
+      "grasas_g": 12.94,
+      "fibra_g": 7.21,
+      "hidratosDisponibles_g": 48.27
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M15",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 311.8,
+      "proteinas_g": 21.31,
+      "hidratos_g": 31.49,
+      "grasas_g": 13.15,
+      "fibra_g": 4.19,
+      "hidratosDisponibles_g": 27.3
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M16",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 330.25,
+      "proteinas_g": 14.3,
+      "hidratos_g": 50.85,
+      "grasas_g": 11.14,
+      "fibra_g": 7.61,
+      "hidratosDisponibles_g": 43.24
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C1",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 221.6,
+      "proteinas_g": 16.9,
+      "hidratos_g": 14.58,
+      "grasas_g": 12.38,
+      "fibra_g": 3.98,
+      "hidratosDisponibles_g": 10.6
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C2",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 422.9,
+      "proteinas_g": 33.45,
+      "hidratos_g": 49,
+      "grasas_g": 14.77,
+      "fibra_g": 9.93,
+      "hidratosDisponibles_g": 39.07
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C3",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 475,
+      "proteinas_g": 19.77,
+      "hidratos_g": 52.41,
+      "grasas_g": 23.47,
+      "fibra_g": 6.15,
+      "hidratosDisponibles_g": 46.2
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C4",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 438,
+      "proteinas_g": 36.95,
+      "hidratos_g": 41.96,
+      "grasas_g": 15.83,
+      "fibra_g": 4.74,
+      "hidratosDisponibles_g": 37.22
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C5",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 353.7,
+      "proteinas_g": 42.15,
+      "hidratos_g": 42.6,
+      "grasas_g": 4.14,
+      "fibra_g": 5.55,
+      "hidratosDisponibles_g": 37.05
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C6",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 417.3,
+      "proteinas_g": 24.58,
+      "hidratos_g": 89.52,
+      "grasas_g": 5.12,
+      "fibra_g": 21.25,
+      "hidratosDisponibles_g": 68.27
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C7",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 569.8,
+      "proteinas_g": 19.46,
+      "hidratos_g": 72.06,
+      "grasas_g": 23.7,
+      "fibra_g": 2.18,
+      "hidratosDisponibles_g": 69.84
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C8",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 324.6,
+      "proteinas_g": 23,
+      "hidratos_g": 4.93,
+      "grasas_g": 24.11,
+      "fibra_g": 0.96,
+      "hidratosDisponibles_g": 3.97
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C9",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 482,
+      "proteinas_g": 46.43,
+      "hidratos_g": 45.5,
+      "grasas_g": 15.66,
+      "fibra_g": 6.59,
+      "hidratosDisponibles_g": 38.91
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C9B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 450.6,
+      "proteinas_g": 39.3,
+      "hidratos_g": 41.29,
+      "grasas_g": 18.51,
+      "fibra_g": 9.48,
+      "hidratosDisponibles_g": 31.81
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C10",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 423.2,
+      "proteinas_g": 41.14,
+      "hidratos_g": 43.31,
+      "grasas_g": 17.1,
+      "fibra_g": 16.85,
+      "hidratosDisponibles_g": 26.46
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C11",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 365.3,
+      "proteinas_g": 33.81,
+      "hidratos_g": 57.91,
+      "grasas_g": 7.38,
+      "fibra_g": 17.07,
+      "hidratosDisponibles_g": 40.84
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C11B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 475.4,
+      "proteinas_g": 37.18,
+      "hidratos_g": 73.13,
+      "grasas_g": 12.85,
+      "fibra_g": 20.51,
+      "hidratosDisponibles_g": 53.07
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C12",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 509.6,
+      "proteinas_g": 27.57,
+      "hidratos_g": 59.81,
+      "grasas_g": 23.42,
+      "fibra_g": 12.66,
+      "hidratosDisponibles_g": 47.15
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C12B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 584.7,
+      "proteinas_g": 38.89,
+      "hidratos_g": 18.1,
+      "grasas_g": 41.41,
+      "fibra_g": 4.26,
+      "hidratosDisponibles_g": 13.84
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C13",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 286,
+      "proteinas_g": 21.04,
+      "hidratos_g": 69.03,
+      "grasas_g": 1.17,
+      "fibra_g": 21.01,
+      "hidratosDisponibles_g": 48.02
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C13B",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 466.4,
+      "proteinas_g": 33.24,
+      "hidratos_g": 64.78,
+      "grasas_g": 17.62,
+      "fibra_g": 20.96,
+      "hidratosDisponibles_g": 43.82
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C14",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 444.6,
+      "proteinas_g": 42.78,
+      "hidratos_g": 32.52,
+      "grasas_g": 20.3,
+      "fibra_g": 9.62,
+      "hidratosDisponibles_g": 22.9
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C15",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 581.2,
+      "proteinas_g": 32.85,
+      "hidratos_g": 82.66,
+      "grasas_g": 21.42,
+      "fibra_g": 18.3,
+      "hidratosDisponibles_g": 64.36
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C16",
+    "tipo": "base",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 641,
+      "proteinas_g": 40.79,
+      "hidratos_g": 54.01,
+      "grasas_g": 33.67,
+      "fibra_g": 10.46,
+      "hidratosDisponibles_g": 43.55
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D1",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 419.92,
+      "proteinas_g": 22.04,
+      "hidratos_g": 33.85,
+      "grasas_g": 23.34,
+      "fibra_g": 3.61,
+      "hidratosDisponibles_g": 30.24
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D2",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 370,
+      "proteinas_g": 31.9,
+      "hidratos_g": 43.3,
+      "grasas_g": 10.1,
+      "fibra_g": 6,
+      "hidratosDisponibles_g": 37.3
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D3",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 440.3,
+      "proteinas_g": 25.26,
+      "hidratos_g": 28.19,
+      "grasas_g": 25.72,
+      "fibra_g": 1.36,
+      "hidratosDisponibles_g": 26.83
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D4",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 604.47,
+      "proteinas_g": 31.58,
+      "hidratos_g": 66.71,
+      "grasas_g": 24.95,
+      "fibra_g": 4.7,
+      "hidratosDisponibles_g": 62.01
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D13",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 384.5,
+      "proteinas_g": 12.85,
+      "hidratos_g": 60.32,
+      "grasas_g": 14.71,
+      "fibra_g": 9.97,
+      "hidratosDisponibles_g": 50.35
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D15",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 358.2,
+      "proteinas_g": 32.28,
+      "hidratos_g": 31.27,
+      "grasas_g": 12.41,
+      "fibra_g": 1.8,
+      "hidratosDisponibles_g": 29.47
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "D16",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 380.87,
+      "proteinas_g": 10.96,
+      "hidratos_g": 59.28,
+      "grasas_g": 12.93,
+      "fibra_g": 4.08,
+      "hidratosDisponibles_g": 55.2
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A3",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 502.36,
+      "proteinas_g": 16.88,
+      "hidratos_g": 115.3,
+      "grasas_g": 5.26,
+      "fibra_g": 18.2,
+      "hidratosDisponibles_g": 97.1
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A9",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 481,
+      "proteinas_g": 26.64,
+      "hidratos_g": 30.8,
+      "grasas_g": 28.98,
+      "fibra_g": 2.7,
+      "hidratosDisponibles_g": 28.1
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "A10",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 520.12,
+      "proteinas_g": 27.9,
+      "hidratos_g": 43.98,
+      "grasas_g": 28.86,
+      "fibra_g": 6.36,
+      "hidratosDisponibles_g": 37.62
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M1",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 431.63,
+      "proteinas_g": 34.99,
+      "hidratos_g": 28.15,
+      "grasas_g": 21.66,
+      "fibra_g": 3.98,
+      "hidratosDisponibles_g": 24.17
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M2",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 435.78,
+      "proteinas_g": 21.48,
+      "hidratos_g": 61.2,
+      "grasas_g": 12.68,
+      "fibra_g": 3.31,
+      "hidratosDisponibles_g": 57.9
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M14",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 344.2,
+      "proteinas_g": 6.54,
+      "hidratos_g": 55.04,
+      "grasas_g": 12.5,
+      "fibra_g": 4.58,
+      "hidratosDisponibles_g": 50.46
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "M16",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 332.75,
+      "proteinas_g": 10.9,
+      "hidratos_g": 57.25,
+      "grasas_g": 8.29,
+      "fibra_g": 3.61,
+      "hidratosDisponibles_g": 53.64
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  },
+  {
+    "code": "C3",
+    "tipo": "variante",
+    "grafico": "A",
+    "valores": {
+      "energia_kcal": 426.82,
+      "proteinas_g": 15.95,
+      "hidratos_g": 51.57,
+      "grasas_g": 20.29,
+      "fibra_g": 5.93,
+      "hidratosDisponibles_g": 45.64
+    },
+    "incompletos": [],
+    "excluidos": [],
+    "incompletosProteina": [],
+    "hayDatos": true,
+    "completos": {
+      "energia_kcal": true,
+      "proteinas_g": true,
+      "hidratos_g": true,
+      "grasas_g": true,
+      "fibra_g": true,
+      "hidratosDisponibles_g": true
+    },
+    "faltantes": {}
+  }
+]

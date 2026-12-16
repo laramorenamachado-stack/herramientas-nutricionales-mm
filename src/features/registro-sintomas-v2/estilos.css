@@ -1,0 +1,108 @@
+/*
+ * Estilos propios del Registro de síntomas V2.
+ * Todo cuelga de .mm-rs2-raiz (el módulo y la capa de modales) o de las clases mm-rs2-*. No se redefine html, body ni etiquetas globales.
+ * Las utilidades de Tailwind son las de la plataforma y no necesitan aislamiento.
+ */
+@keyframes mm-rs2-aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mm-rs2-pop {
+  0% {
+    transform: scale(0.9);
+  }
+  60% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes mm-rs2-crecer {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.mm-rs2-raiz {
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mm-rs2-raiz h1,
+.mm-rs2-raiz h2,
+.mm-rs2-raiz h3,
+.mm-rs2-raiz .font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Con fill-mode backwards no queda ninguna transformación al terminar y los elementos fixed se anclan a la pantalla. */
+.mm-rs2-raiz .mm-rs2-entrada {
+  animation: mm-rs2-aparecer 200ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.mm-rs2-raiz .mm-rs2-pop {
+  animation: mm-rs2-pop 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mm-rs2-raiz .mm-rs2-barra {
+  transform-origin: bottom center;
+  animation: mm-rs2-crecer 320ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+/* Despliegue suave de campos opcionales: la altura pasa de 0 a su tamaño natural sin medirla con JavaScript. */
+.mm-rs2-raiz .mm-rs2-desplegable {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 180ms ease;
+}
+
+.mm-rs2-raiz .mm-rs2-desplegable[data-abierto='true'] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.mm-rs2-raiz .mm-rs2-desplegable-interior {
+  min-height: 0;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mm-rs2-raiz .mm-rs2-entrada,
+  .mm-rs2-raiz .mm-rs2-pop,
+  .mm-rs2-raiz .mm-rs2-barra {
+    animation: none;
+  }
+  .mm-rs2-raiz *,
+  .mm-rs2-raiz *::before,
+  .mm-rs2-raiz *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}
+
+/* Impresión del resumen para la consulta. La clase mm-rs2-imprimiendo se pone en html solo mientras se imprime. */
+@media print {
+  html.mm-rs2-imprimiendo body > *:not(.mm-rs2-capa-impresion) {
+    display: none !important;
+  }
+  html.mm-rs2-imprimiendo .mm-rs2-capa-impresion {
+    display: block !important;
+    background: #ffffff;
+    color: #000000;
+  }
+}

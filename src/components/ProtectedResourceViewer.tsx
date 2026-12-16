@@ -68,7 +68,7 @@ export const ProtectedResourceViewer: React.FC<
         setShortcutAlert(
           key === 'p'
             ? 'Los recursos de esta página no se imprimen.'
-            : 'Los recursos de esta página no se descargan ni se guardan fuera de la microapp.'
+            : 'Los recursos de esta página no se descargan ni se guardan fuera de la plataforma.'
         );
       }
     };

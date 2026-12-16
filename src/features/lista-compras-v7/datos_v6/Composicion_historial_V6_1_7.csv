@@ -1,0 +1,2 @@
+alimento,base,energia_kcal,proteinas_g,hidratosTotales_g,hidratosDisponibles_g,fibra_g,hidratosRotulo_g,grasas_g,fuente,revisada,aviso,referenciaComposicion,estado,fuenteCorta,tipoReferencia,hidratosEstado,hidratosTrazabilidad
+Tortilla sin TACC,por100g,,,,,,,,Receta propuesta: 40 g harina + 3 ml aceite + agua; rendimiento supuesto 60 g cocidos,False,Rendimiento no validado,tortilla sin TACC,no_aplica,Receta propuesta: 40 g harina + 3 ml aceite + agua,pendiente,pendiente,Sin dato de hidratos en la fuente. Pendiente. No se completa con cero.

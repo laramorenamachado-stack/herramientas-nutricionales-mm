@@ -107,9 +107,6 @@ export const RepentanceModal: React.FC<RepentanceModalProps> = ({
               Recibimos tu pedido. Morena te responde con un código de
               confirmación dentro de las 24 horas.
             </p>
-            <div className="rounded-lg border-2 border-dashed border-[#1F4036] bg-[#FBE9C0] px-4 py-2.5 text-[17px] font-bold text-[#1A2B26]">
-              [COMPLETAR] revisión legal del texto.
-            </div>
             <div className="flex flex-wrap gap-3 pt-1">
               <a
                 href={whatsappHref}

@@ -11,8 +11,8 @@ import {
   User,
 } from 'firebase/auth';
 import { doc, getDoc } from 'firebase/firestore';
-import { ArrowDown, ChevronDown } from 'lucide-react';
-import { CONFIG } from './config';
+import { ArrowDown, Check, ChevronDown } from 'lucide-react';
+import { CONFIG, formatArsPrice } from './config';
 import {
   auth,
   db,
@@ -27,10 +27,13 @@ import {
 import { UsuarioDoc } from './types/app';
 import { Header, SectionAnchor } from './components/Header';
 import { HeroCardScene } from './components/HeroCardScene';
+import { AvisoFormulario } from './components/AvisoFormulario';
+import { ProblemaTransformacion } from './components/ProblemaTransformacion';
 import { WaitlistButton } from './components/WaitlistButton';
 import { PacksSection } from './components/PacksSection';
 import { PreviewToolsSection } from './components/PreviewToolsSection';
 import { OpinionsSection } from './components/OpinionsSection';
+import { ExperienciasDeUso } from './components/ExperienciasDeUso';
 import { AccessTimelineSection } from './components/AccessTimelineSection';
 import { LegalPage, LegalPageType } from './components/LegalPage';
 import { Footer } from './components/Footer';
@@ -40,6 +43,18 @@ import { FirstLoginConsentGate } from './components/FirstLoginConsentGate';
 import { SocioPanel } from './components/SocioPanel';
 import { ConsultantePanel } from './components/ConsultantePanel';
 import { AdminPanel } from './components/AdminPanel';
+
+/*
+ * Datos del hero. Salen de la configuración de los packs para no desactualizarse. Las herramientas interactivas para
+ * probar son la Lista de compras digital y el Registro de síntomas.
+ */
+const HERRAMIENTAS_PARA_PROBAR = 2;
+const DATOS_HERO: ReadonlyArray<string> = [
+  `Desde ${formatArsPrice(Math.min(...CONFIG.PACKS.map((p) => p.price)))}`,
+  `${Math.max(...CONFIG.PACKS.map((p) => p.resourcesCount))} recursos digitales`,
+  `${CONFIG.PACKS.length} packs acumulativos`,
+  `${HERRAMIENTAS_PARA_PROBAR} herramientas interactivas para probar`,
+];
 
 type RouteState =
   | { kind: 'legal'; page: LegalPageType }
@@ -84,6 +99,7 @@ function getRouteFromLocation(): RouteState {
 export default function App() {
   const [route, setRoute] = useState<RouteState>(() => getRouteFromLocation());
   const [activeSectionId, setActiveSectionId] = useState<string>('inicio');
+  const [legalAnchor, setLegalAnchor] = useState<string | undefined>(undefined);
   const [heroScrollOffset, setHeroScrollOffset] = useState<number>(0);
 
   // Estado de autenticación y perfil de Firebase
@@ -99,8 +115,10 @@ export default function App() {
   const sections = useMemo<SectionAnchor[]>(() => {
     const base: SectionAnchor[] = [
       { id: 'inicio', label: 'Inicio' },
+      { id: 'problema-y-transformacion', label: 'Desafíos de la consulta' },
       { id: 'packs', label: 'Packs y recursos' },
       { id: 'vista-previa', label: 'Vista previa' },
+      { id: 'experiencias-de-uso', label: 'Experiencias de uso' },
     ];
     if (CONFIG.TESTIMONIOS.length > 0) {
       base.push({ id: 'opiniones', label: 'Opiniones' });
@@ -230,8 +248,9 @@ export default function App() {
     };
   }, []);
 
-  const openLegalPage = (page: LegalPageType) => {
+  const openLegalPage = (page: LegalPageType, anchor?: string) => {
     window.location.hash = `#/${page}`;
+    setLegalAnchor(anchor);
     setRoute({ kind: 'legal', page });
     window.scrollTo({ top: 0, behavior: 'auto' });
   };
@@ -364,6 +383,16 @@ export default function App() {
 
   const morenaPhotoUrl = CONFIG.BRAND.morenaPhotoUrl.trim();
 
+  // Las preguntas frecuentes se muestran agrupadas por tema, en el orden de CONFIG.FAQ_ITEMS
+  const faqGroups = CONFIG.FAQ_ITEMS.reduce<
+    { group: string; items: (typeof CONFIG.FAQ_ITEMS)[number][] }[]
+  >((acc, item) => {
+    const last = acc[acc.length - 1];
+    if (last && last.group === item.group) last.items.push(item);
+    else acc.push({ group: item.group, items: [item] });
+    return acc;
+  }, []);
+
   const renderFaqAnswer = (answer: string) => {
     const url = 'https://autogestion.produccion.gob.ar/consumidores';
     if (answer.includes(url)) {
@@ -389,7 +418,7 @@ export default function App() {
 
   const renderMainContent = () => {
     if (route.kind === 'legal') {
-      return <LegalPage page={route.page} onBackHome={navigateHome} />;
+      return <LegalPage page={route.page} onBackHome={navigateHome} anchor={legalAnchor} />;
     }
 
     // Rutas protegidas por sesión y rol (nunca muestran otro rol ni contenido si no corresponde)
@@ -512,19 +541,24 @@ export default function App() {
           <div className="relative z-10 mx-auto w-full max-w-6xl px-4 py-6 sm:px-6 sm:py-12 lg:px-8 lg:py-16">
             <div className="grid grid-cols-1 items-center gap-6 sm:gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
               <div className="text-center lg:text-left">
+                <p
+                  data-testid="eslogan-hero"
+                  className="hero-stagger-1 mb-2 font-display text-[18px] italic leading-snug text-[#FBE9C0] sm:text-[20px]"
+                >
+                  {CONFIG.BRAND.tagline}
+                </p>
                 <h1
                   id="hero-heading"
                   className="hero-stagger-1 font-display text-[28px] font-bold leading-[1.16] text-[#F8F4E4] sm:text-[34px] md:text-[40px]"
                   style={{ textWrap: 'balance' }}
                 >
-                  Herramientas nutricionales hechas por y para nutricionistas
+                  Menos tiempo preparando materiales. Más tiempo para tus consultantes.
                 </h1>
 
                 <p className="hero-stagger-2 mx-auto mt-3 max-w-2xl text-[17px] leading-[1.55] text-[#F8F4E4] sm:mt-5 sm:text-[19px] lg:mx-0">
-                  Soy Morena Machado, licenciada en Nutrición (UCEL, egreso
-                  2026), de Rosario, Santa Fe. Mi objetivo es potenciar tu
-                  práctica profesional con recursos digitales listos para usar
-                  en consulta, desde $40.000 por mes.
+                  Una membresía mensual de recursos digitales e interactivos para
+                  nutricionistas y otros profesionales de la salud que buscan
+                  organizar sus consultas y facilitar la educación alimentaria.
                 </p>
 
                 <div className="hero-stagger-3 mt-5 flex flex-col items-center gap-3 sm:mt-7 lg:items-start">
@@ -538,9 +572,24 @@ export default function App() {
                     </a>
                   </div>
 
-                  <p className="text-[16px] text-[#E6E8C8]">
-                    Rosario, Santa Fe, Argentina
-                  </p>
+                  <ul
+                    aria-label="Datos de la membresía"
+                    data-testid="datos-hero"
+                    className="grid w-full max-w-md grid-cols-2 gap-x-4 gap-y-1.5 text-left text-[15px] font-bold text-[#F8F4E4] sm:text-[16px]"
+                  >
+                    {DATOS_HERO.map((d) => (
+                      <li key={d} className="flex items-start gap-2">
+                        <Check className="mt-1 h-4 w-4 shrink-0 text-[#F1B85F]" aria-hidden="true" />
+                        <span>{d}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <AvisoFormulario
+                    onOpenLegal={openLegalPage}
+                    className="max-w-md text-center text-[#E6E8C8] lg:text-left"
+                    size="secundario"
+                  />
                 </div>
               </div>
 
@@ -550,17 +599,11 @@ export default function App() {
               </div>
             </div>
 
-            <div className="hero-stagger-4 mt-8 border-t border-[#FBE9C0]/25 pt-5 text-center sm:mt-10">
-              <a
-                href="#packs"
-                className="inline-flex min-h-[48px] items-center gap-2 text-[17px] font-bold text-[#FBE9C0] underline underline-offset-4 hover:text-white"
-              >
-                <span>Conocé los packs disponibles y sus valores mensuales</span>
-                <ArrowDown className="h-4 w-4 shrink-0" aria-hidden="true" />
-              </a>
-            </div>
           </div>
         </section>
+
+        {/* 1b. PROBLEMA Y TRANSFORMACIÓN */}
+        <ProblemaTransformacion />
 
         {/* 2. PACKS (6 partes en orden) */}
         <PacksSection />
@@ -568,7 +611,10 @@ export default function App() {
         {/* 3. VISTA PREVIA (guardado en dispositivo + segundo botón) */}
         <PreviewToolsSection userScopeId={authUser?.uid} />
 
-        {/* 3b. OPINIONES (oculta mientras TESTIMONIOS esté vacía) */}
+        {/* 3b. EXPERIENCIAS DE USO (casos ilustrativos identificados; los reales requieren consentimiento) */}
+        <ExperienciasDeUso />
+
+        {/* 3c. OPINIONES (oculta mientras TESTIMONIOS esté vacía) */}
         <OpinionsSection />
 
         {/* 4. CÓMO ACCEDÉS (línea de tiempo vertical animada) */}
@@ -585,17 +631,22 @@ export default function App() {
               <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-[0.85fr_1.15fr]">
                 <div>
                   {morenaPhotoUrl ? (
-                    <img
-                      src={morenaPhotoUrl}
-                      alt={CONFIG.BRAND.morenaPhotoAlt}
-                      loading="lazy"
-                      referrerPolicy="no-referrer"
-                      className="aspect-[4/5] w-full rounded-xl border border-[#1F4036]/25 object-cover object-top"
-                    />
+                    <figure>
+                      <img
+                        src={morenaPhotoUrl}
+                        alt={CONFIG.BRAND.morenaPhotoAlt}
+                        loading="lazy"
+                        referrerPolicy="no-referrer"
+                        className="aspect-[4/5] w-full rounded-xl border border-[#1F4036]/25 object-cover object-top"
+                      />
+                      <figcaption className="mt-2 text-center text-[12px] leading-snug text-[#4A5A4E]">
+                        Imagen profesional editada mediante IA
+                      </figcaption>
+                    </figure>
                   ) : (
                     <div className="flex aspect-[3/4] w-full items-center justify-center rounded-xl border-2 border-dashed border-[#1F4036] bg-[#FBE9C0]/45 p-6 text-center">
                       <span className="text-[17px] font-bold text-[#1A2B26]">
-                        [COMPLETAR] foto profesional
+                        Foto profesional
                       </span>
                     </div>
                   )}
@@ -616,11 +667,12 @@ export default function App() {
                   />
 
                   <p className="text-[17px] leading-[1.6] text-[#1A2B26]">
-                    Soy Morena Machado, licenciada en Nutrición, UCEL, egreso
-                    2026, de Rosario, Santa Fe. Mi objetivo es potenciar a otros
-                    nutricionistas en su práctica profesional con recursos
-                    digitales de educación alimentaria nutricional pensados para
-                    usar en consulta.
+                    Soy Morena Machado, licenciada en Nutrición (UCEL, egreso
+                    2026), de Rosario, Santa Fe, Argentina. Desarrollé
+                    Herramientas Nutricionales MM con el objetivo de integrar la
+                    educación alimentaria y los recursos digitales en un espacio
+                    práctico, visual y organizado, pensado para acompañar el
+                    trabajo de los profesionales de la nutrición.
                   </p>
 
                   <p className="mt-4 text-[17px] font-bold leading-[1.6] text-[#1F4036]">
@@ -663,23 +715,32 @@ export default function App() {
               </h2>
             </div>
 
-            <div className="mt-8 space-y-3">
-              {CONFIG.FAQ_ITEMS.map((item) => (
-                <details
-                  key={item.question}
-                  className="group rounded-xl border border-[#1F4036]/25 bg-[#F8F4E4] transition-colors open:bg-[#E6E8C8]/55"
-                >
-                  <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[17px] font-bold text-[#1F4036]">
-                    <span>{item.question}</span>
-                    <ChevronDown
-                      className="h-5 w-5 shrink-0 text-[#1F4036] transition-transform duration-200 group-open:rotate-180"
-                      aria-hidden="true"
-                    />
-                  </summary>
-                  <div className="border-t border-[#1F4036]/15 px-5 py-4 text-[17px] leading-[1.6] text-[#1A2B26]">
-                    {renderFaqAnswer(item.answer)}
+            <div className="mt-8 space-y-8">
+              {faqGroups.map((g) => (
+                <div key={g.group} data-testid="grupo-faq">
+                  <h3 className="mb-3 font-display text-[22px] font-bold text-[#932741]">
+                    {g.group}
+                  </h3>
+                  <div className="space-y-3">
+                    {g.items.map((item) => (
+                      <details
+                        key={item.question}
+                        className="faq-item group rounded-xl border border-[#1F4036]/25 bg-[#F8F4E4] transition-colors open:bg-[#E6E8C8]/55 focus-within:ring-2 focus-within:ring-[#1F4036]/40"
+                      >
+                        <summary className="flex min-h-[48px] cursor-pointer list-none items-center justify-between gap-4 rounded-xl px-5 py-4 text-[17px] font-bold text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1F4036]">
+                          <span>{item.question}</span>
+                          <ChevronDown
+                            className="h-5 w-5 shrink-0 text-[#1F4036] transition-transform duration-200 group-open:rotate-180"
+                            aria-hidden="true"
+                          />
+                        </summary>
+                        <div className="faq-respuesta border-t border-[#1F4036]/15 px-5 py-4 text-[17px] leading-[1.6] text-[#1A2B26]">
+                          {renderFaqAnswer(item.answer)}
+                        </div>
+                      </details>
+                    ))}
                   </div>
-                </details>
+                </div>
               ))}
             </div>
 
@@ -708,40 +769,53 @@ export default function App() {
                 className="font-display text-[28px] font-bold leading-snug text-[#1F4036] sm:text-[32px]"
                 style={{ textWrap: 'balance' }}
               >
-                Sumate ahora para recibir novedades de apertura
+                Sumate a una nueva forma de organizar tus consultas
               </h2>
 
-              <p className="mx-auto mt-4 max-w-2xl text-[17px] leading-[1.6] text-[#1A2B26]">
-                Completá el formulario para reservar tu lugar en la lista de
-                espera.
+              <p className="mx-auto mt-4 max-w-2xl text-[18px] leading-[1.6] text-[#1A2B26]">
+                Elegí herramientas que se adapten a tu práctica profesional y
+                recibí las novedades de apertura de la plataforma.
               </p>
 
               <div className="mt-7 flex justify-center">
                 <WaitlistButton />
               </div>
-
-              <p className="mx-auto mt-6 max-w-2xl text-[17px] leading-[1.6] text-[#4A5A4E]">
-                Después de sumarte a la lista de espera, Morena verifica tu
-                matrícula, pagás por transferencia bancaria y recibís acceso a
-                tu pack dentro de la microapp.
+              <p className="mx-auto mt-3 max-w-xl text-[16px] leading-[1.5] text-[#4A5A4E]">
+                Completá el formulario para reservar tu lugar en la lista de
+                espera.
               </p>
+
+              <p
+                data-testid="aclaracion-cta-final"
+                className="mx-auto mt-5 max-w-2xl text-[17px] leading-[1.6] text-[#1A2B26]"
+              >
+                Después de completar el formulario, se verifica tu matrícula
+                profesional y se coordina el acceso a tu pack.
+              </p>
+
+              <AvisoFormulario
+                onOpenLegal={openLegalPage}
+                testId="enlace-privacidad-cta"
+                className="mx-auto mt-4 max-w-xl text-[#4A5A4E]"
+              />
             </div>
 
-            {/* Bloque destacado en inicio para BOTÓN DE ARREPENTIMIENTO sin registro */}
-            <div className="mt-8 rounded-2xl border-2 border-[#932741] bg-[#F8F4E4] p-6 text-center shadow-sm sm:p-8">
-              <p className="text-[17px] leading-[1.6] text-[#1A2B26]">
+            {/* Acceso directo al derecho de arrepentimiento, sin inicio de sesión y separado del llamado a la acción */}
+            <div
+              data-testid="bloque-arrepentimiento"
+              className="mx-auto mt-6 flex max-w-3xl flex-col items-center gap-3 rounded-xl border border-[#932741]/50 bg-[#F8F4E4] px-5 py-4 text-center sm:flex-row sm:justify-between sm:text-left"
+            >
+              <p className="text-[16px] leading-[1.5] text-[#1A2B26]">
                 Si ya contrataste una membresía y querés ejercer tu derecho de
-                arrepentimiento sin iniciar sesión, usá este acceso directo:
+                arrepentimiento, podés hacerlo desde este acceso.
               </p>
-              <div className="mt-4 flex justify-center">
-                <button
-                  type="button"
-                  onClick={() => setRepentanceOpen(true)}
-                  className="inline-flex min-h-[54px] items-center justify-center rounded-xl border-2 border-[#932741] bg-[#932741] px-8 py-3 text-[18px] font-bold tracking-wide text-white shadow-sm transition-colors hover:bg-[#B4500F] hover:border-[#B4500F]"
-                >
-                  BOTÓN DE ARREPENTIMIENTO
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => setRepentanceOpen(true)}
+                className="inline-flex min-h-[48px] shrink-0 items-center justify-center rounded-lg border-2 border-[#932741] bg-[#932741] px-6 py-2.5 text-[17px] font-bold text-white transition-colors hover:border-[#B4500F] hover:bg-[#B4500F] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#932741]"
+              >
+                Botón de arrepentimiento
+              </button>
             </div>
 
             <div className="mt-10 border-t border-[#1F4036]/20 pt-6 text-center">

@@ -1,0 +1,5064 @@
+{
+  "pautasGenerales": "Lavá las manos, las superficies y los utensilios. Lavá frutas y verduras con agua potable; no laves carnes crudas. Separá crudos de alimentos listos para consumir. Usá termómetro limpio para comprobar temperaturas internas. Refrigerá perecederos y sobras dentro de 2 horas (1 hora si el ambiente supera 32 °C); recalentá sobras a 74 °C. Para legumbres secas seguí el envase; para porotos colorados secos, remojá, descartá el agua y herví vigorosamente en agua nueva al menos 30 minutos antes de terminar la cocción; no uses solo cocción lenta. Pesá los alimentos con el estado indicado en la tabla de ingredientes. El agua potable de lavado, remojo y cocción es auxiliar, no una nueva cantidad nutricional; el agua cuantificada de las masas sí se respeta.",
+  "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+  "recetas": [
+    {
+      "codigo": "D1",
+      "tipo": "base",
+      "nombre": "Wrap relleno de huevo, queso y espinaca",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Fajita",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso Port Salut",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y escurrí la espinaca."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná la espinaca en una sartén antiadherente e incorporá el huevo batido hasta que coagule por completo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Calentá la fajita, distribuí el relleno y el queso Port Salut."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Enrollá y calentá hasta que el queso se ablande."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D2",
+      "tipo": "base",
+      "nombre": "Bowl de yogur con granola",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Granola",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche en polvo",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá las frutillas y retirales los cabitos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá el yogur alto en proteínas con la leche en polvo hasta integrar."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá la granola y las frutillas cortadas al servir."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D3",
+      "tipo": "base",
+      "nombre": "Tostadas de pan integral con ricota, espinaca y huevo",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan integral",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y escurrí la espinaca."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná la espinaca en sartén antiadherente e incorporá el huevo hasta que coagule por completo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Tostá el pan integral y untalo con la ricota."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Distribuí el revuelto sobre las tostadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D4",
+      "tipo": "base",
+      "nombre": "Panqueques de avena, banana y mantequilla de maní",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Avena",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pisá la banana y mezclala con el huevo, la avena y la leche."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Volcá porciones pequeñas en una sartén antiadherente y cociná ambos lados hasta que el centro esté firme."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Serví con el yogur alto en proteínas y la pasta de maní sin azúcar."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Verificar consistencia de la mezcla en cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D5",
+      "tipo": "base",
+      "nombre": "Omelette de huevo, claras, queso y tomate",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Claras",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el tomate."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Batí el huevo con las claras y volcá en una sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el queso cremoso y doblá el omelette cuando esté firme."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Terminá de cocinar hasta que no quede huevo líquido y serví con el tomate."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D6",
+      "tipo": "base",
+      "nombre": "Bowl de ricota, banana y nueces",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Ricota",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Nueces",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pelá y cortá la banana."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá la ricota en un bowl y desmenuzala con un tenedor."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá la banana y las nueces picadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D7",
+      "tipo": "base",
+      "nombre": "Tostadas sin TACC con huevo revuelto y palta",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Claras",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Tostá el pan sin TACC en una superficie limpia y exclusiva si corresponde."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Batí el huevo y las claras; cocinalos en sartén antiadherente hasta que coagulen."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Pisá la palta y distribuí sobre el pan."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Agregá el revuelto y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D8",
+      "tipo": "base",
+      "nombre": "Panqueques de harina de garbanzos rellenos de queso",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de garbanzos",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Agua",
+          "cantidad": "80",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Mezclá la harina de garbanzos, el huevo y el agua hasta integrar."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná porciones finas en sartén antiadherente, de ambos lados, hasta que estén firmes."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Rellená con queso cremoso y calentá hasta que se ablande."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D9",
+      "tipo": "base",
+      "nombre": "Revuelto de tofu con tomate y espinaca",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Tofu",
+          "cantidad": "220",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá el tomate y la espinaca; cortalos y escurrilos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Desmenuzá el tofu y saltealo con el aceite."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá el tomate y la espinaca y cociná hasta que estén tiernos."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D10",
+      "tipo": "base",
+      "nombre": "Galletas de arroz con ricota y frutillas",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Galletas de arroz",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá las frutillas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Untá las galletas de arroz con ricota."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Distribuí las frutillas y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D11",
+      "tipo": "base",
+      "nombre": "Pudding de chía con yogur alto en proteínas y frutas",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Chía",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Mezclá la chía con el yogur alto en proteínas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Tapá y refrigerá hasta que la chía se hidrate y espese la mezcla."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá las frutillas; incorporalas al servir."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D12",
+      "tipo": "base",
+      "nombre": "Licuado de banana, leche, yogur alto en proteínas y cacao",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Leche",
+          "cantidad": "200",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cacao",
+          "cantidad": "5",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pelá y cortá la banana."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá la banana, la leche, el yogur alto en proteínas y el cacao en la licuadora."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Licuá hasta obtener una mezcla homogénea y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D13",
+      "tipo": "base",
+      "nombre": "Tostadas integrales con hummus y tomate",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan integral",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los garbanzos cocidos y escurridos según el peso indicado."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Procesalos con la pasta de maní sin azúcar y el aceite hasta formar una pasta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el tomate; tostá el pan integral."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Untá el hummus sobre las tostadas y agregá el tomate."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D14",
+      "tipo": "base",
+      "nombre": "Porridge de quinoa con leche, manzana y nueces",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Quinoa",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "200",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Nueces",
+          "cantidad": "15",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Enjuagá la quinoa seca y escurrila."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cocinala con la leche a fuego suave, revolviendo hasta que esté tierna; si hace falta, usá agua de cocción."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá bien la manzana, cortala con piel e incorporala al porridge."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con las nueces picadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Quinoa seca: el factor USDA no aplica a esta fila. Agua de cocción auxiliar si hace falta.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D15",
+      "tipo": "base",
+      "nombre": "Tostadas integrales con pollo, queso y tomate",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan integral",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pollo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro y pesá la porción cocida; desmenuzalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el tomate."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Tostá el pan integral y distribuí el pollo, el tomate y el queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Calentá hasta que el queso se ablande."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D16",
+      "tipo": "base",
+      "nombre": "Panqueques de manzana y avena",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Avena",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá bien la manzana y rallala con piel."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclala con la avena, el huevo y la leche."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Usá el aceite indicado para cocinar pequeñas porciones en sartén."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Dalas vuelta y cociná hasta que el centro esté firme."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Verificar consistencia de la mezcla en cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A1",
+      "tipo": "base",
+      "nombre": "Medallones de lentejas con queso, con ensalada de hojas verdes, tomate y zanahoria",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas; pisalas hasta formar una pasta."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá con el queso cremoso picado y formá medallones compactos."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cocinalos en sartén antiadherente hasta que estén calientes y firmes."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá la lechuga, el tomate y la zanahoria; cortalos y serví como ensalada."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Medallones sin aglutinante adicional: comprobar cohesión en cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A2",
+      "tipo": "base",
+      "nombre": "Fideos de arroz salteados con tofu, brócoli, zanahoria y cebolla",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Fideos de arroz",
+          "cantidad": "70",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Tofu",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Brócoli",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná los fideos de arroz según el envase y escurrilos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el brócoli, la zanahoria y la cebolla."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná las verduras en sartén antiadherente con un poco de agua de cocción si hace falta."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Agregá el tofu en cubos y los fideos; mezclá y calentá."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A3",
+      "tipo": "base",
+      "nombre": "Tacos integrales rellenos de porotos colorados y soja texturizada con cebolla, morrón y zanahoria",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Fajita",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Porotos colorados",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los porotos colorados bien cocidos y escurridos siguiendo la pauta general de cocción segura de legumbres. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la cebolla, el morrón y la zanahoria."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná las verduras en sartén antiadherente e incorporá los porotos y la soja hidratada."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Calentá las fajitas, rellenalas y serví dos tacos. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A4",
+      "tipo": "base",
+      "nombre": "Arroz integral con atún, huevo duro, zanahoria, cebolla y morrón",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Arroz integral",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Atún",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el arroz integral y pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo y cortalo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá la zanahoria, la cebolla y el morrón; cocinalos en sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá el arroz con las verduras, el atún escurrido y el huevo."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A4B",
+      "tipo": "base",
+      "nombre": "Bowl de arroz integral, atún y huevo",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Arroz integral",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Atún",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pepino",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el arroz integral y pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo y cortalo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el tomate y el pepino."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Armá el bowl con arroz, atún escurrido, huevo y verduras; agregá el aceite."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A5",
+      "tipo": "base",
+      "nombre": "Bife de carne con ensalada de lechuga, tomate y zanahoria",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Carne vacuna (bife)",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el bife en plancha hasta alcanzar al menos 63 °C en el centro y dejalo reposar tres minutos; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá la lechuga, el tomate y la zanahoria."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cortá el tomate y la lechuga, rallá la zanahoria y serví junto al bife."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A5B",
+      "tipo": "base",
+      "nombre": "Bife de carne con ensalada de huevo, zanahoria, tomate y choclo",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Carne vacuna (bife)",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Choclo",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el bife en plancha hasta alcanzar al menos 63 °C en el centro y dejalo reposar tres minutos; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el tomate y la zanahoria; escurrí el choclo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá la ensalada con el huevo cortado y el aceite; serví con el bife."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A6",
+      "tipo": "base",
+      "nombre": "Wok de fideos de arroz con tofu, brócoli, morrón y cebolla",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Fideos de arroz",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Tofu",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Brócoli",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná los fideos de arroz según el envase y escurrilos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el brócoli, el morrón y la cebolla."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná las verduras en un wok antiadherente con un poco de agua si hace falta."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Agregá el tofu en cubos y los fideos; mezclá hasta calentar."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A7",
+      "tipo": "base",
+      "nombre": "Pescado al horno con ensalada de verduras grilladas",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Merluza",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Berenjena",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zucchini, el morrón y la berenjena."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Grillá las verduras en una plancha antiadherente hasta que estén tiernas."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Horneá la merluza hasta alcanzar 63 °C en el centro; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví el pescado con las verduras grilladas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A8",
+      "tipo": "base",
+      "nombre": "Pizza de masa integral con pollo desmenuzado, salsa de tomate y queso",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina integral",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pollo",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Salsa de tomate",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "25",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Levadura seca",
+          "cantidad": "1",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Agua",
+          "cantidad": "26",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "3",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Mezclá la harina integral con la levadura seca, el agua indicada y parte del aceite hasta formar una masa."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Amasá, tapá y dejá leudar hasta que aumente de volumen."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Estirá la masa en una pizzera con el resto del aceite y prehorneá hasta que esté firme."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro, pesá la porción cocida y desmenuzalo."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Distribuí la salsa de tomate, el pollo y el queso cremoso sobre la base y horneá hasta que la masa esté cocida y el queso fundido."
+        },
+        {
+          "titulo": "Paso 6",
+          "texto": "Cortá en dos porciones. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Procedimiento V6 sustituye únicamente la receta antigua al activar catálogo V6; la receta antigua contiene cantidades e ingredientes distintos.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A9",
+      "tipo": "base",
+      "nombre": "Revuelto de zapallitos con queso y dos rodajas de pan integral",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Zapallito",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pan integral",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zapallito."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cocinalo en sartén antiadherente hasta que esté tierno y haya perdido el exceso de líquido."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el huevo batido y el queso cremoso; revolvé hasta que el huevo coagule por completo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con el pan integral."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A9B",
+      "tipo": "base",
+      "nombre": "Revuelto de zapallitos con queso, huevo, cebolla y morrón",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Zapallito",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zapallito, la cebolla y el morrón."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Salteá las verduras con el aceite hasta que estén tiernas."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá el huevo batido y el queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Revolvé hasta que el huevo coagule por completo y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A10",
+      "tipo": "base",
+      "nombre": "Tarta de ricota, acelga y soja texturizada con ensalada de lechuga y tomate",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Masa de tarta",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Acelga",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "seco"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cociná la acelga, escurrila bien y picala. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá la acelga con la ricota, la soja hidratada y el huevo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Colocá la masa de tarta en un molde y distribuí el relleno."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Horneá hasta que la masa esté cocida y el centro alcance 74 °C."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Lavá la lechuga y el tomate, cortá el tomate y serví como ensalada. Serví la tarta en dos porciones con la ensalada. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A11",
+      "tipo": "base",
+      "nombre": "Tofu salteado con quinoa, brócoli, zanahoria y morrón",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Tofu",
+          "cantidad": "180",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Quinoa",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Brócoli",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Enjuagá y cociná la quinoa; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el brócoli, la zanahoria y el morrón; cocinalos hasta que estén tiernos."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cortá el tofu en cubos y doralo en sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Incorporá las verduras y la quinoa; mezclá y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A12",
+      "tipo": "base",
+      "nombre": "Ensalada tibia de garbanzos con huevo duro, tomate y hojas verdes",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "180",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los garbanzos cocidos y escurridos; entibialos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo y cortalo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el tomate y la lechuga."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Combiná los garbanzos tibios con el huevo y las verduras."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A13",
+      "tipo": "base",
+      "nombre": "Tortilla de papa y zucchini con queso y ensalada de lechuga y tomate",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Papa",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá la papa y el zucchini; cocinalos hasta que estén tiernos y escurrilos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá con el huevo batido y el queso cremoso."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná la tortilla en sartén antiadherente de ambos lados hasta que el centro alcance 74 °C."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá y cortá la lechuga y el tomate; serví como ensalada."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A14",
+      "tipo": "base",
+      "nombre": "Bowl de quinoa con porotos colorados, huevo duro, choclo y palta",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Quinoa",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Porotos colorados",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Choclo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Enjuagá y cociná la quinoa; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Prepará los porotos colorados bien cocidos y escurridos siguiendo la pauta general de legumbres; escurrí el choclo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cortá el huevo y la palta; armá el bowl con todos los ingredientes."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A15",
+      "tipo": "base",
+      "nombre": "Pollo grillé con quinoa y vegetales asados",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pollo",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Quinoa",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Enjuagá y cociná la quinoa; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el zucchini, el morrón y la zanahoria; asalos con el aceite."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná el pollo a la plancha hasta alcanzar 74 °C en el centro; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví el pollo con la quinoa y los vegetales asados."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A16",
+      "tipo": "base",
+      "nombre": "Morrones rellenos de soja texturizada, arroz y queso",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Morrón",
+          "cantidad": "180",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Arroz",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Salsa de tomate",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Hidratá la soja texturizada según el envase y escurrila; prepará el arroz y pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá el morrón, cortalo y retirale las semillas; picá la cebolla."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Salteá la cebolla con el aceite, incorporá la soja, el arroz y la salsa de tomate."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Rellená el morrón, cubrí con queso cremoso y horneá hasta que esté tierno y el relleno caliente."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M1",
+      "tipo": "base",
+      "nombre": "Sándwich de pollo con queso, palta y tomate",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan integral",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pollo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso Port Salut",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro; pesá la porción cocida y desmenuzalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el tomate; cortá la palta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Armá el sándwich de pan integral con pollo, queso Port Salut, palta y tomate."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M2",
+      "tipo": "base",
+      "nombre": "Porridge de avena con frutillas y coco rallado",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Avena",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche en polvo",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche descremada",
+          "cantidad": "200",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "15",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Coco rallado",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Disolvé la leche en polvo en la leche descremada."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Agregá la avena y cociná a fuego suave, revolviendo hasta que espese."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá la pasta de maní sin azúcar."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá y cortá las frutillas; serví con las frutillas y el coco rallado."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M3",
+      "tipo": "base",
+      "nombre": "Omelet de jamón, queso, tomate y palta",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Jamón cocido",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso Port Salut",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el tomate; cortá la palta y el jamón cocido."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Batí el huevo y volcá en una sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el jamón y el queso Port Salut, doblá y cociná hasta que el huevo coagule por completo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con el tomate y la palta."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M4",
+      "tipo": "base",
+      "nombre": "Yogur alto en proteínas con frutas frescas y pasta de maní",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá las frutillas; pelá y cortá la banana."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá el yogur alto en proteínas en un bowl."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá las frutas y la pasta de maní sin azúcar."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M5",
+      "tipo": "base",
+      "nombre": "Ensalada de huevo duro, queso cremoso, tomates cherry y remolacha",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "70",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomates cherry",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Remolacha",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo y cortalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá la remolacha, cocinala hasta que esté tierna y cortala."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá los tomates cherry y cortá el queso cremoso en cubos."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá todos los ingredientes y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M6",
+      "tipo": "base",
+      "nombre": "Galletas de arroz integral con ricota y tomate",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Galletas de arroz integral Sin TACC",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el tomate."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá las galletas de arroz en un plato limpio. Si elegís pan Sin TACC como reemplazo, ajustá la cantidad y tostalo en una superficie exclusiva."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Untá con ricota, distribuí el tomate y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M7",
+      "tipo": "base",
+      "nombre": "Muffins de ricota, huevo y harina de arroz",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Ricota",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Harina de arroz",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Polvo de hornear",
+          "cantidad": "3",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Mezclá la ricota con el huevo hasta integrar."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Agregá la harina de arroz y el polvo de hornear."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Distribuí en moldes antiadherentes y horneá hasta que estén firmes y el centro alcance 71 °C."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M8",
+      "tipo": "base",
+      "nombre": "Licuado de banana, yogur alto en proteínas y cacao",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "100",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cacao",
+          "cantidad": "5",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pelá y cortá la banana."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá el yogur alto en proteínas, la banana, la leche y el cacao en la licuadora."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Licuá hasta integrar y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M9",
+      "tipo": "base",
+      "nombre": "Panqueques de banana, huevo y avena con yogur alto en proteínas",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Avena",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pisá la banana y mezclala con el huevo y la avena."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Usá el aceite indicado para cocinar porciones pequeñas en sartén."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Dalas vuelta y cociná hasta que el centro esté firme y no quede huevo líquido."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví los panqueques con el yogur alto en proteínas como acompañamiento."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M10",
+      "tipo": "base",
+      "nombre": "Hummus con bastones de zanahoria y pepino",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "15",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pepino",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los garbanzos cocidos y escurridos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Procesalos con la pasta de maní sin azúcar y el aceite hasta obtener una pasta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá la zanahoria y el pepino en bastones."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví el hummus con los bastones."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M11",
+      "tipo": "base",
+      "nombre": "Galletas de arroz con huevo y queso untable",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Galletas de arroz",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Claras",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso untable",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Batí el huevo con las claras."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cocinalos en sartén antiadherente hasta que coagulen por completo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Untá las galletas de arroz con queso untable y distribuí el revuelto."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M12",
+      "tipo": "base",
+      "nombre": "Crepes de harina de garbanzos y espinaca rellenos de ricota",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de garbanzos",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Agua",
+          "cantidad": "80",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y picá finamente la espinaca. Mezclá la harina de garbanzos, el huevo y el agua e incorporá la espinaca."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Usá el aceite indicado para cocinar crepes finos de ambos lados hasta que estén firmes."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Rellená con ricota, doblá y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M13",
+      "tipo": "base",
+      "nombre": "Bowl de yogur alto en proteínas, manzana y almendras",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Almendras",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá bien la manzana y cortala con piel."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Colocá el yogur alto en proteínas en un bowl."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá la manzana y las almendras picadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M14",
+      "tipo": "base",
+      "nombre": "Tostadas integrales con pasta de maní y banana",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan integral",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Tostá el pan integral."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Untá las tostadas con la pasta de maní sin azúcar."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Pelá y cortá la banana; distribuí sobre las tostadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M15",
+      "tipo": "base",
+      "nombre": "Tostadas sin TACC con atún y palta",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Atún",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Tostá el pan sin TACC en una superficie limpia y exclusiva si corresponde."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Escurrí el atún y pisá la palta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Distribuí la palta y el atún sobre las tostadas."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M16",
+      "tipo": "base",
+      "nombre": "Muffins de avena y manzana",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Avena",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Polvo de hornear",
+          "cantidad": "3",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá bien la manzana y rallala con piel."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá la avena, el huevo, la leche, la manzana y el polvo de hornear."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Distribuí en moldes antiadherentes y horneá hasta que estén firmes y el centro alcance 71 °C."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Verificar textura y cocción en cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C1",
+      "tipo": "base",
+      "nombre": "Omelet de huevo con espinaca, champiñones, zanahoria y cebolla",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Champiñones",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá la espinaca, los champiñones, la zanahoria y la cebolla; cortalos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná las verduras en sartén antiadherente hasta que estén tiernas y sin exceso de líquido."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el huevo batido y doblá el omelet cuando esté firme."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Terminá de cocinar hasta que no quede huevo líquido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C2",
+      "tipo": "base",
+      "nombre": "Bowl de arroz integral con tofu salteado, brócoli, zanahoria, zucchini y tomate",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Arroz integral",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Tofu",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Brócoli",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el arroz integral y pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el brócoli, la zanahoria y el zucchini; cocinalos hasta que estén tiernos."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Dorá el tofu en cubos en sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá el tomate con agua potable, cortalo en gajos y armá el bowl con arroz, tofu y verduras, incluido el tomate fresco."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C3",
+      "tipo": "base",
+      "nombre": "Tarta de verduras con soja texturizada, queso gratinado y tomates cherry",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Masa de tarta",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Tomates cherry",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zucchini, la zanahoria y la cebolla. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná las verduras en sartén antiadherente hasta que pierdan el exceso de líquido e incorporá la soja hidratada."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Colocá la masa de tarta en un molde, agregá las verduras con la soja y cubrí con queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Horneá hasta que la masa esté cocida y el queso gratinado. Serví en dos porciones con los tomates cherry lavados. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C4",
+      "tipo": "base",
+      "nombre": "Albóndigas de carne picada con arroz, zanahoria, zucchini y salsa de tomate",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Carne picada",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "crudo"
+        },
+        {
+          "alimento": "Arroz",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Salsa de tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Formá albóndigas compactas con la carne picada cruda."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la zanahoria y el zucchini; cocinalos en la salsa de tomate."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá las albóndigas y cociná hasta que alcancen 71 °C en el centro."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cociná el arroz, pesá la porción cocida y serví con las albóndigas y la salsa."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C5",
+      "tipo": "base",
+      "nombre": "Pechuga de pollo grillé con puré mixto de papa y calabaza",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pollo",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Papa",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Calabaza",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá, pelá y cortá la papa y la calabaza."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cocinalas hasta que estén tiernas, escurrilas y pisalas juntas."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná la pechuga a la plancha hasta alcanzar 74 °C en el centro; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con el puré mixto."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C6",
+      "tipo": "base",
+      "nombre": "Garbanzos salteados con cebolla, papas y brócoli al horno",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "180",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Papa",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Brócoli",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los garbanzos cocidos y escurridos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la papa y el brócoli; hornealos en una fuente antiadherente hasta que estén tiernos."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cortá la cebolla y cocinala en sartén antiadherente; incorporá los garbanzos."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví los garbanzos con la papa y el brócoli."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C7",
+      "tipo": "base",
+      "nombre": "Pizza con masa sin TACC, mozzarella, tomate, berenjena asada, aceitunas verdes, huevo duro y soja texturizada",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Premezcla sin TACC",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Mozzarella",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Berenjena",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceitunas",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "seco"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Revisá las instrucciones de la premezcla sin TACC: utilizá únicamente una que permita preparar la base con agua, sin otros ingredientes no previstos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Prepará la base con el agua de elaboración indicada por el fabricante y horneá según el envase."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Hidratá la soja texturizada seca según el envase y escurrila bien. Lavá y cortá el tomate, armá una salsa e integrá la soja hidratada."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes y cortalo. Lavá la berenjena, cortala en rodajas y asala hasta que esté tierna, sin agregar aceite no previsto."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Distribuí la salsa con la soja, la mozzarella, la berenjena asada, el huevo duro y las aceitunas verdes sin carozo sobre la base."
+        },
+        {
+          "titulo": "Paso 6",
+          "texto": "Terminá la cocción hasta que la masa esté cocida y el queso fundido. Cortá en dos porciones. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "La premezcla no tiene marca ni agua cuantificada en el catálogo. Procedimiento condicionado a producto que solo requiera agua; no publicar como receta completa si exige otros ingredientes.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C8",
+      "tipo": "base",
+      "nombre": "Omelette de dos huevos con queso cremoso y rodajas de tomate",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el tomate en rodajas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Batí el huevo y volcá en una sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el queso cremoso, doblá y cociná hasta que el huevo coagule por completo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con las rodajas de tomate."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C9",
+      "tipo": "base",
+      "nombre": "Ensalada de pollo desmenuzado con quinoa, arroz, queso en cubos y verduras asadas",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pollo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Quinoa",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Arroz",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Berenjena",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro; pesá la porción cocida y desmenuzalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná por separado la quinoa y el arroz; pesá las porciones cocidas."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el zucchini, el morrón y la berenjena; asalos hasta que estén tiernos."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá el pollo, los cereales, las verduras y el queso cremoso en cubos."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C9B",
+      "tipo": "base",
+      "nombre": "Ensalada de pollo, quinoa y vegetales",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pollo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Quinoa",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Rúcula",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro; pesá la porción cocida y cortalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Enjuagá y cociná la quinoa; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá el tomate, la rúcula y la zanahoria; cortalos y cortá la palta."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá todos los ingredientes y agregá el aceite."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C10",
+      "tipo": "base",
+      "nombre": "Ensalada completa de lentejas con tofu, huevo duro y zanahoria rallada",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tofu",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo y cortalo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y rallá la zanahoria; cortá el tofu y cocinalo si el envase lo requiere."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Combiná todos los ingredientes y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C11",
+      "tipo": "base",
+      "nombre": "Hamburguesas caseras de legumbres con soja texturizada y ensalada de choclo, huevo y zanahoria",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Choclo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas; hidratá la soja texturizada según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Pisá las lentejas y mezclalas con la soja; formá hamburguesas compactas y cocinalas en sartén antiadherente hasta que estén firmes y calientes."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; lavá y rallá la zanahoria y escurrí el choclo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví una hamburguesa grande o dos más chicas al plato con la ensalada de choclo, huevo y zanahoria. Porción orientativa, no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "Hamburguesas sin aglutinante adicional: comprobar cohesión en cocina. El huevo pertenece a la ensalada.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C11B",
+      "tipo": "base",
+      "nombre": "Hamburguesas de lentejas y soja texturizada con batatas al horno",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Harina de garbanzos",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Batata",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas; hidratá la soja texturizada según el envase y escurrila."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Pisá las lentejas y mezclalas con la soja, el huevo y la harina de garbanzos; formá hamburguesas."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá la batata; horneala con parte del aceite."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cociná las hamburguesas con el aceite restante hasta que el centro alcance 71 °C."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Lavá la lechuga y serví una hamburguesa grande o dos más chicas al plato con las batatas y la lechuga. Porción orientativa, no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C12",
+      "tipo": "base",
+      "nombre": "Milanesa de berenjena y espinaca gratinadas con queso, con ensalada de choclo y tomates cherry",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Berenjena",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Choclo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Tomates cherry",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Rebozador",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá la berenjena en láminas; pasalas por huevo batido y rebozador."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Horneá las milanesas en una fuente antiadherente hasta que estén tiernas y el rebozado con huevo esté completamente cocido."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cociná la espinaca; escurrila y distribuí sobre las milanesas con el queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Gratiná hasta que el queso se funda; serví con el choclo escurrido y los tomates cherry lavados."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C12B",
+      "tipo": "base",
+      "nombre": "Zucchini rellenos de ricota y espinaca, gratinados con queso",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Zucchini",
+          "cantidad": "250",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá los zucchini a lo largo; ahuecalos y reservá la pulpa."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cociná la espinaca y la pulpa con el aceite; escurrí el exceso de líquido."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Mezclá con la ricota y el huevo, y rellená los zucchini."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cubrí con queso cremoso y horneá hasta que estén tiernos y el centro alcance 74 °C."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C13",
+      "tipo": "base",
+      "nombre": "Guiso de lentejas con zanahoria en cubos, puré de calabaza y cebolla salteada",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Calabaza",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la zanahoria, la calabaza y la cebolla."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná la calabaza hasta que esté tierna y pisala."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Cociná la cebolla y la zanahoria con un poco de agua de cocción; agregá las lentejas y calentá."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Serví el guiso con el puré de calabaza."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C13B",
+      "tipo": "base",
+      "nombre": "Lentejas guisadas con zanahoria, cebolla y huevo duro",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Lentejas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Salsa de tomate",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará las lentejas cocidas y escurridas."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la zanahoria y la cebolla; saltealas con el aceite."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá la salsa de tomate y las lentejas; cociná hasta que las verduras estén tiernas."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Herví el huevo hasta que clara y yema estén firmes; pelalo, cortalo y serví con el guiso."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C14",
+      "tipo": "base",
+      "nombre": "Salteado de tofu con zucchini, morrón y choclo",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Tofu",
+          "cantidad": "220",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Choclo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zucchini y el morrón; escurrí el choclo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cortá el tofu en cubos y doralo en sartén antiadherente."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá el zucchini y el morrón; cociná hasta que estén tiernos."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Agregá el choclo y calentá antes de servir."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C15",
+      "tipo": "base",
+      "nombre": "Ensalada de quinoa con garbanzos, queso cremoso en cubos, tomates cherry y zanahoria",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Quinoa",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "150",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomates cherry",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Enjuagá y cociná la quinoa; pesá la porción cocida."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Prepará los garbanzos cocidos y escurridos."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá los tomates cherry y rallá la zanahoria; cortá el queso cremoso en cubos."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Mezclá todos los ingredientes y serví."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C16",
+      "tipo": "base",
+      "nombre": "Pizza con base de harina de garbanzos, ricota, espinaca, queso y soja texturizada",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de garbanzos",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "25",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Salsa de tomate",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Agua",
+          "cantidad": "57",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "3",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Mezclá la harina de garbanzos con el agua y parte del aceite hasta integrar."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Distribuí en una fuente antiadherente con el aceite restante y horneá hasta que la base esté firme."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá y cociná la espinaca, escurrila y mezclala con la ricota y la soja hidratada."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Cubrí la base con salsa de tomate, la mezcla de ricota, espinaca y soja, y el queso cremoso."
+        },
+        {
+          "titulo": "Paso 6",
+          "texto": "Horneá hasta que la base esté completamente cocida y el queso fundido. Cortá en dos porciones. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D1",
+      "tipo": "sin_tacc",
+      "nombre": "Wrap relleno de huevo, queso y espinaca (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Tortilla sin TACC",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso Port Salut",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y escurrí la espinaca."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná la espinaca en una sartén antiadherente e incorporá el huevo batido hasta que coagule por completo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Calentá la tortilla sin TACC, distribuí el relleno y el queso Port Salut."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Enrollá y calentá hasta que el queso se ablande."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D2",
+      "tipo": "sin_tacc",
+      "nombre": "Bowl de yogur con granola (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Granola sin TACC",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche en polvo",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá las frutillas y retirales los cabitos."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá el yogur alto en proteínas con la leche en polvo hasta integrar."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá la granola sin TACC y las frutillas cortadas al servir."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D3",
+      "tipo": "sin_tacc",
+      "nombre": "Tostadas de pan sin TACC con ricota, espinaca y huevo (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Espinaca",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y escurrí la espinaca."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná la espinaca en sartén antiadherente e incorporá el huevo hasta que coagule por completo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Tostá el pan sin TACC y untalo con la ricota."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Distribuí el revuelto sobre las tostadas."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D4",
+      "tipo": "sin_tacc",
+      "nombre": "Panqueques de harina de arroz, banana y mantequilla de maní (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de arroz",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Yogur alto en proteínas",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Pisá la banana y mezclala con el huevo, la harina de arroz y la leche."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Volcá porciones pequeñas en una sartén antiadherente y cociná ambos lados hasta que el centro esté firme."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Serví con el yogur alto en proteínas y la pasta de maní sin azúcar."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "Verificar consistencia de la mezcla en cocina. Sustitución con gramaje operativo aprobado; textura y absorción sin ensayo de cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D13",
+      "tipo": "sin_tacc",
+      "nombre": "Tostadas sin TACC con hummus y tomate (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Garbanzos",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los garbanzos cocidos y escurridos según el peso indicado."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Procesalos con la pasta de maní sin azúcar y el aceite hasta formar una pasta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Lavá y cortá el tomate; tostá el pan sin TACC."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Untá el hummus sobre las tostadas y agregá el tomate."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D15",
+      "tipo": "sin_tacc",
+      "nombre": "Tostadas sin TACC con pollo, queso y tomate (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pollo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro y pesá la porción cocida; desmenuzalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el tomate."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Tostá el pan sin TACC y distribuí el pollo, el tomate y el queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Calentá hasta que el queso se ablande."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "D16",
+      "tipo": "sin_tacc",
+      "nombre": "Panqueques de manzana y harina de arroz (variante sin TACC)",
+      "comida": "Desayuno",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de arroz",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Aceite",
+          "cantidad": "5",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá bien la manzana y rallala con piel."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclala con la harina de arroz, el huevo y la leche."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Usá el aceite indicado para cocinar pequeñas porciones en sartén."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Dalas vuelta y cociná hasta que el centro esté firme."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "Verificar consistencia de la mezcla en cocina. Sustitución con gramaje operativo aprobado; textura y absorción sin ensayo de cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A3",
+      "tipo": "sin_tacc",
+      "nombre": "Tacos sin TACC rellenos de porotos colorados y soja texturizada con cebolla, morrón y zanahoria (variante sin TACC)",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Tortilla sin TACC",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Porotos colorados",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Morrón",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Prepará los porotos colorados bien cocidos y escurridos siguiendo la pauta general de cocción segura de legumbres. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá la cebolla, el morrón y la zanahoria."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Cociná las verduras en sartén antiadherente e incorporá los porotos y la soja hidratada."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Calentá las tortillas sin TACC, rellenalas y serví dos tacos. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A9",
+      "tipo": "sin_tacc",
+      "nombre": "Revuelto de zapallitos con queso y dos rodajas de pan sin TACC",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Zapallito",
+          "cantidad": "200",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zapallito."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cocinalo en sartén antiadherente hasta que esté tierno y haya perdido el exceso de líquido."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Agregá el huevo batido y el queso cremoso; revolvé hasta que el huevo coagule por completo."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Serví con el pan sin TACC."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "No inferir dos rodajas del peso del pan sustituto; mostrar gramos.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "A10",
+      "tipo": "sin_tacc",
+      "nombre": "Tarta de ricota, acelga y soja texturizada con ensalada de lechuga y tomate (variante sin TACC)",
+      "comida": "Almuerzo",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Masa de tarta sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Ricota",
+          "cantidad": "120",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Acelga",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Lechuga",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "seco"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cociná la acelga, escurrila bien y picala. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá la acelga con la ricota, la soja hidratada y el huevo."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Colocá la masa de tarta sin TACC en un molde y distribuí el relleno."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Horneá hasta que la masa esté cocida y el centro alcance 74 °C."
+        },
+        {
+          "titulo": "Paso 5",
+          "texto": "Lavá la lechuga y el tomate, cortá el tomate y serví como ensalada. Serví la tarta en dos porciones con la ensalada. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M1",
+      "tipo": "sin_tacc",
+      "nombre": "Sándwich de pollo con queso, palta y tomate (variante sin TACC)",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pollo",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "cocido"
+        },
+        {
+          "alimento": "Queso Port Salut",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Palta",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Tomate",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Cociná el pollo hasta alcanzar 74 °C en el centro; pesá la porción cocida y desmenuzalo."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Lavá y cortá el tomate; cortá la palta."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Armá el sándwich de pan sin TACC con pollo, queso Port Salut, palta y tomate."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M2",
+      "tipo": "sin_tacc",
+      "nombre": "Porridge de quinoa pop con frutillas y coco rallado (variante sin TACC)",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Quinoa pop",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche en polvo",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche descremada",
+          "cantidad": "200",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "15",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Frutilla",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Coco rallado",
+          "cantidad": "10",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Disolvé la leche en polvo en la leche descremada."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Agregá la quinoa pop y mezclá con la leche tibia hasta que se ablande, según las indicaciones del envase."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Incorporá la pasta de maní sin azúcar."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Lavá y cortá las frutillas; serví con las frutillas y el coco rallado."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "Sustitución con gramaje operativo aprobado. La quinoa pop se ablanda y no espesa como la avena: textura y absorción sin ensayo de cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M14",
+      "tipo": "sin_tacc",
+      "nombre": "Tostadas sin TACC con pasta de maní y banana (variante sin TACC)",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Pan sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Pasta de maní sin azúcar",
+          "cantidad": "20",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Banana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Tostá el pan sin TACC."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Untá las tostadas con la pasta de maní sin azúcar."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Pelá y cortá la banana; distribuí sobre las tostadas."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "M16",
+      "tipo": "sin_tacc",
+      "nombre": "Muffins de harina de arroz y manzana (variante sin TACC)",
+      "comida": "Merienda",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Harina de arroz",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Manzana",
+          "cantidad": "100",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Huevo",
+          "cantidad": "50",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Leche",
+          "cantidad": "50",
+          "unidad": "ml",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Polvo de hornear",
+          "cantidad": "3",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá bien la manzana y rallala con piel."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Mezclá la harina de arroz, el huevo, la leche, la manzana y el polvo de hornear."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Distribuí en moldes antiadherentes y horneá hasta que estén firmes y el centro alcance 71 °C."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "Verificar textura y cocción en cocina. Sustitución con gramaje operativo aprobado; textura y absorción sin ensayo de cocina.",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    },
+    {
+      "codigo": "C3",
+      "tipo": "sin_tacc",
+      "nombre": "Tarta de verduras con soja texturizada, queso gratinado y tomates cherry (variante sin TACC)",
+      "comida": "Cena",
+      "porciones": 1,
+      "ingredientes": [
+        {
+          "alimento": "Masa de tarta sin TACC",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zucchini",
+          "cantidad": "60",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Zanahoria",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Cebolla",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Queso cremoso",
+          "cantidad": "40",
+          "unidad": "g",
+          "estado": "no_aplica"
+        },
+        {
+          "alimento": "Soja texturizada",
+          "cantidad": "30",
+          "unidad": "g",
+          "estado": "seco"
+        },
+        {
+          "alimento": "Tomates cherry",
+          "cantidad": "80",
+          "unidad": "g",
+          "estado": "no_aplica"
+        }
+      ],
+      "pasos": [
+        {
+          "titulo": "Paso 1",
+          "texto": "Lavá y cortá el zucchini, la zanahoria y la cebolla. Hidratá la soja texturizada seca según el envase y escurrila bien."
+        },
+        {
+          "titulo": "Paso 2",
+          "texto": "Cociná las verduras en sartén antiadherente hasta que pierdan el exceso de líquido e incorporá la soja hidratada."
+        },
+        {
+          "titulo": "Paso 3",
+          "texto": "Colocá la masa de tarta sin TACC en un molde, agregá las verduras con la soja y cubrí con queso cremoso."
+        },
+        {
+          "titulo": "Paso 4",
+          "texto": "Horneá hasta que la masa esté cocida y el queso gratinado. Serví en dos porciones con los tomates cherry lavados. Las cantidades de la tabla corresponden a una persona. La división en porciones es orientativa y no es un rendimiento medido."
+        }
+      ],
+      "avisoSinTACC": "Verificá sello oficial Sin TACC y registro oficial vigente de cada producto envasado. Usá superficies, utensilios, tostadora y recipientes limpios y sin contacto con gluten; evitá ingredientes compartidos contaminados. La adaptación es condicional, no certificación de aptitud.",
+      "observacionInterna": "",
+      "validacionCulinaria": "sin_ensayo_experimental"
+    }
+  ]
+}

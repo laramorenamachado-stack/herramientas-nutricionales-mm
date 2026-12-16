@@ -1,0 +1,424 @@
+código de preparación,ingrediente,gramaje aprobado,estado del alimento,medida casera existente,fuente,estado de validación,observaciones
+D1,Fajita,40 g,no_aplica,1 unidad (40 g),Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,La medida repite el gramaje entre paréntesis. Tamaño de la fajita no definido
+D1,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D1,Queso Port Salut,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D1,Espinaca,40 g,no_aplica,3/4 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+D2,Yogur alto en proteínas,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D2,Granola,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D2,Leche en polvo,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D2,Frutilla,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D3,Pan integral,50 g,no_aplica,2 rodajas (50 g),Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,La medida repite el gramaje entre paréntesis
+D3,Ricota,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D3,Espinaca,30 g,no_aplica,2/3 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+D3,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D4,Avena,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D4,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D4,Leche,50 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D4,Yogur alto en proteínas,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D4,Pasta de maní sin azúcar,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D4,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D5,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D5,Claras,100 g,no_aplica,2 y 3/4 claras aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 clara = 35 g (Guía UCEL, p. 6). La medida usa fracciones de clara"
+D5,Queso cremoso,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D5,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D6,Ricota,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D6,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D6,Nueces,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D7,Pan sin TACC,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D7,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D7,Claras,120 g,no_aplica,3 y 1/2 claras aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 clara = 35 g (Guía UCEL, p. 6). La medida usa fracciones de clara"
+D7,Palta,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D8,Harina de garbanzos,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D8,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D8,Queso cremoso,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D8,Agua,80 ml,no_aplica,1/3 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Capacidad de la taza no definida en los datos / Inconsistente con otras filas del mismo alimento: 180 a 240 g o ml por unidad de medida
+D9,Tofu,220 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D9,Tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D9,Espinaca,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+D9,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+D10,Galletas de arroz,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D10,Ricota,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D10,Frutilla,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D11,Yogur alto en proteínas,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D11,Chía,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D11,Frutilla,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D12,Leche,200 ml,no_aplica,1 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+D12,Yogur alto en proteínas,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D12,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D12,Cacao,5 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D13,Pan integral,60 g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Tamaño de la rodaja estándar no definido. Equivale a 25,7 g por rodaja, distinto de las otras filas de pan integral (25 g)"
+D13,Garbanzos,100 g,cocido,1/2 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+D13,Pasta de maní sin azúcar,10 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D13,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D13,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+D14,Quinoa,50 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+D14,Leche,200 ml,no_aplica,1 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+D14,Manzana,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D14,Nueces,15 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D15,Pan integral,60 g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Tamaño de la rodaja estándar no definido. Equivale a 25,7 g por rodaja, distinto de las otras filas de pan integral (25 g)"
+D15,Pollo,80 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+D15,Queso cremoso,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D15,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D16,Avena,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D16,Manzana,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D16,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D16,Leche,50 ml,no_aplica,1/4 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+D16,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A1,Lentejas,150 g,no_aplica,3/4 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A1,Queso cremoso,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A1,Lechuga,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A1,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A1,Zanahoria,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A2,Fideos de arroz,70 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A2,Tofu,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A2,Brócoli,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A2,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A2,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Fajita,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Porotos colorados,100 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Cebolla,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Morrón,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3,Zanahoria,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4,Arroz integral,120 g,cocido,1 y 1/4 medios platos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Expresión ""medio plato"" ambigua (¿plato chico o mitad de un plato playo?)"
+A4,Atún,100 g,no_aplica,3/4 lata chica escurrida aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño de la lata no definido en los datos
+A4,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A4,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4B,Arroz integral,120 g,cocido,1 y 1/4 medios platos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Expresión ""medio plato"" ambigua (¿plato chico o mitad de un plato playo?)"
+A4B,Atún,100 g,no_aplica,3/4 lata chica escurrida aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño de la lata no definido en los datos
+A4B,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A4B,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4B,Pepino,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A4B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A5,Carne vacuna (bife),120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A5,Lechuga,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A5,Tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A5,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A5B,Carne vacuna (bife),120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A5B,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A5B,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A5B,Tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A5B,Choclo,60 g,cocido,1/3 taza de desayuno de granos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Capacidad de la taza no definida en los datos / Inconsistente con otras filas del mismo alimento: 150 a 180 g o ml por unidad de medida
+A5B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A6,Fideos de arroz,60 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A6,Tofu,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A6,Brócoli,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A6,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A6,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A7,Merluza,150 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A7,Zucchini,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A7,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A7,Berenjena,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Harina integral,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Pollo,60 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Salsa de tomate,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Queso cremoso,25 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Levadura seca,1 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Agua,26 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A8,Aceite,3 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9,Zapallito,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9,Queso cremoso,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9,Pan integral,50 g,no_aplica,2 rodajas (25 g cada una),Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ok,Sin observación
+A9,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A9B,Zapallito,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9B,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A9B,Queso cremoso,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9B,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9B,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A10,Masa de tarta,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A10,Ricota,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A10,Acelga,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A10,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A10,Lechuga,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A10,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A10,Soja texturizada,10 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A11,Tofu,180 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A11,Quinoa,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A11,Brócoli,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A11,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A11,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A12,Garbanzos,180 g,cocido,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+A12,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A12,Tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A12,Lechuga,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A13,Papa,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A13,Zucchini,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A13,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A13,Queso cremoso,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A13,Lechuga,50 g,no_aplica,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Tamaño del plato playo no definido en los datos / Falta aclarar estado (hojas crudas), difiere de otras filas del mismo alimento"
+A13,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A14,Quinoa,100 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A14,Porotos colorados,150 g,cocido,3/4 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A14,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A14,Choclo,50 g,cocido,1/3 taza de desayuno de granos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Capacidad de la taza no definida en los datos / Inconsistente con otras filas del mismo alimento: 150 a 180 g o ml por unidad de medida
+A14,Palta,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Pollo,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Quinoa,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Zucchini,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Morrón,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A15,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A16,Morrón,180 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A16,Soja texturizada,50 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A16,Arroz,80 g,cocido,3/4 medio plato aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Expresión ""medio plato"" ambigua (¿plato chico o mitad de un plato playo?)"
+A16,Queso cremoso,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A16,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A16,Salsa de tomate,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A16,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+M1,Pan integral,50 g,no_aplica,2 rodajas (50 g),Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,La medida repite el gramaje entre paréntesis
+M1,Pollo,80 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+M1,Queso Port Salut,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M1,Palta,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M1,Tomate,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Avena,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Leche en polvo,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Leche descremada,200 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Pasta de maní sin azúcar,15 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Frutilla,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M2,Coco rallado,10 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M3,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M3,Jamón cocido,50 g,cocido,2 y 1/2 fetas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño de la feta no definido en los datos
+M3,Palta,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M3,Tomate,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M3,Queso Port Salut,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M4,Yogur alto en proteínas,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M4,Frutilla,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M4,Banana,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M4,Pasta de maní sin azúcar,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M5,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M5,Queso cremoso,70 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M5,Tomates cherry,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M5,Remolacha,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M6,Galletas de arroz integral Sin TACC,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M6,Ricota,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M6,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M7,Ricota,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M7,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M7,Harina de arroz,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M7,Polvo de hornear,3 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M8,Yogur alto en proteínas,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M8,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M8,Leche,100 ml,no_aplica,1/2 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+M8,Cacao,5 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M9,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M9,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M9,Yogur alto en proteínas,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M9,Avena,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M9,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+M10,Garbanzos,120 g,cocido,2/3 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+M10,Pasta de maní sin azúcar,15 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M10,Zanahoria,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M10,Pepino,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M10,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+M11,Galletas de arroz,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M11,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M11,Claras,100 g,no_aplica,2 y 3/4 claras aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 clara = 35 g (Guía UCEL, p. 6). La medida usa fracciones de clara"
+M11,Queso untable,40 g,no_aplica,1 y 2/3 cucharadas soperas colmadas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Fracción de cucharada poco práctica para medir
+M12,Harina de garbanzos,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M12,Ricota,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M12,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M12,Agua,80 ml,no_aplica,1/3 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Capacidad de la taza no definida en los datos / Inconsistente con otras filas del mismo alimento: 180 a 240 g o ml por unidad de medida
+M12,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+M12,Espinaca,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M13,Yogur alto en proteínas,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M13,Manzana,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M13,Almendras,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M14,Pan integral,60 g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Tamaño de la rodaja estándar no definido. Equivale a 25,7 g por rodaja, distinto de las otras filas de pan integral (25 g)"
+M14,Pasta de maní sin azúcar,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M14,Banana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M15,Pan sin TACC,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M15,Atún,100 g,no_aplica,3/4 lata chica escurrida aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño de la lata no definido en los datos
+M15,Palta,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M16,Avena,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M16,Manzana,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+M16,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M16,Leche,50 ml,no_aplica,1/4 taza de té aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+M16,Polvo de hornear,3 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C1,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C1,Espinaca,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+C1,Champiñones,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C1,Zanahoria,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C1,Cebolla,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C2,Arroz integral,120 g,cocido,1 y 1/4 medios platos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Expresión ""medio plato"" ambigua (¿plato chico o mitad de un plato playo?)"
+C2,Tofu,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C2,Brócoli,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C2,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C2,Zucchini,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C2,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Masa de tarta,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Zucchini,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Zanahoria,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Cebolla,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Queso cremoso,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C3,Tomates cherry,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C4,Carne picada,150 g,crudo,,Ingredientes.csv,pendiente,Falta medida casera
+C4,Arroz,120 g,cocido,1 y 1/4 medios platos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Expresión ""medio plato"" ambigua (¿plato chico o mitad de un plato playo?)"
+C4,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C4,Zucchini,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C4,Salsa de tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C5,Pollo,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C5,Papa,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C5,Calabaza,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C6,Garbanzos,180 g,cocido,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+C6,Cebolla,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C6,Papa,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C6,Brócoli,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Premezcla sin TACC,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Mozzarella,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Berenjena,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Tomate,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Aceitunas,10 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C7,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C7,Soja texturizada,20 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C8,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C8,Queso cremoso,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C8,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Pollo,100 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Quinoa,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Arroz,60 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Queso cremoso,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Zucchini,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Morrón,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9,Berenjena,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Pollo,100 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Quinoa,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Tomate,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Rúcula,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C9B,Zanahoria,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Palta,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C9B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+C10,Lentejas,150 g,no_aplica,3/4 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C10,Tofu,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C10,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C10,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C11,Lentejas,100 g,no_aplica,1/2 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C11,Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C11,Choclo,80 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C11,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C11,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C11B,Lentejas,100 g,no_aplica,1/2 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C11B,Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C11B,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C11B,Harina de garbanzos,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C11B,Batata,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C11B,Lechuga,50 g,no_aplica,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,"Tamaño del plato playo no definido en los datos / Falta aclarar estado (hojas crudas), difiere de otras filas del mismo alimento"
+C11B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+C12,Berenjena,200 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12,Espinaca,80 g,no_aplica,1 y 2/3 platos playos de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C12,Queso cremoso,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12,Choclo,80 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C12,Tomates cherry,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C12,Rebozador,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12B,Zucchini,250 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12B,Ricota,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12B,Espinaca,80 g,no_aplica,1 y 2/3 platos playos de hojas crudas aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C12B,Queso cremoso,50 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C12B,Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C12B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+C13,Lentejas,200 g,no_aplica,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C13,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13,Calabaza,150 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13,Cebolla,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13B,Lentejas,200 g,no_aplica,1 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+C13B,Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+C13B,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13B,Cebolla,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13B,Salsa de tomate,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C13B,Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+C14,Tofu,220 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C14,Zucchini,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C14,Morrón,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C14,Choclo,80 g,cocido,1/2 taza de desayuno de granos aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Capacidad de la taza no definida en los datos / Inconsistente con otras filas del mismo alimento: 150 a 180 g o ml por unidad de medida
+C15,Quinoa,120 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+C15,Garbanzos,150 g,cocido,3/4 plato playo aprox.,Ingredientes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+C15,Queso cremoso,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C15,Tomates cherry,100 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C15,Zanahoria,80 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Harina de garbanzos,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Ricota,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Queso cremoso,25 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Espinaca,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Salsa de tomate,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Soja texturizada,10 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Agua,57 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C16,Aceite,3 ml,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+D1 (Sin TACC),Tortilla sin TACC,"40 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D1 (Sin TACC),Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D1 (Sin TACC),Queso Port Salut,40 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D1 (Sin TACC),Espinaca,40 g,no_aplica,3/4 plato playo de hojas crudas aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+D2 (Sin TACC),Yogur alto en proteínas,200 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D2 (Sin TACC),Granola sin TACC,"40 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D2 (Sin TACC),Leche en polvo,20 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D2 (Sin TACC),Frutilla,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D3 (Sin TACC),Pan sin TACC,"50 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D3 (Sin TACC),Ricota,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D3 (Sin TACC),Espinaca,30 g,no_aplica,2/3 plato playo de hojas crudas aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 45 a 53 g o ml por unidad de medida
+D3 (Sin TACC),Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D4 (Sin TACC),Harina de arroz,"40 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D4 (Sin TACC),Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D4 (Sin TACC),Leche,50 ml,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D4 (Sin TACC),Yogur alto en proteínas,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D4 (Sin TACC),Pasta de maní sin azúcar,20 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D4 (Sin TACC),Banana,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D13 (Sin TACC),Pan sin TACC,"60 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D13 (Sin TACC),Garbanzos,100 g,cocido,1/2 plato playo aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | inconsistente,Tamaño del plato playo no definido en los datos / Inconsistente con otras filas del mismo alimento: 180 a 200 g o ml por unidad de medida
+D13 (Sin TACC),Pasta de maní sin azúcar,10 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D13 (Sin TACC),Tomate,80 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D13 (Sin TACC),Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+D15 (Sin TACC),Pan sin TACC,"60 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D15 (Sin TACC),Pollo,80 g,cocido,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D15 (Sin TACC),Queso cremoso,30 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D15 (Sin TACC),Tomate,80 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D16 (Sin TACC),Harina de arroz,"50 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+D16 (Sin TACC),Manzana,120 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+D16 (Sin TACC),Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+D16 (Sin TACC),Leche,50 ml,no_aplica,1/4 taza de té aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+D16 (Sin TACC),Aceite,5 ml,no_aplica,1 cucharadita de té,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Falta nivel de llenado de la cucharadita (rasa o colmada)
+A3 (Sin TACC),Tortilla sin TACC,"80 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+A3 (Sin TACC),Porotos colorados,100 g,cocido,,Ingredientes.csv,pendiente,Falta medida casera
+A3 (Sin TACC),Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+A3 (Sin TACC),Cebolla,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3 (Sin TACC),Morrón,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A3 (Sin TACC),Zanahoria,20 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A9 (Sin TACC),Zapallito,200 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+A9 (Sin TACC),Queso cremoso,60 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+A9 (Sin TACC),Pan sin TACC,"50 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+A9 (Sin TACC),Huevo,100 g,no_aplica,2 unidades aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A10 (Sin TACC),Masa de tarta sin TACC,"60 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+A10 (Sin TACC),Ricota,120 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+A10 (Sin TACC),Acelga,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+A10 (Sin TACC),Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+A10 (Sin TACC),Lechuga,50 g,no_aplica,1 plato playo de hojas crudas aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Tamaño del plato playo no definido en los datos
+A10 (Sin TACC),Tomate,80 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+A10 (Sin TACC),Soja texturizada,10 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+M1 (Sin TACC),Pan sin TACC,"50 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+M1 (Sin TACC),Pollo,80 g,cocido,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M1 (Sin TACC),Queso Port Salut,40 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M1 (Sin TACC),Palta,40 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M1 (Sin TACC),Tomate,50 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M2 (Sin TACC),Quinoa pop,"40 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+M2 (Sin TACC),Leche en polvo,20 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M2 (Sin TACC),Leche descremada,200 ml,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M2 (Sin TACC),Pasta de maní sin azúcar,15 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M2 (Sin TACC),Frutilla,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M2 (Sin TACC),Coco rallado,10 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M14 (Sin TACC),Pan sin TACC,"60 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+M14 (Sin TACC),Pasta de maní sin azúcar,20 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M14 (Sin TACC),Banana,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M16 (Sin TACC),Harina de arroz,"50 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+M16 (Sin TACC),Manzana,100 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+M16 (Sin TACC),Huevo,50 g,no_aplica,1 unidad aprox.,"Ingredientes_variantes.csv; Peso_unidad.csv (Guía UCEL, p. 6)",cargada. Equivalencia por unidad documentada en Peso_unidad.csv | ok,"1 unidad = 50 g (Guía UCEL, p. 6). Tamaño del huevo no especificado en la medida"
+M16 (Sin TACC),Leche,50 ml,no_aplica,1/4 taza de té aprox.,Ingredientes_variantes.csv,cargada en datos maestros. Fuente no documentada | ambigua,Capacidad de la taza no definida en los datos
+M16 (Sin TACC),Polvo de hornear,3 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Masa de tarta sin TACC,"60 g (estimación operativa, sin ensayo)",no_aplica,,Ingredientes_variantes.csv,pendiente,Sustituto Sin TACC sin medida casera. No se copió la medida del ingrediente original. Requiere equivalencia nutricional propia
+C3 (Sin TACC),Zucchini,60 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Zanahoria,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Cebolla,30 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Queso cremoso,40 g,no_aplica,,Ingredientes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Soja texturizada,30 g,seco,,Ingredientes.csv,pendiente,Falta medida casera
+C3 (Sin TACC),Tomates cherry,80 g,no_aplica,,Ingredientes_variantes.csv,pendiente,Falta medida casera
