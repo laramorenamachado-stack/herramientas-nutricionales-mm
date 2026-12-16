@@ -87,7 +87,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ page, onBackHome, anchor }
             {CONFIG.LEGAL_NOTICE.sections.map((sec) => (
               <section
                 key={sec.title}
-                id={/privacidad/i.test(sec.title) ? 'politica-de-privacidad' : undefined}
+                id={sec.id}
                 className="space-y-3"
               >
                 <h2 className="font-display text-[24px] font-bold text-[#1F4036]">

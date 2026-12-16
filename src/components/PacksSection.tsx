@@ -591,20 +591,20 @@ export const PacksSection: React.FC = () => {
                         strokeWidth={1.75}
                         aria-hidden="true"
                       />
-                      <div>
-                        <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
-                          {CONFIG.CALENDU.title}
-                        </p>
-                        <p className="text-[14px] font-bold leading-snug text-[#1A2B26]">
-                          {CONFIG.CALENDU.subtitle}
-                        </p>
-                      </div>
+                      <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
+                        {CONFIG.CALENDU.title}
+                      </p>
                     </div>
                     <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">
-                      {CONFIG.CALENDU.text}
+                      {CONFIG.CALENDU.subtitle}
                     </p>
+                    <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
+                      {CONFIG.CALENDU.beneficios.map((b) => (
+                        <li key={b}>{b}</li>
+                      ))}
+                    </ul>
                     <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
-                      {CONFIG.CALENDU.externo}
+                      {CONFIG.CALENDU.text} {CONFIG.CALENDU.externo}
                     </p>
                     <a
                       href={CONFIG.CALENDU.webUrl}

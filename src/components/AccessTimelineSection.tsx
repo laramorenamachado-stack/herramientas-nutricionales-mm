@@ -37,7 +37,8 @@ export const AccessTimelineSection: React.FC = () => {
       const pct = Math.min(100, Math.max(0, (elapsed / rect.height) * 100));
       setLineProgress(pct);
 
-      const items = Array.from(container.children) as HTMLElement[];
+      // Solo los pasos (li): el riel y la línea progresiva también son hijos del contenedor y no deben contarse
+      const items = Array.from(container.querySelectorAll(':scope > li')) as HTMLElement[];
       const nextLit = items.map((item) => {
         const itemRect = item.getBoundingClientRect();
         return itemRect.top <= window.innerHeight * 0.76;
@@ -100,7 +101,7 @@ export const AccessTimelineSection: React.FC = () => {
             aria-hidden="true"
             className="absolute top-[44px] left-[12.5%] hidden h-1 rounded-full bg-[#932741] transition-[width] duration-500 ease-out motion-reduce:transition-none lg:block"
             style={{
-              width: `${(Math.max(0, litSteps.filter(Boolean).length - 1) / 3) * 75}%`,
+              width: `${Math.min(75, (Math.max(0, litSteps.filter(Boolean).length - 1) / 3) * 75)}%`,
             }}
           />
 

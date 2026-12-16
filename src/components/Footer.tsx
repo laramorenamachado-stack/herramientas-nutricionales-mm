@@ -58,7 +58,11 @@ export const Footer: React.FC<FooterProps> = ({
               ilustrativos y no sustituyen los recursos educativos de la
               plataforma. La pantalla de gestión de turnos del Pack Integral es
               una representación conceptual y no una captura oficial de
-              Calendu.
+              Calendu. Este proyecto fue desarrollado con asistencia de
+              herramientas de inteligencia artificial aplicadas al diseño, la
+              programación, la generación de recursos visuales y la
+              documentación, bajo supervisión humana y revisión de los
+              criterios nutricionales.
             </p>
 
             <div className="mt-6">
@@ -86,6 +90,36 @@ export const Footer: React.FC<FooterProps> = ({
                   className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
                 >
                   Política de privacidad
+                </a>
+                <a
+                  href="#/aviso-legal"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenLegal('aviso-legal', 'terminos-y-condiciones');
+                  }}
+                  className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
+                >
+                  Términos y condiciones
+                </a>
+                <a
+                  href="#/aviso-legal"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenLegal('aviso-legal', 'cambios-y-devoluciones');
+                  }}
+                  className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
+                >
+                  Cambios y devoluciones
+                </a>
+                <a
+                  href="#/aviso-legal"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenLegal('aviso-legal', 'responsabilidad-profesional');
+                  }}
+                  className="inline-flex min-h-[48px] items-center text-[17px] font-bold text-[#F8F4E4] underline underline-offset-4 hover:text-[#F1B85F]"
+                >
+                  Aviso de responsabilidad profesional
                 </a>
                 <a
                   href="#/condiciones-de-contratacion"

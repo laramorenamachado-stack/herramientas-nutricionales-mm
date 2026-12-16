@@ -61,6 +61,8 @@ export interface TestimonialItem {
 }
 
 export interface LegalSectionBlock {
+  /** Identificador para enlazar el apartado desde el pie de página. */
+  id?: string;
   title: string;
   paragraphs: string[];
   bullets?: string[];
@@ -189,9 +191,15 @@ export const CONFIG = {
   CALENDU: {
     /** Beneficio exclusivo del Pack Integral. Aplicación externa, no desarrollada por Herramientas Nutricionales. */
     kicker: 'Beneficio exclusivo',
-    title: 'Acceso a Calendu',
-    subtitle: 'Gestor de turnos para profesionales de la salud.',
-    text: 'Acceso incluido con la contratación del Pack Integral.',
+    title: 'Gestión de turnos con Calendu',
+    subtitle:
+      'Complementá tus herramientas nutricionales con una solución de gestión de turnos que facilite la organización cotidiana de tu consulta.',
+    beneficios: [
+      'Organización de la agenda profesional.',
+      'Gestión de turnos desde una plataforma digital.',
+      'Complemento de las herramientas de planificación y seguimiento nutricional.',
+    ],
+    text: 'Activación asociada a la adquisición del pack.',
     externo: 'Aplicación externa a Herramientas Nutricionales MM.',
     appCtaLabel: 'Acceder a Calendu',
     webLabel: 'Conocé Calendu',
@@ -364,7 +372,7 @@ export const CONFIG = {
         {
           title: 'Gestor de turnos Calendu',
           items: [
-            'Acceso a Calendu, aplicación externa de gestión de turnos para profesionales de la salud.',
+            'Gestión de turnos con Calendu, aplicación externa para profesionales de la salud.',
           ],
         },
       ],
@@ -382,7 +390,7 @@ export const CONFIG = {
         'Guía Integral para el abordaje nutricional en Lactancia materna y alimentación complementaria',
         'Guía Integral para el abordaje nutricional en Embarazo',
         'Guía Integral para el abordaje nutricional en Pediatría',
-        'Beneficio exclusivo: acceso a Calendu, una aplicación externa de gestión de turnos para profesionales de la salud.',
+        'Beneficio exclusivo: gestión de turnos con Calendu, una aplicación externa para profesionales de la salud.',
       ],
       inheritedLine:
         'Todo el Pack Educativo, que a su vez incluye el Pack Básico',
@@ -590,7 +598,7 @@ export const CONFIG = {
       perfil: 'Nutrición clínica',
       ubicacion: 'Rosario, Santa Fe',
       texto:
-        'La lista de compras digital permite trasladar las recomendaciones nutricionales a una herramienta práctica, visual y personalizable para organizar la alimentación cotidiana.',
+        'La lista de compras digital me parece un recurso muy práctico para trasladar las recomendaciones nutricionales a la vida cotidiana de los consultantes. Es intuitiva, visual y fácil de personalizar.',
       herramienta: 'compras',
     },
     {
@@ -601,7 +609,7 @@ export const CONFIG = {
       perfil: 'Nutrición y salud digestiva',
       ubicacion: 'Córdoba, Argentina',
       texto:
-        'El registro de síntomas, junto con la escala de Bristol y los gráficos de evolución, permite organizar la información para facilitar su revisión durante la consulta.',
+        'El registro de síntomas, junto con la escala de Bristol y los gráficos de evolución, me parece especialmente útil para organizar la información y facilitar el seguimiento en consulta.',
       herramienta: 'sintomas',
     },
   ] as ExperienciaDeUso[],
@@ -1180,6 +1188,12 @@ export const CONFIG = {
     },
     {
       group: 'Demostración y elección de packs',
+      question: '¿Qué incluye la gestión de turnos con Calendu?',
+      answer:
+        'Es un beneficio exclusivo del Pack Integral y su activación está asociada a la adquisición del pack. No tiene cargos adicionales por consultante dentro del modelo comercial propuesto y, si querés cambiar de pack, podés solicitarlo mediante contacto directo. Calendu es una aplicación externa y no se cuenta entre los 50 recursos digitales.',
+    },
+    {
+      group: 'Demostración y elección de packs',
       question: '¿Puedo probar las herramientas antes de sumarme?',
       answer:
         'Sí. En la sección «Probá dos herramientas antes de sumarte» podés usar la Lista de compras digital y el Registro de síntomas dentro de esta misma página, sin crear una cuenta.',
@@ -1283,9 +1297,10 @@ export const CONFIG = {
         ],
       },
       {
+        id: 'politica-de-privacidad',
         title: '4. Datos personales (política de privacidad)',
         paragraphs: [
-          'En cumplimiento con la Ley N.º 25.326 de Protección de los Datos Personales, se distinguen tres tipos de datos según dónde se tratan: los del formulario de lista de espera, los del acceso con cuenta y los que las herramientas guardan en tu navegador.',
+          'Herramientas Nutricionales tiene como finalidad facilitar la planificación alimentaria, la organización de compras y el registro de información vinculada al seguimiento nutricional. Los datos proporcionados mediante los formularios de contacto se utilizan para responder consultas y gestionar solicitudes relacionadas con las herramientas ofrecidas. En esta versión académica no deben introducirse datos personales sensibles ni información clínica identificable de pacientes reales. El tratamiento de datos personales en una futura implementación comercial deberá adecuarse a la Ley Nacional 25.326 de Protección de Datos Personales de la República Argentina. Se distinguen tres tipos de datos según dónde se tratan: los del formulario de lista de espera, los del acceso con cuenta y los que las herramientas guardan en tu navegador.',
         ],
         bullets: [
           'Formulario de lista de espera (Google Forms): Si completás el formulario, que se aloja en Google Forms, se registran tu nombre y apellido, correo electrónico, profesión, número de matrícula, pack de interés, recursos individuales si corresponde y tu consentimiento para el tratamiento de los datos. Se usan para gestionar tu solicitud y contactarte sobre el acceso a la plataforma. La inscripción no es una compra, no implica un pago y no activa una membresía. El formulario no solicita datos clínicos de consultantes.',
@@ -1303,6 +1318,35 @@ export const CONFIG = {
         title: '5. Legislación aplicable y jurisdicción',
         paragraphs: [
           'El presente Aviso Legal se rige por las leyes de la República Argentina. Para cualquier controversia derivada de la interpretación, validez o cumplimiento de estos términos, la titular y el usuario se someten a la jurisdicción de los Tribunales Ordinarios de la ciudad de Rosario, Provincia de Santa Fe.',
+        ],
+      },
+      {
+        id: 'terminos-y-condiciones',
+        title: '6. Términos y condiciones',
+        paragraphs: [
+          'Herramientas Nutricionales ofrece recursos digitales destinados a complementar la práctica profesional de la nutrición y facilitar la organización de las recomendaciones alimentarias y el seguimiento de los consultantes.',
+          'Las herramientas están diseñadas como recursos de apoyo y no sustituyen la evaluación nutricional individualizada ni el criterio profesional.',
+          'El acceso y las funcionalidades de cada herramienta dependerán del pack seleccionado.',
+          'Los precios, beneficios y condiciones comerciales no operativas corresponden al modelo de negocio representado en este proyecto académico.',
+        ],
+      },
+      {
+        id: 'cambios-y-devoluciones',
+        title: '7. Política de cambios y devoluciones',
+        paragraphs: [
+          'Los cambios de pack podrán solicitarse mediante los canales de contacto disponibles.',
+          'Las solicitudes de devolución o los inconvenientes relacionados con el acceso y funcionamiento de las herramientas serán gestionados mediante contacto directo.',
+          'En una futura implementación comercial, estas condiciones deberán ajustarse a la normativa de defensa del consumidor aplicable, sin limitar los derechos reconocidos legalmente.',
+          'Esta política representa una propuesta comercial dentro de la simulación académica.',
+        ],
+      },
+      {
+        id: 'responsabilidad-profesional',
+        title: '8. Aviso de responsabilidad profesional',
+        paragraphs: [
+          'La lista de compras digital, el registro de síntomas, la escala de Bristol y los gráficos de evolución constituyen herramientas complementarias para la práctica nutricional.',
+          'No realizan diagnósticos, no prescriben tratamientos y no sustituyen la atención de un profesional de la salud.',
+          'La interpretación de los registros y la adecuación de las recomendaciones alimentarias corresponden al profesional responsable.',
         ],
       },
     ] as LegalSectionBlock[],

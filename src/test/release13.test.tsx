@@ -224,9 +224,9 @@ describe('Release V1.3: tarjetas, hero e identidad', () => {
     expect(b.querySelector('[data-testid="bloque-calendu"]')).toBeNull();
     expect(e.querySelector('[data-testid="bloque-calendu"]')).toBeNull();
     const bloque = i.querySelector('[data-testid="bloque-calendu"]') as HTMLElement;
-    expect(bloque).toHaveTextContent('Acceso a Calendu');
-    expect(bloque).toHaveTextContent('Gestor de turnos para profesionales de la salud.');
-    expect(bloque).toHaveTextContent('Acceso incluido con la contratación del Pack Integral.');
+    // Adaptado en V1.4: textos del documento «Modificaciones finales de la landing».
+    expect(bloque).toHaveTextContent('Gestión de turnos con Calendu');
+    expect(bloque).toHaveTextContent('Activación asociada a la adquisición del pack.');
     expect(bloque).toHaveTextContent('Aplicación externa a Herramientas Nutricionales MM.');
     expect(within(bloque).getByRole('link', { name: /Conocé Calendu/ })).toHaveAttribute('href', 'https://www.calendu.com.ar/');
     expect(CONFIG.CALENDU.appUrl).toBe('https://app.calendu.com.ar/');

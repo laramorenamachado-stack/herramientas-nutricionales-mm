@@ -150,7 +150,8 @@ describe('Release: demostración, experiencias y acceso', () => {
     expect(casos[0]).toHaveTextContent('Nutrición clínica');
     expect(casos[1]).toHaveTextContent('Camila M.');
     expect(casos[1]).toHaveTextContent('Nutrición y salud digestiva');
-    expect(screen.getByText('Perfiles ficticios utilizados para ejemplificar posibles aplicaciones de las herramientas.')).toBeInTheDocument();
+    // Adaptado en V1.4: la leyenda inferior es «Experiencias ilustrativas con perfiles ficticios.»
+    expect(screen.getByText('Experiencias ilustrativas con perfiles ficticios.')).toBeInTheDocument();
   });
 
   it('R12. Los casos ilustrativos no cuentan como testimonios reales y un caso real sin consentimiento no se muestra', () => {
@@ -470,9 +471,10 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     montar();
     const bloque = screen.getByTestId('bloque-calendu');
     expect(bloque).toHaveTextContent('Beneficio exclusivo');
-    expect(bloque).toHaveTextContent('Acceso a Calendu');
-    expect(bloque).toHaveTextContent('Gestor de turnos para profesionales de la salud.');
-    expect(bloque).toHaveTextContent('Acceso incluido con la contratación del Pack Integral.');
+    // Adaptado en V1.4: título, descripción y activación del documento «Modificaciones finales de la landing».
+    expect(bloque).toHaveTextContent('Gestión de turnos con Calendu');
+    expect(bloque).toHaveTextContent('Complementá tus herramientas nutricionales con una solución de gestión de turnos');
+    expect(bloque).toHaveTextContent('Activación asociada a la adquisición del pack.');
     expect(bloque).toHaveTextContent('Aplicación externa a Herramientas Nutricionales MM.');
     expect(bloque.querySelector('svg')).not.toBeNull();
     expect(within(bloque).getByRole('link', { name: /Conocé Calendu/ })).toHaveAttribute('href', 'https://www.calendu.com.ar/');

@@ -25,11 +25,8 @@ export const ExperienciasDeUso: React.FC = () => {
             className="font-display text-[28px] font-bold leading-snug text-[#1F4036] sm:text-[32px]"
             style={{ textWrap: 'balance' }}
           >
-            Cómo podrían integrarse estas herramientas a tu consulta
+            Experiencias con nuestras herramientas
           </h2>
-          <p className="mt-3 text-[17px] leading-[1.6] text-[#4A5A4E]">
-            Dos ejemplos ilustrativos de aplicación en diferentes áreas de la nutrición.
-          </p>
         </div>
 
         <ul className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
@@ -44,7 +41,7 @@ export const ExperienciasDeUso: React.FC = () => {
               <div className="flex items-center gap-3">
                 <span
                   aria-hidden="true"
-                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#782438] font-display text-[18px] font-bold tracking-wide text-[#F8F4E4]"
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#E6E8C8] font-display text-[18px] font-bold tracking-wide text-[#1F4036]"
                 >
                   {c.iniciales}
                 </span>
@@ -69,7 +66,10 @@ export const ExperienciasDeUso: React.FC = () => {
                 </p>
               )}
 
-              <blockquote className="mt-3 border-l-4 border-[#782438] pl-4 font-display text-[18px] leading-[1.55] text-[#1A2B26]">
+              <blockquote className="mt-3 font-display text-[18px] leading-[1.55] text-[#1A2B26]">
+                <span aria-hidden="true" className="mr-1 align-[-0.35em] font-display text-[44px] leading-none text-[#782438]">
+                  “
+                </span>
                 {c.texto}
               </blockquote>
             </li>
@@ -78,7 +78,7 @@ export const ExperienciasDeUso: React.FC = () => {
 
         {hayIlustrativos && (
           <p className="mx-auto mt-6 max-w-3xl text-center text-[15px] leading-[1.55] text-[#4A5A4E]">
-            Perfiles ficticios utilizados para ejemplificar posibles aplicaciones de las herramientas.
+            Experiencias ilustrativas con perfiles ficticios.
           </p>
         )}
       </div>
