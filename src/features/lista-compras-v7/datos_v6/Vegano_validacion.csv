@@ -1,0 +1,84 @@
+alimento,estadoVegano,motivo
+Aceite,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Aceitunas,verificar,Encurtido envasado: falta la lista de ingredientes del producto.
+Acelga,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Agua,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Almendras,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Arroz,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Arroz integral,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Atún,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Avena,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Avena sin TACC,verificar,Producto envasado: falta la lista de ingredientes.
+Banana,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Batata,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Berenjena,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Brócoli,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Cacao,verificar,La identidad del cacao (amargo o con azúcar) y su lista de ingredientes no están verificadas.
+Calabaza,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Carne picada,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Carne vacuna (bife),no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Cebolla,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Champiñones,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Choclo,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Chía,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Claras,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Coco rallado,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Quinoa pop,verificar,Producto envasado: falta la lista de ingredientes.
+Espinaca,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Fajita,verificar,Receta propuesta sin validar.
+Fideos de arroz,verificar,Producto comercial: la lista de ingredientes del rótulo no está registrada en el catálogo.
+Frutas frescas,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Frutilla,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Galletas de arroz,verificar,Producto envasado: falta la lista de ingredientes.
+Garbanzos,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Granola,verificar,"Producto envasado: puede contener miel, lácteos o huevo."
+Granola sin TACC,verificar,"Producto envasado: puede contener miel, lácteos o huevo."
+Harina de arroz,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Harina de garbanzos,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Harina integral,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Huevo,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Jamón cocido,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Leche,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Leche descremada,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Leche en polvo,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Lechuga,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Lentejas,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Levadura seca,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Manzana,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Masa de tarta,verificar,Producto envasado: puede contener grasa láctea o huevo.
+Masa de tarta sin TACC,verificar,Producto envasado: puede contener grasa láctea o huevo.
+Merluza,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Morrón,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Nueces,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Palta,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Pan integral,verificar,"Producto de panadería: puede contener leche, huevo o miel."
+Pan sin TACC,verificar,Producto envasado: puede contener leche o huevo.
+Papa,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Pasta de maní sin azúcar,verificar,Producto envasado: falta la lista de ingredientes.
+Pepino,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Pollo,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Polvo de hornear,verificar,Producto envasado: falta la lista de ingredientes.
+Porotos colorados,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Premezcla sin TACC,verificar,Producto envasado: pendiente de verificar sus instrucciones y su lista de ingredientes.
+Queso Port Salut,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Queso cremoso,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Queso untable,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Quinoa,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Rebozador,verificar,Producto envasado: puede contener huevo o leche.
+Remolacha,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Ricota,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Rúcula,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Salsa de soja sin TACC,verificar,Producto envasado: falta la lista de ingredientes.
+Salsa de tomate,verificar,Producto envasado: falta la lista de ingredientes.
+Soja texturizada,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Tofu,si,Alimento a base de soja y agua con coagulante mineral. Se asume que la marca elegida no agrega ingredientes animales.
+Tomate,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Tomates cherry,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Tortilla sin TACC,verificar,Producto comercial sin referencia verificada.
+Verduras,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Verduras para asar,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Yogur alto en proteínas,no,"Ingrediente de origen animal (carne, pescado, huevo o lácteo)."
+Zanahoria,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Zapallito,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Zucchini,si,Alimento vegetal de un solo ingrediente o con un procesamiento mínimo.
+Galletas de arroz integral Sin TACC,verificar,Referencia comercial pendiente cotejo directo.

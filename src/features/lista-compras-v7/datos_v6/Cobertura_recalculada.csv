@@ -1,0 +1,33 @@
+comida,enfoque,verificadas71,condicionales71,total71,verificadas39,condicionales39,total39,candidatasVerificadas71,candidatasCondicionales71
+Desayuno,Sin enfoque específico,16,0,16,4,0,4,D1|D2|D3|D4|D5|D6|D7|D8|D9|D10|D11|D12|D13|D14|D15|D16,
+Almuerzo,Sin enfoque específico,19,0,19,14,0,14,A1|A2|A3|A4|A4B|A5|A5B|A6|A7|A8|A9|A9B|A10|A11|A12|A13|A14|A15|A16,
+Merienda,Sin enfoque específico,16,0,16,6,0,6,M1|M2|M3|M4|M5|M6|M7|M8|M9|M10|M11|M12|M13|M14|M15|M16,
+Cena,Sin enfoque específico,20,0,20,15,0,15,C1|C2|C3|C4|C5|C6|C7|C8|C9|C9B|C10|C11|C11B|C12|C12B|C13|C13B|C14|C15|C16,
+Desayuno,Vegetariano,15,0,15,4,0,4,D1|D2|D3|D4|D5|D6|D7|D8|D9|D10|D11|D12|D13|D14|D16,
+Almuerzo,Vegetariano,12,0,12,10,0,10,A1|A2|A3|A6|A9|A9B|A10|A11|A12|A13|A14|A16,
+Merienda,Vegetariano,13,0,13,4,0,4,M2|M4|M5|M6|M7|M8|M9|M10|M11|M12|M13|M14|M16,
+Cena,Vegetariano,16,0,16,12,0,12,C1|C2|C3|C6|C7|C8|C10|C11|C11B|C12|C12B|C13|C13B|C14|C15|C16,
+Desayuno,Sin TACC,0,16,16,0,4,4,,D1|D2|D3|D4|D5|D6|D7|D8|D9|D10|D11|D12|D13|D14|D15|D16
+Almuerzo,Sin TACC,2,16,18,2,11,13,A5|A7,A1|A2|A3|A4|A4B|A5B|A6|A9|A9B|A10|A11|A12|A13|A14|A15|A16
+Merienda,Sin TACC,0,15,15,0,6,6,,M1|M2|M3|M4|M5|M6|M7|M8|M10|M11|M12|M13|M14|M15|M16
+Cena,Sin TACC,2,17,19,2,12,14,C1|C5,C2|C3|C4|C6|C7|C8|C9|C9B|C10|C11|C11B|C12B|C13|C13B|C14|C15|C16
+Desayuno,Proteico,10,0,10,4,0,4,D1|D2|D3|D4|D5|D6|D7|D8|D9|D15,
+Almuerzo,Proteico,19,0,19,14,0,14,A1|A2|A3|A4|A4B|A5|A5B|A6|A7|A8|A9|A9B|A10|A11|A12|A13|A14|A15|A16,
+Merienda,Proteico,9,0,9,4,0,4,M1|M3|M4|M5|M7|M8|M9|M11|M12,
+Cena,Proteico,16,0,16,11,0,11,C2|C3|C4|C5|C7|C9|C9B|C10|C11|C11B|C12|C12B|C13B|C14|C15|C16,
+Desayuno,Vegetariano + Sin TACC,0,15,15,0,4,4,,D1|D2|D3|D4|D5|D6|D7|D8|D9|D10|D11|D12|D13|D14|D16
+Almuerzo,Vegetariano + Sin TACC,0,12,12,0,10,10,,A1|A2|A3|A6|A9|A9B|A10|A11|A12|A13|A14|A16
+Merienda,Vegetariano + Sin TACC,0,12,12,0,4,4,,M2|M4|M5|M6|M7|M8|M10|M11|M12|M13|M14|M16
+Cena,Vegetariano + Sin TACC,1,14,15,1,10,11,C1,C2|C3|C6|C7|C8|C10|C11|C11B|C12B|C13|C13B|C14|C15|C16
+Desayuno,Vegetariano + Proteico,9,0,9,4,0,4,D1|D2|D3|D4|D5|D6|D7|D8|D9,
+Almuerzo,Vegetariano + Proteico,12,0,12,10,0,10,A1|A2|A3|A6|A9|A9B|A10|A11|A12|A13|A14|A16,
+Merienda,Vegetariano + Proteico,7,0,7,2,0,2,M4|M5|M7|M8|M9|M11|M12,
+Cena,Vegetariano + Proteico,12,0,12,8,0,8,C2|C3|C7|C10|C11|C11B|C12|C12B|C13B|C14|C15|C16,
+Desayuno,Sin TACC + Proteico,0,9,9,0,3,3,,D2|D3|D4|D5|D6|D7|D8|D9|D15
+Almuerzo,Sin TACC + Proteico,2,16,18,2,11,13,A5|A7,A1|A2|A3|A4|A4B|A5B|A6|A9|A9B|A10|A11|A12|A13|A14|A15|A16
+Merienda,Sin TACC + Proteico,0,8,8,0,4,4,,M1|M3|M4|M5|M7|M8|M11|M12
+Cena,Sin TACC + Proteico,1,14,15,1,9,10,C5,C2|C3|C4|C7|C9|C9B|C10|C11|C11B|C12B|C13B|C14|C15|C16
+Desayuno,Vegetariano + Sin TACC + Proteico,0,8,8,0,3,3,,D2|D3|D4|D5|D6|D7|D8|D9
+Almuerzo,Vegetariano + Sin TACC + Proteico,0,12,12,0,10,10,,A1|A2|A3|A6|A9|A9B|A10|A11|A12|A13|A14|A16
+Merienda,Vegetariano + Sin TACC + Proteico,0,6,6,0,2,2,,M4|M5|M7|M8|M11|M12
+Cena,Vegetariano + Sin TACC + Proteico,0,11,11,0,7,7,,C2|C3|C7|C10|C11|C11B|C12B|C13B|C14|C15|C16

@@ -1,0 +1,9 @@
+alimento,base,energia_kcal,proteinas_g,hidratos_g,grasas_g,fuente,revisada,aviso,referenciaComposicion,estado,fuenteCorta,tipoReferencia,hidratosDefinicion,hidratosTotales_g,reemplazadaEn
+Zanahoria,por100g,,1.1,12,,"ARGENFOODS; ver denominación original; Zanahoria, raiz, pelada, fresca Daucus carota; Vegetales.pdf; 3; https://www.argenfood.unlu.edu.ar/Tablas/Grupo/",False,,zanahoria,no_aplica,ARGENFOODS,verificada,totales,,V6.1.1
+Tomate,por100g,20,1,4.1,,"ARGENFOODS; ver denominación original; Tomate, fresco, crudo Licopersicum sculentum; Vegetales.pdf; 2; https://www.argenfood.unlu.edu.ar/Tablas/Grupo/",False,,tomate,no_aplica,ARGENFOODS,verificada,totales,,V6.1.1
+Papa,por100g,88,2.7,19.3,,"ARGENFOODS; ver denominación original; Papa, pulpa sin cáscara, fresca, cruda Solanum tuberosum; Vegetales.pdf; 2; https://www.argenfood.unlu.edu.ar/Tablas/Grupo/",False,,papa,no_aplica,ARGENFOODS,verificada,totales,,V6.1.1
+Batata,por100g,84,1.1,19.8,,"ARGENFOODS; ver denominación original; Batata, raiz, fresca, cruda Ipomaea batatas Lam; Vegetales.pdf; 1; https://www.argenfood.unlu.edu.ar/Tablas/Grupo/",False,,batata,no_aplica,ARGENFOODS,verificada,totales,,V6.1.1
+Claras,por100g,48,11.6,,0.2,"ARGENFOODS; ver denominación original; Huevo de gallina, clara, cruda; Huevo.pdf; 1; https://www.argenfood.unlu.edu.ar/Tablas/Grupo/",False,,claras,no_aplica,ARGENFOODS,verificada,,,V6.1.1
+Agua,por100g,,,,,Excluido por criterio del proyecto,False,,agua,no_aplica,Excluido por criterio del proyecto,pendiente,,,V6.1.1
+Champiñones,por100g,,3.1,3.3,0.3,Captura aportada; energía rango 22–30,False,,champiñones,no_aplica,Captura aportada,pendiente,totales,,V6.1.1 (SARA 2 original)
+Masa de tarta,por100g,337,6.7,47.6,13.3,Captura SARA 2; provisional,False,,masa de tarta,no_aplica,Captura SARA 2,pendiente,disponibles,,V6.1.1 (SARA 2 original)

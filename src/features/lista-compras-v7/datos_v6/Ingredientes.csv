@@ -1,0 +1,349 @@
+codigo,alimento,cantidad,unidad,estado,medidaCasera,rendimiento,rendimientoRevisado,referenciaComposicion,observacion,cantidadAprobada
+D1,Fajita,40,g,no_aplica,1 unidad (40 g),,False,tortilla integral,Gramaje operativo aprobado por Morena,True
+D1,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D1,Queso Port Salut,40,g,no_aplica,,,False,queso port salut,Gramaje operativo aprobado por Morena,True
+D1,Espinaca,40,g,no_aplica,3/4 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+D2,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+D2,Granola,40,g,no_aplica,,,False,granola sin TACC,Gramaje operativo aprobado por Morena,True
+D2,Leche en polvo,20,g,no_aplica,,,False,leche en polvo,Gramaje operativo aprobado por Morena,True
+D2,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena,True
+D3,Pan integral,50,g,no_aplica,2 rodajas (50 g),,False,pan integral,Gramaje operativo aprobado por Morena,True
+D3,Ricota,100,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+D3,Espinaca,30,g,no_aplica,2/3 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+D3,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D4,Avena,40,g,no_aplica,,,False,avena,Gramaje operativo aprobado por Morena,True
+D4,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D4,Leche,50,ml,no_aplica,,,False,leche,Gramaje operativo aprobado por Morena,True
+D4,Yogur alto en proteínas,100,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+D4,Pasta de maní sin azúcar,20,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+D4,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+D5,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D5,Claras,100,g,no_aplica,2 y 3/4 claras aprox.,,False,claras,Gramaje operativo aprobado por Morena,True
+D5,Queso cremoso,40,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+D5,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+D6,Ricota,200,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+D6,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+D6,Nueces,20,g,no_aplica,,,False,nueces,Gramaje operativo aprobado por Morena,True
+D7,Pan sin TACC,60,g,no_aplica,,,False,pan sin TACC,Gramaje operativo aprobado por Morena,True
+D7,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D7,Claras,120,g,no_aplica,3 y 1/2 claras aprox.,,False,claras,Gramaje operativo aprobado por Morena,True
+D7,Palta,50,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+D8,Harina de garbanzos,60,g,no_aplica,,,False,harina de garbanzos,Gramaje operativo aprobado por Morena,True
+D8,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D8,Queso cremoso,50,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+D8,Agua,80,ml,no_aplica,1/3 taza de té aprox.,,False,agua,Gramaje operativo aprobado por Morena,True
+D9,Tofu,220,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+D9,Tomate,100,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+D9,Espinaca,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+D9,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+D10,Galletas de arroz,30,g,no_aplica,,,False,galletas de arroz,Gramaje operativo aprobado por Morena,True
+D10,Ricota,100,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+D10,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena,True
+D11,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+D11,Chía,20,g,no_aplica,,,False,chía,Gramaje operativo aprobado por Morena,True
+D11,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena,True
+D12,Leche,200,ml,no_aplica,1 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena,True
+D12,Yogur alto en proteínas,150,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+D12,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+D12,Cacao,5,g,no_aplica,,,False,cacao,Gramaje operativo aprobado por Morena,True
+D13,Pan integral,60,g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,,False,pan integral,Gramaje operativo aprobado por Morena,True
+D13,Garbanzos,100,g,cocido,1/2 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena,True
+D13,Pasta de maní sin azúcar,10,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+D13,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+D13,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+D14,Quinoa,50,g,seco,,,False,quinoa seca,Gramaje operativo aprobado por Morena,True
+D14,Leche,200,ml,no_aplica,1 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena,True
+D14,Manzana,120,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena,True
+D14,Nueces,15,g,no_aplica,,,False,nueces,Gramaje operativo aprobado por Morena,True
+D15,Pan integral,60,g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,,False,pan integral,Gramaje operativo aprobado por Morena,True
+D15,Pollo,80,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+D15,Queso cremoso,30,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+D15,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+D16,Avena,50,g,no_aplica,,,False,avena,Gramaje operativo aprobado por Morena,True
+D16,Manzana,120,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena,True
+D16,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+D16,Leche,50,ml,no_aplica,1/4 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena,True
+D16,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+A1,Lentejas,150,g,no_aplica,3/4 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+A1,Queso cremoso,50,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+A1,Lechuga,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,lechuga,Gramaje operativo aprobado por Morena,True
+A1,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A1,Zanahoria,50,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A2,Fideos de arroz,70,g,seco,,,False,fideos de arroz secos,Gramaje operativo aprobado por Morena,True
+A2,Tofu,150,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+A2,Brócoli,100,g,no_aplica,,,False,brócoli,Gramaje operativo aprobado por Morena,True
+A2,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A2,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+A3,Fajita,80,g,no_aplica,,,False,tortilla integral,Gramaje operativo aprobado por Morena,True
+A3,Porotos colorados,100,g,cocido,,,False,porotos cocidos,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Soja texturizada,30,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Cebolla,20,g,no_aplica,,,False,cebolla,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Morrón,20,g,no_aplica,,,False,morrón,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A3,Zanahoria,20,g,no_aplica,,,False,zanahoria,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A4,Arroz integral,120,g,cocido,1 y 1/4 medios platos aprox.,,False,arroz integral cocido,Gramaje operativo aprobado por Morena,True
+A4,Atún,100,g,no_aplica,3/4 lata chica escurrida aprox.,,False,atún escurrido,Gramaje operativo aprobado por Morena,True
+A4,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A4,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A4,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+A4,Morrón,50,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A4B,Arroz integral,120,g,cocido,1 y 1/4 medios platos aprox.,,False,arroz integral cocido,Gramaje operativo aprobado por Morena,True
+A4B,Atún,100,g,no_aplica,3/4 lata chica escurrida aprox.,,False,atún escurrido,Gramaje operativo aprobado por Morena,True
+A4B,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A4B,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A4B,Pepino,60,g,no_aplica,,,False,pepino,Gramaje operativo aprobado por Morena,True
+A4B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+A5,Carne vacuna (bife),120,g,cocido,,,False,carne vacuna cocida,Gramaje operativo aprobado por Morena,True
+A5,Lechuga,50,g,no_aplica,,,False,lechuga,Gramaje operativo aprobado por Morena,True
+A5,Tomate,100,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A5,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A5B,Carne vacuna (bife),120,g,cocido,,,False,carne vacuna cocida,Gramaje operativo aprobado por Morena,True
+A5B,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A5B,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A5B,Tomate,100,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A5B,Choclo,60,g,cocido,1/3 taza de desayuno de granos aprox.,,False,choclo cocido,Gramaje operativo aprobado por Morena,True
+A5B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+A6,Fideos de arroz,60,g,seco,,,False,fideos de arroz secos,Gramaje operativo aprobado por Morena,True
+A6,Tofu,150,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+A6,Brócoli,100,g,no_aplica,,,False,brócoli,Gramaje operativo aprobado por Morena,True
+A6,Morrón,50,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A6,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+A7,Merluza,150,g,cocido,,,False,merluza cocida,Gramaje operativo aprobado por Morena,True
+A7,Zucchini,80,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+A7,Morrón,50,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A7,Berenjena,80,g,no_aplica,,,False,berenjena,Gramaje operativo aprobado por Morena,True
+A8,Harina integral,40,g,no_aplica,,,False,harina integral,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Pollo,60,g,cocido,,,False,pollo cocido,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Salsa de tomate,30,g,no_aplica,,,False,tomate triturado,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Queso cremoso,25,g,no_aplica,,,False,queso cremoso,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Levadura seca,1,g,seco,,,False,levadura seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Agua,26,ml,no_aplica,,,False,agua,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A8,Aceite,3,ml,no_aplica,,,False,aceite,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A9,Zapallito,200,g,no_aplica,,,False,zapallito,Gramaje operativo aprobado por Morena,True
+A9,Queso cremoso,60,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+A9,Pan integral,50,g,no_aplica,2 rodajas (25 g cada una),,False,pan integral,Gramaje operativo aprobado por Morena,True
+A9,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A9B,Zapallito,200,g,no_aplica,,,False,zapallito,Gramaje operativo aprobado por Morena,True
+A9B,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A9B,Queso cremoso,60,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+A9B,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+A9B,Morrón,50,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A9B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+A10,Masa de tarta,60,g,no_aplica,,,False,masa de tarta,Gramaje operativo aprobado por Morena,True
+A10,Ricota,120,g,no_aplica,,,False,ricota,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A10,Acelga,100,g,no_aplica,,,False,acelga,Gramaje operativo aprobado por Morena,True
+A10,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A10,Lechuga,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,lechuga,Gramaje operativo aprobado por Morena,True
+A10,Tomate,80,g,no_aplica,,,False,tomate,Gramaje aprobado por Morena 15/12/2026,True
+A10,Soja texturizada,10,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+A11,Tofu,180,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+A11,Quinoa,120,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+A11,Brócoli,100,g,no_aplica,,,False,brócoli,Gramaje operativo aprobado por Morena,True
+A11,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A11,Morrón,50,g,no_aplica,,,False,morrón,Gramaje aprobado por Morena 15/12/2026,True
+A12,Garbanzos,180,g,cocido,1 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena,True
+A12,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A12,Tomate,100,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A12,Lechuga,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,lechuga,Gramaje operativo aprobado por Morena,True
+A13,Papa,150,g,no_aplica,,,False,papa,Gramaje operativo aprobado por Morena,True
+A13,Zucchini,100,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+A13,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A13,Queso cremoso,60,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+A13,Lechuga,50,g,no_aplica,1 plato playo aprox.,,False,lechuga,Gramaje operativo aprobado por Morena,True
+A13,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+A14,Quinoa,100,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+A14,Porotos colorados,150,g,cocido,3/4 plato playo aprox.,,False,porotos cocidos,Gramaje operativo aprobado por Morena,True
+A14,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+A14,Choclo,50,g,cocido,1/3 taza de desayuno de granos aprox.,,False,choclo cocido,Gramaje operativo aprobado por Morena,True
+A14,Palta,40,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+A15,Pollo,120,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+A15,Quinoa,120,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+A15,Zucchini,100,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+A15,Morrón,60,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A15,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+A15,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+A16,Morrón,180,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+A16,Soja texturizada,50,g,seco,,,False,soja texturizada seca,Gramaje operativo aprobado por Morena,True
+A16,Arroz,80,g,cocido,3/4 medio plato aprox.,,False,arroz cocido,Gramaje operativo aprobado por Morena,True
+A16,Queso cremoso,40,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+A16,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+A16,Salsa de tomate,60,g,no_aplica,,,False,tomate triturado,Gramaje operativo aprobado por Morena,True
+A16,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+M1,Pan integral,50,g,no_aplica,2 rodajas (50 g),,False,pan integral,Gramaje operativo aprobado por Morena,True
+M1,Pollo,80,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+M1,Queso Port Salut,40,g,no_aplica,,,False,queso port salut,Gramaje operativo aprobado por Morena,True
+M1,Palta,40,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+M1,Tomate,50,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+M2,Avena,40,g,no_aplica,,,False,avena,Gramaje operativo aprobado por Morena,True
+M2,Leche en polvo,20,g,no_aplica,,,False,leche en polvo,Gramaje operativo aprobado por Morena,True
+M2,Leche descremada,200,ml,no_aplica,,,False,leche descremada,Gramaje operativo aprobado por Morena,True
+M2,Pasta de maní sin azúcar,15,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+M2,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena,True
+M2,Coco rallado,10,g,no_aplica,,,False,coco rallado,Gramaje operativo aprobado por Morena,True
+M3,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M3,Jamón cocido,50,g,cocido,2 y 1/2 fetas aprox.,,False,jamón cocido,Gramaje operativo aprobado por Morena,True
+M3,Palta,40,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+M3,Tomate,50,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+M3,Queso Port Salut,40,g,no_aplica,,,False,queso port salut,Gramaje operativo aprobado por Morena,True
+M4,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+M4,Frutilla,100,g,no_aplica,,,False,frutillas,Gramaje operativo aprobado por Morena,True
+M4,Banana,80,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+M4,Pasta de maní sin azúcar,20,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+M5,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M5,Queso cremoso,70,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+M5,Tomates cherry,100,g,no_aplica,,,False,tomates cherry,Gramaje operativo aprobado por Morena,True
+M5,Remolacha,80,g,no_aplica,,,False,remolacha,Gramaje operativo aprobado por Morena,True
+M6,Galletas de arroz integral Sin TACC,30,g,no_aplica,4 unidades aprox.,,False,Galletas de arroz integral Sin TACC,Aprobado 15/12/2026,True
+M6,Ricota,150,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+M6,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+M7,Ricota,120,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+M7,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M7,Harina de arroz,40,g,no_aplica,,,False,harina de arroz,Gramaje operativo aprobado por Morena,True
+M7,Polvo de hornear,3,g,no_aplica,,,False,polvo de hornear,Gramaje operativo aprobado por Morena,True
+M8,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+M8,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+M8,Leche,100,ml,no_aplica,1/2 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena,True
+M8,Cacao,5,g,no_aplica,,,False,cacao,Gramaje operativo aprobado por Morena,True
+M9,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+M9,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+M9,Yogur alto en proteínas,150,g,no_aplica,,,False,yogur alto en proteínas,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+M9,Avena,30,g,no_aplica,,,False,avena,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+M9,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+M10,Garbanzos,120,g,cocido,2/3 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena,True
+M10,Pasta de maní sin azúcar,15,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+M10,Zanahoria,100,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+M10,Pepino,100,g,no_aplica,,,False,pepino,Gramaje operativo aprobado por Morena,True
+M10,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+M11,Galletas de arroz,30,g,no_aplica,,,False,galletas de arroz,Gramaje operativo aprobado por Morena,True
+M11,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M11,Claras,100,g,no_aplica,2 y 3/4 claras aprox.,,False,claras,Gramaje operativo aprobado por Morena,True
+M11,Queso untable,40,g,no_aplica,1 y 2/3 cucharadas soperas colmadas aprox.,,False,queso untable,Gramaje operativo aprobado por Morena,True
+M12,Harina de garbanzos,60,g,no_aplica,,,False,harina de garbanzos,Gramaje operativo aprobado por Morena,True
+M12,Ricota,100,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+M12,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M12,Agua,80,ml,no_aplica,1/3 taza de té aprox.,,False,agua,Gramaje operativo aprobado por Morena,True
+M12,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+M12,Espinaca,30,g,no_aplica,,,False,espinaca,Gramaje operativo aprobado por Morena,True
+M13,Yogur alto en proteínas,200,g,no_aplica,,,False,yogur alto en proteínas,Gramaje operativo aprobado por Morena,True
+M13,Manzana,120,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena,True
+M13,Almendras,20,g,no_aplica,,,False,almendras,Gramaje operativo aprobado por Morena,True
+M14,Pan integral,60,g,no_aplica,2 y 1/3 rodajas estándar tipo molde aprox.,,False,pan integral,Gramaje operativo aprobado por Morena,True
+M14,Pasta de maní sin azúcar,20,g,no_aplica,,,False,pasta de maní,Gramaje operativo aprobado por Morena,True
+M14,Banana,100,g,no_aplica,,,False,banana,Gramaje operativo aprobado por Morena,True
+M15,Pan sin TACC,60,g,no_aplica,,,False,pan sin TACC,Gramaje operativo aprobado por Morena,True
+M15,Atún,100,g,no_aplica,3/4 lata chica escurrida aprox.,,False,atún escurrido,Gramaje operativo aprobado por Morena,True
+M15,Palta,50,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+M16,Avena,50,g,no_aplica,,,False,avena,Gramaje operativo aprobado por Morena,True
+M16,Manzana,100,g,no_aplica,,,False,manzana,Gramaje operativo aprobado por Morena,True
+M16,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+M16,Leche,50,ml,no_aplica,1/4 taza de té aprox.,,False,leche,Gramaje operativo aprobado por Morena,True
+M16,Polvo de hornear,3,g,no_aplica,,,False,polvo de hornear,Gramaje operativo aprobado por Morena,True
+C1,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C1,Espinaca,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+C1,Champiñones,80,g,no_aplica,,,False,champiñones,Gramaje operativo aprobado por Morena,True
+C1,Zanahoria,50,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C1,Cebolla,40,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+C2,Arroz integral,120,g,cocido,1 y 1/4 medios platos aprox.,,False,arroz integral cocido,Gramaje operativo aprobado por Morena,True
+C2,Tofu,150,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+C2,Brócoli,80,g,no_aplica,,,False,brócoli,Gramaje operativo aprobado por Morena,True
+C2,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C2,Zucchini,80,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+C2,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+C3,Masa de tarta,60,g,no_aplica,,,False,masa de tarta,Gramaje operativo aprobado por Morena,True
+C3,Zucchini,60,g,no_aplica,,,False,zucchini,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Zanahoria,40,g,no_aplica,,,False,zanahoria,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Cebolla,30,g,no_aplica,,,False,cebolla,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Queso cremoso,40,g,no_aplica,,,False,queso cremoso,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Soja texturizada,30,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C3,Tomates cherry,80,g,no_aplica,,,False,tomates cherry,Gramaje operativo aprobado por Morena,True
+C4,Carne picada,150,g,crudo,,,False,carne picada cruda,Gramaje operativo aprobado por Morena,True
+C4,Arroz,120,g,cocido,1 y 1/4 medios platos aprox.,,False,arroz cocido,Gramaje operativo aprobado por Morena,True
+C4,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C4,Zucchini,80,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+C4,Salsa de tomate,100,g,no_aplica,,,False,tomate triturado,Gramaje operativo aprobado por Morena,True
+C5,Pollo,120,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+C5,Papa,150,g,no_aplica,,,False,papa,Gramaje operativo aprobado por Morena,True
+C5,Calabaza,150,g,no_aplica,,,False,calabaza,Gramaje operativo aprobado por Morena,True
+C6,Garbanzos,180,g,cocido,1 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena,True
+C6,Cebolla,50,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+C6,Papa,150,g,no_aplica,,,False,papa,Gramaje operativo aprobado por Morena,True
+C6,Brócoli,120,g,no_aplica,,,False,brócoli,Gramaje operativo aprobado por Morena,True
+C7,Premezcla sin TACC,40,g,no_aplica,,,False,premezcla sin TACC,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Mozzarella,30,g,no_aplica,,,False,mozzarella,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Berenjena,40,g,no_aplica,,,False,berenjena,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Tomate,30,g,no_aplica,,,False,tomate,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Aceitunas,10,g,no_aplica,,,False,aceitunas,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C7,Soja texturizada,20,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C8,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C8,Queso cremoso,50,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+C8,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+C9,Pollo,100,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+C9,Quinoa,120,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+C9,Arroz,60,g,cocido,,,False,arroz cocido,Gramaje operativo aprobado por Morena,True
+C9,Queso cremoso,40,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+C9,Zucchini,50,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+C9,Morrón,50,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+C9,Berenjena,50,g,no_aplica,,,False,berenjena,Gramaje operativo aprobado por Morena,True
+C9B,Pollo,100,g,cocido,,,False,pollo cocido,Gramaje operativo aprobado por Morena,True
+C9B,Quinoa,120,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+C9B,Tomate,80,g,no_aplica,,,False,tomate,Gramaje operativo aprobado por Morena,True
+C9B,Rúcula,50,g,no_aplica,1 plato playo de hojas crudas aprox.,,False,rúcula,Gramaje operativo aprobado por Morena,True
+C9B,Zanahoria,60,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C9B,Palta,40,g,no_aplica,,,False,palta,Gramaje operativo aprobado por Morena,True
+C9B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+C10,Lentejas,150,g,no_aplica,3/4 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+C10,Tofu,120,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+C10,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C10,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C11,Lentejas,100,g,no_aplica,1/2 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+C11,Soja texturizada,30,g,seco,,,False,soja texturizada seca,Gramaje operativo aprobado por Morena,True
+C11,Choclo,80,g,cocido,,,False,choclo cocido,Gramaje operativo aprobado por Morena,True
+C11,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C11,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C11B,Lentejas,100,g,no_aplica,1/2 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+C11B,Soja texturizada,30,g,seco,,,False,soja texturizada seca,Gramaje operativo aprobado por Morena,True
+C11B,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C11B,Harina de garbanzos,20,g,no_aplica,,,False,harina de garbanzos,Gramaje operativo aprobado por Morena,True
+C11B,Batata,150,g,no_aplica,,,False,batata,Gramaje operativo aprobado por Morena,True
+C11B,Lechuga,50,g,no_aplica,1 plato playo aprox.,,False,lechuga,Gramaje operativo aprobado por Morena,True
+C11B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+C12,Berenjena,200,g,no_aplica,,,False,berenjena,Gramaje operativo aprobado por Morena,True
+C12,Espinaca,80,g,no_aplica,1 y 2/3 platos playos de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+C12,Queso cremoso,50,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+C12,Choclo,80,g,cocido,,,False,choclo cocido,Gramaje operativo aprobado por Morena,True
+C12,Tomates cherry,100,g,no_aplica,,,False,tomates cherry,Gramaje operativo aprobado por Morena,True
+C12,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C12,Rebozador,30,g,no_aplica,,,False,rebozador,Gramaje operativo aprobado por Morena,True
+C12B,Zucchini,250,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+C12B,Ricota,150,g,no_aplica,,,False,ricota,Gramaje operativo aprobado por Morena,True
+C12B,Espinaca,80,g,no_aplica,1 y 2/3 platos playos de hojas crudas aprox.,,False,espinaca,Gramaje operativo aprobado por Morena,True
+C12B,Queso cremoso,50,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+C12B,Huevo,50,g,no_aplica,1 unidad aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C12B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+C13,Lentejas,200,g,no_aplica,1 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+C13,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C13,Calabaza,150,g,no_aplica,,,False,calabaza,Gramaje operativo aprobado por Morena,True
+C13,Cebolla,60,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+C13B,Lentejas,200,g,no_aplica,1 plato playo aprox.,,False,lentejas cocidas,Gramaje operativo aprobado por Morena,True
+C13B,Huevo,100,g,no_aplica,2 unidades aprox.,,False,huevo,Gramaje operativo aprobado por Morena,True
+C13B,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C13B,Cebolla,60,g,no_aplica,,,False,cebolla,Gramaje operativo aprobado por Morena,True
+C13B,Salsa de tomate,100,g,no_aplica,,,False,tomate triturado,Gramaje operativo aprobado por Morena,True
+C13B,Aceite,5,ml,no_aplica,1 cucharadita de té,,False,aceite,Gramaje operativo aprobado por Morena,True
+C14,Tofu,220,g,no_aplica,,,False,tofu firme,Gramaje operativo aprobado por Morena,True
+C14,Zucchini,120,g,no_aplica,,,False,zucchini,Gramaje operativo aprobado por Morena,True
+C14,Morrón,80,g,no_aplica,,,False,morrón,Gramaje operativo aprobado por Morena,True
+C14,Choclo,80,g,cocido,1/2 taza de desayuno de granos aprox.,,False,choclo cocido,Gramaje operativo aprobado por Morena,True
+C15,Quinoa,120,g,cocido,,,False,quinoa cocida,Gramaje operativo aprobado por Morena,True
+C15,Garbanzos,150,g,cocido,3/4 plato playo aprox.,,False,garbanzos cocidos,Gramaje operativo aprobado por Morena,True
+C15,Queso cremoso,60,g,no_aplica,,,False,queso cremoso,Gramaje operativo aprobado por Morena,True
+C15,Tomates cherry,100,g,no_aplica,,,False,tomates cherry,Gramaje operativo aprobado por Morena,True
+C15,Zanahoria,80,g,no_aplica,,,False,zanahoria,Gramaje operativo aprobado por Morena,True
+C16,Harina de garbanzos,40,g,no_aplica,,,False,harina de garbanzos,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Ricota,60,g,no_aplica,,,False,ricota,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Queso cremoso,25,g,no_aplica,,,False,queso cremoso,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Espinaca,40,g,no_aplica,,,False,espinaca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Salsa de tomate,30,g,no_aplica,,,False,tomate triturado,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Soja texturizada,10,g,seco,,,False,soja texturizada seca,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Agua,57,ml,no_aplica,,,False,agua,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True
+C16,Aceite,3,ml,no_aplica,,,False,aceite,"Gramaje operativo aprobado por Morena (reformulación por persona, cierre V7)",True

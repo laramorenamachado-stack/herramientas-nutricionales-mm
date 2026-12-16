@@ -1,0 +1,1 @@
+La usuaria confirma sello Sin TACC en Frank’s, Integra, Soyarroz, La Salteña, Dos Anclas, Jasmine, Sturla y Yin Yang. Registro ANMAT vigente no comprobado. Se mantienen las advertencias generales y clasificación condicional.

@@ -1,0 +1,72 @@
+codigo,energia_kcal,proteinas_g,hidratos_g,grasas_g,incompletos,excluidos,vegetariano,proteico,sinTACC_base,sinTACC_variante
+D1,165.6,13.56,1.2,11.8,Fajita|Queso Port Salut|Espinaca,Fajita|Queso Port Salut,si,indeterminado,no_apto,condicional
+D2,193.0,17.94,24.1,2.78,Granola|Leche en polvo,Granola|Leche en polvo,si,indeterminado,no_apto,condicional
+D3,465.7,29.52,31.2,24.8,Espinaca,,si,si,no_apto,condicional
+D4,589.6,31.27,63.12,25.83,Leche,Leche,si,si,no_apto,condicional
+D5,340.8,32.28,5.36,21.16,Claras|Tomate,,si,si,condicional,
+D6,578.0,27.18,33.64,37.28,,,si,si,condicional,
+D7,473.4,27.73,28.45,27.64,Claras,,si,si,condicional,
+D8,431.8,29.29,36.98,21.37,Agua,Agua,si,si,condicional,
+D9,401.2,41.01,11.26,23.74,Tomate|Espinaca,,si,si,condicional,
+D10,323.0,14.29,37.9,13.03,,,si,no,condicional,
+D11,267.8,21.24,32.52,8.92,,,si,no,condicional,
+D12,213.0,14.05,35.0,1.84,Leche|Cacao,Cacao|Leche,si,indeterminado,condicional,
+D13,404.5,14.79,57.32,13.19,Tomate,,si,no,no_apto,condicional
+D14,361.05,9.35,51.51,13.14,Leche,Leche,si,indeterminado,condicional,
+D15,388.8,36.81,35.98,10.87,Tomate,,no,si,no_apto,condicional
+D16,367.7,12.76,51.73,14.53,Leche,Leche,si,indeterminado,no_apto,condicional
+A1,305.0,25.3,42.93,12.15,Tomate|Zanahoria,,si,si,condicional,
+A2,512.25,34.68,71.15,15.0,Zanahoria|Cebolla,,si,si,condicional,
+A3,195.0,16.0,48.4,0.75,Fajita|Cebolla|Zanahoria,Fajita,si,indeterminado,no_apto,condicional
+A4,322.7,30.2,42.87,8.25,Zanahoria|Cebolla,,no,si,condicional,
+A4B,369.6,29.86,35.82,12.76,Tomate,,no,si,condicional,
+A5,252.8,32.0,15.1,12.22,Carne vacuna (bife)|Tomate|Zanahoria,,no,si,apto,
+A5B,426.2,39.26,27.28,23.04,Carne vacuna (bife)|Zanahoria|Tomate,,no,si,condicional,
+A6,488.5,33.9,59.45,14.9,Cebolla,,si,si,condicional,
+A7,179.8,34.76,5.48,2.94,Berenjena,Berenjena,no,si,apto,
+A8,556.76,44.06,58.3,20.98,Agua,Agua,no,si,no_apto,
+A9,497.7,30.17,33.92,26.74,Zapallito,,si,si,no_apto,condicional
+A9B,424.1,26.32,12.47,30.29,Zapallito|Cebolla,,si,si,condicional,
+A10,553.2,30.92,40.46,31.88,,,si,si,no_apto,condicional
+A11,436.0,40.6,45.7,18.14,Zanahoria,,si,si,condicional,
+A12,407.0,24.58,42.26,15.86,Tomate,,si,no,condicional,
+A13,507.2,30.47,39.65,25.94,Papa|Tomate,,si,si,condicional,
+A14,593.7,33.18,71.82,25.21,,,si,si,condicional,
+A15,382.6,44.34,39.46,11.2,Zanahoria,,no,si,condicional,
+A16,439.6,37.97,52.1,15.1,Cebolla,,si,si,condicional,
+M1,368.5,30.33,29.57,14.32,Queso Port Salut|Tomate,Queso Port Salut,no,si,no_apto,condicional
+M2,319.65,9.5,43.39,14.42,Leche en polvo|Leche descremada,Leche descremada|Leche en polvo,si,indeterminado,no_apto,condicional
+M3,374.7,23.33,3.77,29.56,Jamón cocido|Tomate|Queso Port Salut,Queso Port Salut,no,indeterminado,condicional,
+M4,393.6,23.28,47.3,12.84,,,si,no,condicional,
+M5,384.4,26.79,7.44,28.03,Remolacha,Remolacha,si,si,condicional,
+M6,398.8,19.16,35.68,20.1,Tomate,,si,no,condicional,
+M7,496.8,28.32,37.24,26.52,Polvo de hornear,Polvo de hornear,si,si,condicional,
+M8,251.0,18.34,39.0,2.38,Leche|Cacao,Cacao|Leche,si,indeterminado,condicional,
+M9,354.0,27.12,23.4,16.84,Claras,,si,si,apto,
+M10,297.45,12.4,42.54,14.77,Zanahoria,,si,no,condicional,
+M11,416.4,28.13,27.76,21.67,Claras,,si,si,condicional,
+M12,490.2,31.04,38.88,26.32,Agua,Agua,si,si,condicional,
+M13,342.8,21.74,38.2,12.64,,,si,no,condicional,
+M14,381.8,11.28,59.24,11.54,,,si,no,no_apto,condicional
+M15,345.8,21.21,28.05,16.6,,,no,no,condicional,
+M16,313.5,12.7,48.75,9.85,Leche|Polvo de hornear,Leche|Polvo de hornear,si,indeterminado,no_apto,condicional
+C1,174.8,17.3,11.44,12.04,Espinaca|Champiñones|Zanahoria|Cebolla,,si,no,apto,
+C2,405.1,33.45,49.0,14.65,Zanahoria,,si,si,condicional,
+C3,421.5,19.12,48.81,22.18,Zanahoria|Cebolla,,si,no,no_apto,condicional
+C4,412.2,36.95,41.96,15.71,Zanahoria,,no,si,condicional,
+C5,367.2,42.15,42.6,3.99,Papa,,no,si,apto,
+C6,409.9,19.39,73.66,4.2,Cebolla|Papa,,si,no,condicional,
+C7,568.0,18.9,73.42,22.46,Tomate,,si,no,condicional,
+C8,323.0,22.65,5.78,23.25,Tomate,,si,no,condicional,
+C9,470.8,45.6,43.43,15.0,Berenjena,Berenjena,no,si,condicional,
+C9B,454.4,39.22,39.21,20.99,Tomate|Zanahoria,,no,si,condicional,
+C10,388.8,41.14,43.31,16.94,Zanahoria,,si,si,condicional,
+C11,330.9,33.81,57.91,7.22,Zanahoria,,si,si,condicional,
+C11B,491.9,37.18,73.13,12.7,Batata,,si,si,condicional,
+C12,345.2,22.45,25.84,18.11,Berenjena|Espinaca|Rebozador,Berenjena|Rebozador,si,indeterminado,no_apto,
+C12B,581.6,39.37,17.65,40.4,Espinaca,,si,si,condicional,
+C13,240.2,20.86,65.55,0.95,Zanahoria|Cebolla,,si,no,condicional,
+C13B,420.6,33.06,61.3,17.4,Zanahoria|Cebolla,,si,si,condicional,
+C14,444.6,42.78,32.52,20.3,,,si,si,condicional,
+C15,516.5,28.13,72.08,19.52,Zanahoria,,si,si,condicional,
+C16,638.4,41.27,53.56,32.66,Espinaca|Agua,Agua,si,si,condicional,

@@ -1,0 +1,170 @@
+referenciaComposicion,alimento,campo,valor,origen,formula,fuente,detalle
+aceite,Aceite,hidratosTotales_g,0,directo,,"ARGENFOODS; Referencia: aceite de canola; 0,92 g/ml supuesto",Valor ya cargado y verificado con ARGENFOODS
+aceite,Aceite,hidratosDisponibles_g,0,directo SARA 2 (otra fuente),,"tabla 10.A, p. 100 (archivo SARA2_03_aceites_semillas_otros.pdf, p. 1)",Hidrato disponible informado directamente por SARA 2. Fuente de la celda: rótulos y otras fuentes
+aceite,Aceite,fibra_g,0,directo SARA 2 (otra fuente),,"tabla 10.A, p. 100 (archivo SARA2_03_aceites_semillas_otros.pdf, p. 1)",Fuente de la celda: rótulos y otras fuentes
+aceitunas,Aceitunas,hidratosTotales_g,4,directo,,"ARGENFOODS; ver denominación original; Aceituna verde, pulpa, encurtid","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+acelga,Acelga,hidratosDisponibles_g,0.4,directo,,"Vegetales.pdf, Nº 494, «Acelga, hoja»","ARGENFOODS: totales = 100 − (agua + proteína + lípidos + cenizas). Disponibles = 100 − (agua + proteína + lípidos + fibra dietaria + cenizas). Es decir, totales − fibra = disponibles (notas 1 y 2 al pie de las tablas)."
+acelga,Acelga,fibra_g,3.9,directo,,"Vegetales.pdf, Nº 494, «Acelga, hoja»",
+acelga,Acelga,hidratosTotales_g,4.3,calculado,disponibles 0.4 + fibra 3.9,"Vegetales.pdf, Nº 494, «Acelga, hoja»",La celda de totales está vacía en la fila. Coincide con 100 − (agua + proteína + lípidos + cenizas) de la misma fila.
+agua,Agua,hidratosTotales_g,0,criterio_proyecto,,Criterio del proyecto (aprobado 13/12/2026),
+agua,Agua,hidratosDisponibles_g,0,criterio_proyecto,,Criterio del proyecto (aprobado 13/12/2026),
+agua,Agua,fibra_g,0,criterio_proyecto,,Criterio del proyecto (aprobado 13/12/2026),
+almendras,Almendras,hidratosTotales_g,21.6,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+almendras,Almendras,hidratosDisponibles_g,9.1,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+almendras,Almendras,fibra_g,12.5,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+arroz cocido,Arroz,hidratosDisponibles_g,19.1,directo,,"Cereales.pdf, Nº 2, «Arroz, grano, blanco, pulido, hervido»","ARGENFOODS: totales = 100 − (agua + proteína + lípidos + cenizas). Disponibles = 100 − (agua + proteína + lípidos + fibra dietaria + cenizas). Es decir, totales − fibra = disponibles (notas 1 y 2 al pie de las tablas)."
+arroz cocido,Arroz,fibra_g,0.3,directo,,"Cereales.pdf, Nº 2, «Arroz, grano, blanco, pulido, hervido»",
+arroz cocido,Arroz,hidratosTotales_g,19.4,directo,,"Cereales.pdf, Nº 2, «Arroz, grano, blanco, pulido, hervido»",
+arroz integral cocido,Arroz integral,hidratosTotales_g,25.6,directo,,"tabla 3.A, p. 34 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 9)",
+arroz integral cocido,Arroz integral,hidratosDisponibles_g,24,directo,,"tabla 3.A, p. 34 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 9)",
+arroz integral cocido,Arroz integral,fibra_g,1.6,directo,,"tabla 3.A, p. 34 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 9)",
+atún escurrido,Atún,hidratosTotales_g,0,directo,,"tabla 9.A, p. 95 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 18)",
+atún escurrido,Atún,hidratosDisponibles_g,0,directo,,"tabla 9.A, p. 95 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 18)",
+atún escurrido,Atún,fibra_g,0,directo,,"tabla 9.A, p. 95 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 18)",
+avena,Avena,hidratosDisponibles_g,56.9,directo,,"Cereales.pdf, Nº 4, «Avena, grano, arrollada, cruda»","ARGENFOODS: totales = 100 − (agua + proteína + lípidos + cenizas). Disponibles = 100 − (agua + proteína + lípidos + fibra dietaria + cenizas). Es decir, totales − fibra = disponibles (notas 1 y 2 al pie de las tablas)."
+avena,Avena,fibra_g,10.4,directo,,"Cereales.pdf, Nº 4, «Avena, grano, arrollada, cruda»",
+avena,Avena,hidratosTotales_g,67.3,calculado,disponibles 56.9 + fibra 10.4,"Cereales.pdf, Nº 4, «Avena, grano, arrollada, cruda»",La celda de totales está vacía en la fila. Coincide con 100 − (agua + proteína + lípidos + cenizas) de la misma fila.
+banana,Banana,hidratosTotales_g,23,directo,,"ARGENFOODS; ver denominación original; Banana, pulpa, fresca",Valor ya cargado y verificado con ARGENFOODS
+banana,Banana,hidratosDisponibles_g,20.4,directo SARA 2 (otra fuente),,"tabla 2.A, p. 28 (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 6)",Hidrato disponible informado directamente por SARA 2. Fuente de la celda: ARGENFOODS
+banana,Banana,fibra_g,2.6,directo SARA 2 (otra fuente),,"tabla 2.A, p. 28 (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 6)",Fuente de la celda: USDA
+batata,Batata,hidratosTotales_g,19.8,directo,,"tabla 3.A, p. 36 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 10)",
+batata,Batata,hidratosDisponibles_g,17.1,directo,,"tabla 3.A, p. 36 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 10)",
+batata,Batata,fibra_g,3,directo,,"tabla 3.A, p. 36 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 10)",
+brócoli,Brócoli,hidratosTotales_g,5.5,directo,,"ARGENFOODS; Referencia: tallo de hoja, no floretes; Brócoli, tallo de ","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+calabaza,Calabaza,hidratosTotales_g,9.1,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+calabaza,Calabaza,hidratosDisponibles_g,7.8,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+calabaza,Calabaza,fibra_g,1.3,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+carne picada cruda,Carne picada,hidratosTotales_g,0,directo,,"tabla 7.A, p. 90 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 15)",
+carne picada cruda,Carne picada,hidratosDisponibles_g,0,directo,,"tabla 7.A, p. 90 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 15)",
+carne picada cruda,Carne picada,fibra_g,0,directo,,"tabla 7.A, p. 90 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 15)",
+cebolla,Cebolla,hidratosTotales_g,3.5,directo,,"ARGENFOODS; ver denominación original; Cebolla blanca, bulbo, cruda Al","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+champiñones,Champiñones,hidratosTotales_g,3.3,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+champiñones,Champiñones,hidratosDisponibles_g,2.3,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+champiñones,Champiñones,fibra_g,1,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+choclo cocido,Choclo,hidratosTotales_g,22.3,directo,,"tabla 3.A, p. 40 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 12)",
+choclo cocido,Choclo,hidratosDisponibles_g,20.2,directo,,"tabla 3.A, p. 40 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 12)",
+choclo cocido,Choclo,fibra_g,2.1,directo,,"tabla 3.A, p. 40 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 12)",
+chía,Chía,hidratosTotales_g,42.1,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+chía,Chía,hidratosDisponibles_g,7.7,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+chía,Chía,fibra_g,34.4,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+claras,Claras,hidratosTotales_g,0.7,directo,,"tabla 8.A, p. 93 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 17)",
+claras,Claras,hidratosDisponibles_g,0.7,directo,,"tabla 8.A, p. 93 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 17)",
+claras,Claras,fibra_g,0,directo,,"tabla 8.A, p. 93 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 17)",
+coco rallado,Coco rallado,hidratosTotales_g,47.7,directo,,"tabla 2.A, p. 28 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 6)",
+coco rallado,Coco rallado,hidratosDisponibles_g,43.2,directo,,"tabla 2.A, p. 28 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 6)",
+coco rallado,Coco rallado,fibra_g,4.5,directo,,"tabla 2.A, p. 28 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 6)",
+porotos de soja cocidos,Porotos de soja,hidratosTotales_g,8.4,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+porotos de soja cocidos,Porotos de soja,hidratosDisponibles_g,2.4,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+porotos de soja cocidos,Porotos de soja,fibra_g,6,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+espinaca,Espinaca,hidratosTotales_g,2,directo,,"ARGENFOODS; ver denominación original; Espinaca, hoja, fresca, cruda S","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+fideos de arroz secos,Fideos de arroz,hidratosRotulo_g,75,rotulo,,Rótulo o declaración comercial,Definición no verificada
+frutillas,Frutilla,hidratosTotales_g,8.1,directo,,"ARGENFOODS; ver denominación original; Frutilla pulpa, fresca, cruda F","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+galletas de arroz,Galletas de arroz,hidratosTotales_g,86,directo,,"tabla 3.A, p. 42 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 13)",
+galletas de arroz,Galletas de arroz,hidratosDisponibles_g,83.9,directo,,"tabla 3.A, p. 42 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 13)",
+galletas de arroz,Galletas de arroz,fibra_g,2.1,directo,,"tabla 3.A, p. 42 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 13)",
+garbanzos cocidos,Garbanzos,hidratosTotales_g,20.2,directo,,"ARGENFOODS; ver denominación original; Garbanzo, grano entero, seco, h","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+granola sin TACC,Granola sin TACC,hidratosRotulo_g,34,rotulo,,Rótulo o declaración comercial,Definición no verificada
+harina de arroz,Harina de arroz,hidratosTotales_g,80.1,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina de arroz,Harina de arroz,hidratosDisponibles_g,77.7,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina de arroz,Harina de arroz,fibra_g,2.4,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina de garbanzos,Harina de garbanzos,hidratosTotales_g,57.8,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina de garbanzos,Harina de garbanzos,hidratosDisponibles_g,47,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina de garbanzos,Harina de garbanzos,fibra_g,10.8,directo,,"tabla 3.A, p. 46 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 15)",
+harina integral,Harina integral,hidratosDisponibles_g,58.8,directo,,"Cereales.pdf, Nº 34, «Trigo, harina integral»","ARGENFOODS: totales = 100 − (agua + proteína + lípidos + cenizas). Disponibles = 100 − (agua + proteína + lípidos + fibra dietaria + cenizas). Es decir, totales − fibra = disponibles (notas 1 y 2 al pie de las tablas)."
+harina integral,Harina integral,fibra_g,12.6,directo,,"Cereales.pdf, Nº 34, «Trigo, harina integral»",
+harina integral,Harina integral,hidratosTotales_g,71.4,calculado,disponibles 58.8 + fibra 12.6,"Cereales.pdf, Nº 34, «Trigo, harina integral»",La celda de totales está vacía en la fila. Coincide con 100 − (agua + proteína + lípidos + cenizas) de la misma fila.
+huevo,Huevo,hidratosTotales_g,0.4,directo,,"ARGENFOODS; ver denominación original; Huevo de gallina, ent",Valor ya cargado y verificado con ARGENFOODS
+huevo,Huevo,hidratosDisponibles_g,0.4,directo SARA 2 (otra fuente),,"tabla 8.A, p. 93 (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 17)",Hidrato disponible informado directamente por SARA 2. Fuente de la celda: ARGENFOODS
+huevo,Huevo,fibra_g,0,directo SARA 2 (otra fuente),,"tabla 8.A, p. 93 (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 17)",Fuente de la celda: USDA
+jamón cocido,Jamón cocido,hidratosTotales_g,1.1,calculado,disponibles + fibra (SARA 2: disponibles = totales − fibra),"tabla 7.A, p. 84 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 12)","La celda de totales está vacía en el original. Se reconstruye con la identidad documentada por SARA 2, misma fila."
+jamón cocido,Jamón cocido,hidratosDisponibles_g,1,directo,,"tabla 7.A, p. 84 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 12)",
+jamón cocido,Jamón cocido,fibra_g,0.1,directo,,"tabla 7.A, p. 84 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 12)",
+leche,Leche,hidratosTotales_g,4.8,directo,,"tabla 4.A, p. 66 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 3)",
+leche,Leche,hidratosDisponibles_g,4.8,directo,,"tabla 4.A, p. 66 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 3)",
+leche,Leche,fibra_g,0,directo,,"tabla 4.A, p. 66 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 3)",
+lechuga,Lechuga,hidratosTotales_g,2.8,directo,,"tabla 1.A, p. 22 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 3)",
+lechuga,Lechuga,hidratosDisponibles_g,1.4,directo,,"tabla 1.A, p. 22 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 3)",
+lechuga,Lechuga,fibra_g,1.4,directo,,"tabla 1.A, p. 22 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 3)",
+lentejas cocidas,Lentejas,hidratosTotales_g,20.1,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+lentejas cocidas,Lentejas,hidratosDisponibles_g,12.2,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+lentejas cocidas,Lentejas,fibra_g,7.9,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+levadura seca,Levadura seca,hidratosTotales_g,41.2,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+levadura seca,Levadura seca,hidratosDisponibles_g,14.3,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+levadura seca,Levadura seca,fibra_g,26.9,directo,,"tabla 3.A, p. 48 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 16)",
+limón,Limón,hidratosTotales_g,8.7,directo,,"ARGENFOODS; ver denominación original; Limón, pulpa, fresco Citrus lim","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+manzana,Manzana,hidratosTotales_g,14.9,directo,,"ARGENFOODS; ver denominación original; Manzana, pulpa, fresca, cruda M","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+masa de tarta,Masa de tarta,hidratosTotales_g,49.4,directo,,"tabla 3.A, p. 50 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 17)",
+masa de tarta,Masa de tarta,hidratosDisponibles_g,47.6,directo,,"tabla 3.A, p. 50 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 17)",
+masa de tarta,Masa de tarta,fibra_g,1.7,directo,,"tabla 3.A, p. 50 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 17)",
+merluza cocida,Merluza,hidratosTotales_g,0,directo,,"tabla 9.A, p. 97 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 19)",
+merluza cocida,Merluza,hidratosDisponibles_g,0,directo,,"tabla 9.A, p. 97 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 19)",
+merluza cocida,Merluza,fibra_g,0,directo,,"tabla 9.A, p. 97 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 19)",
+morrón,Morrón,hidratosTotales_g,6,directo,,"tabla 1.A, p. 18 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 1)",
+morrón,Morrón,hidratosDisponibles_g,3.9,directo,,"tabla 1.A, p. 18 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 1)",
+morrón,Morrón,fibra_g,2.1,directo,,"tabla 1.A, p. 18 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 1)",
+mozzarella,Mozzarella,hidratosTotales_g,3.3,directo,,ARGENFOODS; ver denominación original; Queso mozarella; Leche.pdf; 1; ,"Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+nueces,Nueces,hidratosTotales_g,13.2,directo,,"ARGENFOODS; ver denominación original; Nuez, pepita Juglans regia; Veg","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+palta,Palta,hidratosTotales_g,3.3,directo,,"ARGENFOODS; ver denominación original; Palta, pulpa, fresca Persea gra","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+pan integral,Pan integral,hidratosTotales_g,52.4,directo,,ARGENFOODS Cereales.pdf código 43; aproximación pan negro,"Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+pan sin TACC,Pan sin TACC,hidratosRotulo_g,44,rotulo,,Rótulo o declaración comercial,Definición no verificada
+papa,Papa,hidratosTotales_g,19.3,directo,,"tabla 3.A, p. 54 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 19)",
+papa,Papa,hidratosDisponibles_g,16.9,directo,,"tabla 3.A, p. 54 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 19)",
+papa,Papa,fibra_g,2.4,directo,,"tabla 3.A, p. 54 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 19)",
+pasta de maní,Pasta de maní sin azúcar,hidratosTotales_g,24,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+pasta de maní,Pasta de maní sin azúcar,hidratosDisponibles_g,18.3,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+pasta de maní,Pasta de maní sin azúcar,fibra_g,5.7,directo,,"tabla 11.A, p. 102 impresa (archivo SARA2_03_aceites_semillas_otros.pdf, p. 2)",
+pepino,Pepino,hidratosTotales_g,2.7,directo,,"ARGENFOODS; ver denominación original; Pepino, pulpa, fresco",Valor ya cargado y verificado con ARGENFOODS
+pepino,Pepino,hidratosDisponibles_g,2,directo SARA 2 (otra fuente),,"tabla 1.A, p. 24 (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",Hidrato disponible informado directamente por SARA 2. Fuente de la celda: USDA
+pepino,Pepino,fibra_g,0.7,directo SARA 2 (otra fuente),,"tabla 1.A, p. 24 (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",Fuente de la celda: USDA
+pollo cocido,Pollo,hidratosTotales_g,0,directo,,"tabla 7.A, p. 88 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 14)",
+pollo cocido,Pollo,hidratosDisponibles_g,0,directo,,"tabla 7.A, p. 88 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 14)",
+pollo cocido,Pollo,fibra_g,0,directo,,"tabla 7.A, p. 88 impresa (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 14)",
+porotos cocidos,Porotos colorados,hidratosTotales_g,25.1,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+porotos cocidos,Porotos colorados,hidratosDisponibles_g,18.8,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+porotos cocidos,Porotos colorados,fibra_g,6.3,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+premezcla sin TACC,Premezcla sin TACC,hidratosTotales_g,83.5,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+premezcla sin TACC,Premezcla sin TACC,hidratosDisponibles_g,82.5,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+premezcla sin TACC,Premezcla sin TACC,fibra_g,1,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+queso untable,Queso untable,hidratosTotales_g,3.9,directo,,"ARGENFOODS; referencia queso crema entero; Queso crema, ente",Valor ya cargado y verificado con ARGENFOODS
+queso untable,Queso untable,hidratosDisponibles_g,3.9,directo SARA 2 (otra fuente),,"tabla 6.A, p. 76 (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 8)",Hidrato disponible informado directamente por SARA 2. Fuente de la celda: ARGENFOODS
+queso untable,Queso untable,fibra_g,0,directo SARA 2 (otra fuente),,"tabla 6.A, p. 76 (archivo SARA2_02_lacteos_carnes_huevos_pescados.pdf, p. 8)",Fuente de la celda: USDA
+quinoa cocida,Quinoa,hidratosTotales_g,21.3,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+quinoa cocida,Quinoa,hidratosDisponibles_g,18.5,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+quinoa cocida,Quinoa,fibra_g,2.8,directo,,"tabla 3.A, p. 56 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 20)",
+quinoa seca,Quinoa,hidratosTotales_g,63.3,directo,,"ARGENFOODS; ver denominación original; Quinua, semilla, cruda Chenopod","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+ricota,Ricota,hidratosTotales_g,4,directo,,ARGENFOODS; ver denominación original; Ricota de leche entera; Leche.p,"Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+rúcula,Rúcula,hidratosTotales_g,3.7,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+rúcula,Rúcula,hidratosDisponibles_g,2.1,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+rúcula,Rúcula,fibra_g,1.6,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+soja texturizada seca,Soja texturizada,hidratosTotales_g,33.9,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+soja texturizada seca,Soja texturizada,hidratosDisponibles_g,16.4,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+soja texturizada seca,Soja texturizada,fibra_g,17.5,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+tofu firme,Tofu,hidratosTotales_g,2.8,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+tofu firme,Tofu,hidratosDisponibles_g,0.5,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+tofu firme,Tofu,fibra_g,2.3,directo,,"tabla 3.A, p. 58 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 21)",
+tomate,Tomate,hidratosTotales_g,4.1,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+tomate,Tomate,hidratosDisponibles_g,2.9,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+tomate,Tomate,fibra_g,1.2,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+tomate triturado,Salsa de tomate,hidratosTotales_g,9,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+tomate triturado,Salsa de tomate,hidratosDisponibles_g,7.1,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+tomate triturado,Salsa de tomate,fibra_g,1.9,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+tomates cherry,Tomates cherry,hidratosTotales_g,4.9,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+tomates cherry,Tomates cherry,hidratosDisponibles_g,3.6,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+tomates cherry,Tomates cherry,fibra_g,1.3,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zanahoria,Zanahoria,hidratosTotales_g,12,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zanahoria,Zanahoria,hidratosDisponibles_g,9.2,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zanahoria,Zanahoria,fibra_g,2.8,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zapallito,Zapallito,hidratosTotales_g,2.4,directo,,"ARGENFOODS; ver denominación original; Zapallito, parte tierna, fresco","Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+zucchini,Zucchini,hidratosTotales_g,3.1,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zucchini,Zucchini,hidratosDisponibles_g,2.1,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+zucchini,Zucchini,fibra_g,1,directo,,"tabla 1.A, p. 26 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 5)",
+queso cremoso,Queso cremoso,hidratosTotales_g,4.2,directo,,ARGENFOODS Leche.pdf código 315,"Definición: por diferencia (nota 1 de ARGENFOODS), incluye la fibra."
+masa de tarta sin TACC,Masa de tarta sin TACC,hidratosRotulo_g,46.67,rotulo,,Rótulo o declaración comercial,Definición no verificada
+salsa de soja sin TACC,Salsa de soja sin TACC,hidratosRotulo_g,7,rotulo,,Rótulo o declaración comercial,Definición no verificada
+yogur alto en proteínas,Yogur alto en proteínas,hidratosRotulo_g,8,rotulo,,Rótulo o declaración comercial,Definición no verificada
+berenjena,Berenjena,hidratosTotales_g,5.5,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+berenjena,Berenjena,hidratosDisponibles_g,2.5,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+berenjena,Berenjena,fibra_g,3,directo,,"tabla 1.A, p. 20 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 2)",
+remolacha,Remolacha,hidratosTotales_g,11.1,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+remolacha,Remolacha,hidratosDisponibles_g,8.3,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
+remolacha,Remolacha,fibra_g,2.8,directo,,"tabla 1.A, p. 24 impresa (archivo SARA2_01_vegetales_frutas_cereales.pdf, p. 4)",
