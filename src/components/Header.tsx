@@ -97,11 +97,11 @@ export const Header: React.FC<HeaderProps> = ({
           isCompact ? 'py-1.5' : 'py-3 sm:py-3.5'
         }`}
       >
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 sm:gap-4 sm:px-6 lg:px-8">
           <a
             href="#inicio"
             onClick={handleBrandClick}
-            className="flex items-center gap-3 text-[#1F4036] no-underline rounded-md py-0.5 pr-2 shrink-0"
+            className="flex min-w-0 items-center gap-2 text-[#1F4036] no-underline rounded-md py-0.5 pr-1 sm:gap-3 sm:pr-2 sm:shrink-0"
           >
             {logoUrl ? (
               <span
@@ -126,20 +126,20 @@ export const Header: React.FC<HeaderProps> = ({
                 className={`font-display font-bold tracking-tight text-[#1F4036] transition-all duration-200 whitespace-nowrap ${
                   isCompact
                     ? 'text-[18px] sm:text-[20px]'
-                    : 'text-[20px] sm:text-[23px]'
+                    : 'text-[18px] sm:text-[23px]'
                 }`}
               >
                 {CONFIG.BRAND.shortTitle}
               </span>
               {!isCompact && (
-                <span className="text-[16px] sm:text-[17px] font-normal text-[#4A5A4E] whitespace-nowrap">
+                <span className="hidden text-[16px] sm:block sm:text-[17px] font-normal text-[#4A5A4E] whitespace-nowrap">
                   {CONFIG.BRAND.shortSubtitle}
                 </span>
               )}
             </span>
           </a>
 
-          <div className="flex items-center gap-4">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-4">
             {isShowcaseView && !isLegalView && (
               <nav
                 aria-label="Navegación principal"
@@ -182,10 +182,11 @@ export const Header: React.FC<HeaderProps> = ({
               <button
                 type="button"
                 onClick={onSignIn}
+                aria-label="Ingresar"
                 className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border-2 border-[#1F4036] bg-[#F8F4E4] px-4 py-2 text-[17px] font-bold text-[#1F4036] transition-colors hover:bg-[#1F4036] hover:text-[#F8F4E4] whitespace-nowrap shrink-0"
               >
                 <LogIn className="h-4 w-4 shrink-0" aria-hidden="true" />
-                <span>Ingresar</span>
+                <span className="hidden sm:inline">Ingresar</span>
               </button>
             )}
 
