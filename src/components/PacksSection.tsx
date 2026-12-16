@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw } from 'lucide-react';
+import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw, CalendarDays, MonitorSmartphone, LockKeyhole } from 'lucide-react';
 import { ComparacionEconomica } from './ComparacionEconomica';
 import { mensajeRecomendacion, recomendarPack } from '../utils/comparacionPacks';
 import {
@@ -89,7 +89,7 @@ export const PacksSection: React.FC = () => {
     if (!container || !middleCard) return;
 
     const centerMiddleCard = () => {
-      if (window.innerWidth < 768) {
+      if (window.innerWidth < 1024) {
         const targetScrollLeft =
           middleCard.offsetLeft -
           (container.clientWidth - middleCard.clientWidth) / 2;
@@ -104,7 +104,7 @@ export const PacksSection: React.FC = () => {
 
   const handleCarouselScroll = () => {
     const container = carouselRef.current;
-    if (!container || window.innerWidth >= 768) return;
+    if (!container || window.innerWidth >= 1024) return;
     const children = Array.from(container.children) as HTMLElement[];
     const containerCenter = container.scrollLeft + container.clientWidth / 2;
 
@@ -269,14 +269,13 @@ export const PacksSection: React.FC = () => {
             Elegí el pack que mejor acompaña tus consultas
           </h2>
           <p className="mt-3 text-[17px] leading-[1.6] text-[#4A5A4E]">
-            Cada pack se paga por mes. Los recursos son digitales, se ven dentro
-            de la microapp con la cuenta del usuario y no se descargan.
+            Tres packs acumulativos con precio mensual. Cada uno incluye al anterior.
           </p>
         </div>
 
         {/* Controles táctiles para carrusel móvil */}
         <div
-          className="mt-10 flex items-center justify-center gap-2 md:hidden"
+          className="mt-10 flex items-center justify-center gap-2 lg:hidden"
           role="tablist"
           aria-label="Navegar entre packs en celular"
         >
@@ -302,7 +301,7 @@ export const PacksSection: React.FC = () => {
         <div
           ref={carouselRef}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 md:mt-12 md:grid md:grid-cols-[1fr_1.12fr_1fr] md:items-stretch md:gap-6 md:overflow-visible md:px-0 md:pb-0"
+          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 lg:mt-12 lg:grid lg:grid-cols-[1fr_1.12fr_1fr] lg:items-stretch lg:gap-6 lg:overflow-visible lg:px-0 lg:pb-0"
         >
           {CONFIG.PACKS.map((pack) => {
             const isMiddle = pack.featured;
@@ -326,10 +325,10 @@ export const PacksSection: React.FC = () => {
                     openPackInLadder(pack.id);
                   }
                 }}
-                className={`pack-card-tilt flex shrink-0 snap-center cursor-pointer flex-col rounded-2xl p-6 text-left md:w-auto md:max-w-none ${
+                className={`pack-card-tilt flex shrink-0 snap-center cursor-pointer flex-col rounded-2xl p-6 text-left lg:w-auto lg:max-w-none ${
                   isMiddle
-                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[3px] border-[#932741] bg-[#FBE9C0] shadow-md md:my-0 md:px-7 md:py-9'
-                    : 'my-2 w-[82vw] max-w-[348px] border border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm md:my-5 md:py-7'
+                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[3px] border-[#932741] bg-[#FBE9C0] shadow-md lg:my-0 lg:px-7 lg:py-9'
+                    : 'my-2 w-[82vw] max-w-[348px] border border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm lg:my-5 lg:py-7'
                 }`}
               >
                 <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
@@ -368,26 +367,54 @@ export const PacksSection: React.FC = () => {
                   </p>
                 )}
 
-                <p className="mt-4 text-[22px] font-bold tabular-nums text-[#1A2B26]">
-                  {formatArsPrice(pack.price)}
+                <p className="mt-3 text-[15px] leading-[1.55] text-[#1A2B26]">
+                  {pack.description}
                 </p>
+                {pack.incluye && (
+                  <p
+                    data-testid="incluye-pack"
+                    className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
+                  >
+                    {pack.incluye}
+                  </p>
+                )}
 
-                <div
-                  className="my-4 h-[2px] w-12 bg-[#E8742A]"
-                  aria-hidden="true"
-                />
+                <div className="mt-auto pt-5">
+                  <p className="text-[24px] font-bold tabular-nums text-[#1A2B26]">
+                    {formatArsPrice(pack.price)}
+                  </p>
 
-                <p className="text-[17px] font-bold text-[#1F4036]">
-                  Recursos: {pack.resourcesLabel}
-                </p>
+                  <div
+                    className="my-3 h-[2px] w-12 bg-[#E8742A]"
+                    aria-hidden="true"
+                  />
 
-                <p className="mt-3 text-[15px] leading-[1.5] text-[#4A5A4E]">
-                  Membresía mensual · Acceso online dentro de la microapp
-                </p>
+                  <p className="text-[17px] font-bold text-[#1F4036]">
+                    Recursos: {pack.resourcesLabel}
+                  </p>
+                </div>
               </article>
             );
           })}
         </div>
+
+        {/* Franja informativa común: única aparición de las condiciones de acceso dentro de la sección de packs */}
+        <ul
+          data-testid="franja-comun"
+          aria-label="Condiciones comunes a todos los packs"
+          className="mx-auto mt-8 flex max-w-5xl flex-col items-center justify-center gap-x-10 gap-y-3 text-[#1F4036] sm:flex-row sm:flex-wrap lg:flex-nowrap"
+        >
+          {[
+            { Icono: CalendarDays, texto: 'Membresía mensual' },
+            { Icono: MonitorSmartphone, texto: 'Acceso online dentro de la plataforma' },
+            { Icono: LockKeyhole, texto: 'Recursos digitales no descargables' },
+          ].map(({ Icono, texto }) => (
+            <li key={texto} className="flex items-center gap-2.5 text-[16px] font-bold leading-snug sm:text-[17px]">
+              <Icono className="h-5 w-5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+              <span>{texto}</span>
+            </li>
+          ))}
+        </ul>
 
         {/* a) Mini cuestionario Encontrá tu pack */}
         <div id="encontra-tu-pack" className="mt-14 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
@@ -584,15 +611,6 @@ export const PacksSection: React.FC = () => {
                 3. Pack Integral · 50 recursos, más el acceso a Calendu ·{' '}
                 {formatArsPrice(integralPack.price)}
               </span>
-              <span
-                className={`block text-[15px] ${
-                  activeLadderId === 'integral'
-                    ? 'text-[#FBE9C0]'
-                    : 'text-[#4A5A4E]'
-                }`}
-              >
-                Membresía mensual · Acceso online dentro de la microapp
-              </span>
             </button>
 
             <div className="mt-3 rounded-xl border-2 border-[#932741] bg-[#FBE9C0] p-4 sm:p-5">
@@ -610,15 +628,6 @@ export const PacksSection: React.FC = () => {
                   2. Pack Educativo · 37 recursos ·{' '}
                   {formatArsPrice(educativoPack.price)}
                 </span>
-                <span
-                  className={`block text-[15px] ${
-                    activeLadderId === 'educativo'
-                      ? 'text-[#FBE9C0]'
-                      : 'text-[#4A5A4E]'
-                  }`}
-                >
-                  Membresía mensual · Acceso online dentro de la microapp
-                </span>
               </button>
 
               <div className="mt-3 rounded-xl border border-[#1F4036]/40 bg-[#F8F4E4] p-3.5">
@@ -635,15 +644,6 @@ export const PacksSection: React.FC = () => {
                   <span className="block text-[17px] font-bold">
                     1. Pack Básico · 15 recursos ·{' '}
                     {formatArsPrice(basicoPack.price)}
-                  </span>
-                  <span
-                    className={`block text-[15px] ${
-                      activeLadderId === 'basico'
-                        ? 'text-[#F8F4E4]'
-                        : 'text-[#4A5A4E]'
-                    }`}
-                  >
-                    Membresía mensual · Acceso online dentro de la microapp
                   </span>
                 </button>
               </div>
@@ -686,11 +686,12 @@ export const PacksSection: React.FC = () => {
             <p className="mt-2 text-[17px] leading-[1.6] text-[#1A2B26]">
               {activeLadderPack.description}
             </p>
+            {activeLadderPack.incluye && (
+              <p className="mt-2 text-[17px] font-bold leading-[1.6] text-[#1F4036]">
+                {activeLadderPack.incluye}
+              </p>
+            )}
 
-            <p className="mt-2 text-[15px] text-[#4A5A4E]">
-              Membresía mensual · Acceso online dentro de la microapp · Los
-              recursos son digitales y no se descargan.
-            </p>
 
             {activeLadderPack.itemGroups ? (
               <div

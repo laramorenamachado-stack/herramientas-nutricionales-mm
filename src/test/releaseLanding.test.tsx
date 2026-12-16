@@ -265,3 +265,68 @@ describe('Release: Sobre Morena, FAQ, CTA final y pie', () => {
     expect(fuente('src/components/ComparacionEconomica.tsx')).toMatch(/motion-reduce:/);
   });
 });
+
+describe('Release V1.1: tarjetas de packs, franja común y terminología', () => {
+  it('V1. Las tres tarjetas no repiten «Membresía mensual · Acceso online…» y conservan precio, recursos y descripción', () => {
+    montar();
+    const tarjetas = document.querySelectorAll('#packs article[aria-label]');
+    expect(tarjetas.length).toBeGreaterThanOrEqual(3);
+    const cartas = [...document.querySelectorAll('#packs article')].filter((a) => /Pack (Básico|Educativo|Integral)/.test(a.querySelector('h3')?.textContent ?? ''));
+    expect(cartas).toHaveLength(3);
+    cartas.forEach((c) => {
+      expect(c.textContent).not.toMatch(/Membresía mensual|Acceso online|no se descargan/);
+      expect(c.querySelector('img, [class*="aspect-[4/3]"]')).not.toBeNull();
+    });
+    expect(cartas[0]).toHaveTextContent('$40.000 por mes');
+    expect(cartas[0]).toHaveTextContent('Recursos: 15');
+    expect(cartas[1]).toHaveTextContent('$80.000 por mes');
+    expect(cartas[1]).toHaveTextContent('Recursos: 37');
+    expect(cartas[2]).toHaveTextContent('$160.000 por mes');
+    expect(cartas[2]).toHaveTextContent('Recursos: 50');
+  });
+
+  it('V2. Incluye todo el Pack Básico (Educativo) y todo el Educativo con Calendu (Integral), sin etiquetas de popularidad', () => {
+    montar();
+    const incluyes = screen.getAllByTestId('incluye-pack').map((n) => n.textContent);
+    expect(incluyes).toEqual(['Incluye todo el Pack Básico.', 'Incluye todo el Pack Educativo y el acceso a Calendu.']);
+    expect(document.getElementById('packs')!.textContent).not.toMatch(/más vendido|más elegido|el preferido/i);
+  });
+
+  it('V3. Una sola franja común con tres conceptos, ubicada después de las tarjetas y antes de «Cada pack incluye el anterior»', () => {
+    montar();
+    const franjas = screen.getAllByTestId('franja-comun');
+    expect(franjas).toHaveLength(1);
+    expect(franjas[0].querySelectorAll('li')).toHaveLength(3);
+    expect(franjas[0].querySelectorAll('svg')).toHaveLength(3);
+    expect(franjas[0]).toHaveTextContent('Membresía mensual');
+    expect(franjas[0]).toHaveTextContent('Acceso online dentro de la plataforma');
+    expect(franjas[0]).toHaveTextContent('Recursos digitales no descargables');
+    const packs = document.getElementById('packs')!;
+    expect(packs.textContent!.match(/Acceso online dentro de la plataforma/g)).toHaveLength(1);
+    const escalera = [...packs.querySelectorAll('h2, h3')].find((h) => /Cada pack incluye el anterior/.test(h.textContent ?? ''));
+    expect(escalera).toBeTruthy();
+    expect(franjas[0].compareDocumentPosition(escalera!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(franjas[0].querySelector('button, a')).toBeNull();
+  });
+
+  it('V4. «microapp» no aparece en los textos comerciales visibles de la landing ni en la FAQ', () => {
+    const { container } = montar();
+    expect(container.textContent).not.toMatch(/microapp/i);
+    expect(JSON.stringify(CONFIG.FAQ_ITEMS)).not.toMatch(/microapp/i);
+    expect(fuente('src/components/PreviewToolsSection.tsx')).not.toMatch(/microapp/i);
+    expect(fuente('src/components/ProtectedResourceViewer.tsx')).not.toMatch(/microapp/i);
+  });
+
+  it('V5. La FAQ de destinatarios reconoce a otros profesionales de la salud y mantiene la verificación de matrícula', () => {
+    const item = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Para quién es la membresía?');
+    expect(item?.answer).toMatch(/otros profesionales de la salud/);
+    expect(item?.answer).toMatch(/verifica tu matrícula/);
+  });
+
+  it('V6. El eslogan está centralizado en BRAND.tagline y no hay textos duplicados en el código', () => {
+    expect(CONFIG.BRAND.tagline).toBe('Hecho por y para nutricionistas');
+    for (const f of ['src/App.tsx', 'src/components/Header.tsx', 'src/components/Footer.tsx', 'src/components/PacksSection.tsx']) {
+      expect(fuente(f)).not.toMatch(/Hecho por y para nutricionistas/);
+    }
+  });
+});

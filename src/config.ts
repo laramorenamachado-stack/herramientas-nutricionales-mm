@@ -15,6 +15,8 @@ export interface PackConfig {
   }[];
   /** A quién está orientado el pack. Se muestra bajo el nombre. */
   orientadoA?: string;
+  /** Qué hereda del pack anterior. Se muestra en la tarjeta cuando corresponde. */
+  incluye?: string;
   inheritedLine?: string;
   whyChooseTitle?: string;
   whyChooseItems?: string[];
@@ -229,9 +231,10 @@ export const CONFIG = {
       resourcesCount: 37,
       price: 80000,
       featured: true,
+      incluye: 'Incluye todo el Pack Básico.',
       imageUrl: '/assets/aistudio/Pack_educativo_de_nutrici_n_en_casa_65b23f34.png',
       description:
-        'Veintidós recursos digitales sobre fuentes de nutrientes y patologías, para explicar cada tema con claridad en la consulta. Incluye todo el Pack Básico.',
+        'Veintidós recursos digitales sobre fuentes de nutrientes y patologías, para explicar cada tema con claridad en la consulta.',
       itemGroups: [
         {
           title: 'Fuentes de nutrientes',
@@ -313,6 +316,7 @@ export const CONFIG = {
       resourcesCount: 50,
       price: 160000,
       featured: false,
+      incluye: 'Incluye todo el Pack Educativo y el acceso a Calendu.',
       imageUrl: '/assets/aistudio/Pack_Integral_1200x900_d9b2ad89.png',
       description:
         'Herramientas de educación alimentaria nutricional digitales. Ideal si aún no tenés recursos, si recién te recibís, si comenzás en un lugar nuevo y querés equiparte con algo completo.',
@@ -1110,7 +1114,7 @@ export const CONFIG = {
       group: 'Funcionamiento de la plataforma',
       question: '¿Para quién es la membresía?',
       answer:
-        'Está pensada para profesionales de la nutrición. Antes de habilitar tu acceso, Morena verifica tu matrícula.',
+        'Nació para profesionales de la nutrición y también está orientada a otros profesionales de la salud. Antes de habilitar tu acceso, Morena verifica tu matrícula profesional.',
     },
     {
       group: 'Funcionamiento de la plataforma',
@@ -1152,7 +1156,7 @@ export const CONFIG = {
       group: 'Uso profesional',
       question: '¿Puedo imprimir o descargar los recursos?',
       answer:
-        'No. Los recursos viven dentro de la microapp y no se descargan ni se imprimen. La excepción es el resumen de tu propio Registro de síntomas, que podés imprimir o guardar como PDF para llevarlo a la consulta.',
+        'No. Los recursos viven dentro de la plataforma y no se descargan ni se imprimen. La excepción es el resumen de tu propio Registro de síntomas, que podés imprimir o guardar como PDF para llevarlo a la consulta.',
     },
     {
       group: 'Acceso y pago',

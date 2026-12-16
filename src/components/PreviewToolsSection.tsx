@@ -469,7 +469,7 @@ export const PreviewToolsSection: React.FC<PreviewToolsSectionProps> = ({
                   className="panel-slide max-w-xl rounded-xl border border-[#FBE9C0] bg-[#FBE9C0] px-5 py-3 text-[17px] font-bold text-[#1A2B26]"
                 >
                   Recorrido terminado. Sumate a la lista de espera para acceder
-                  a los recursos completos dentro de la microapp.
+                  a los recursos completos dentro de la plataforma.
                 </p>
               )}
               <WaitlistButton />
