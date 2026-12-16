@@ -190,15 +190,19 @@ describe('registrar', () => {
     expect(screen.getByLabelText('Hora de inicio')).toBeInTheDocument();
   });
 
-  it('U9. Un síntoma se registra sin comida, con «Otro» y su texto', async () => {
+  it('U9. Un síntoma se registra sin comida, con «Otro síntoma» y su texto', async () => {
+    // Adaptada en V2.1: el botón «Otro» con el campo «¿Cuál?» se reemplazó por la tarjeta «Otro síntoma» con el campo
+    // «¿Qué otro síntoma experimentaste?» y el botón «Agregar otro síntoma». La expectativa de fondo es la misma:
+    // sin intensidad no se guarda, y con texto e intensidad queda un registro de síntoma independiente.
     const user = userEvent.setup();
     montar();
     await user.click(screen.getByRole('button', { name: /Registrar síntoma/ }));
-    await user.click(screen.getByRole('button', { name: 'Otro' }));
-    await user.click(screen.getByTestId('intensidad-3'));
+    await user.click(screen.getByTestId('tarjeta-otro-sintoma'));
+    await user.type(screen.getByLabelText('¿Qué otro síntoma experimentaste?'), 'Mareo');
+    await user.click(screen.getByRole('button', { name: 'Agregar otro síntoma' }));
     await user.click(screen.getByRole('button', { name: 'Guardar síntomas' }));
     expect(leer()).toHaveLength(0);
-    await user.type(screen.getByLabelText('¿Cuál?'), 'Mareo');
+    await user.click(screen.getByTestId('intensidad-3'));
     await user.click(screen.getByRole('button', { name: 'Guardar síntomas' }));
     expect(leer()[0]).toMatchObject({ tipo: 'sintoma', sintomas: [{ clave: 'otro', otroTexto: 'Mareo', intensidad: 3 }] });
   });

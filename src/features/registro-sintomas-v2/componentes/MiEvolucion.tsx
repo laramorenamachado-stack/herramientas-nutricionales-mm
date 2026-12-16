@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { BarChart3, ChevronLeft, ChevronRight, FlaskConical, Hourglass, Minus, Sprout } from 'lucide-react';
-import { BRISTOL, INTENSIDADES, SINTOMAS } from '../catalogos';
+import { BRISTOL, INTENSIDADES } from '../catalogos';
 import { generarEjemplo } from '../logica/ejemplo';
 import { diaCorto, diasDeSemana, fechaConAnio, fechaCorta, fechaLarga, hoyIso, lunesDeSemana, rangoDePeriodo, sumarDias } from '../logica/fechas';
 import {
@@ -13,7 +13,8 @@ import {
   type DiaEvolucion,
   type ModoFrecuencia,
 } from '../logica/estadisticas';
-import type { ClaveSintoma, PeriodoClave, Registro, TipoBristol } from '../tipos';
+import { opcionesDeSintomas } from '../logica/sintomas';
+import type { PeriodoClave, Registro, TipoBristol } from '../tipos';
 import { BOTON_PRIMARIO, BOTON_SECUNDARIO, CLASE_CAMPO, Opcion } from '../ui';
 import { IlustracionBristol } from './Bristol';
 import { TarjetaRegistro } from './TarjetaRegistro';
@@ -166,7 +167,7 @@ export function MiEvolucion({ registros: registrosPersonales, ahora = () => new 
   const hoy = hoyIso(ahora());
   const [periodo, setPeriodo] = useState<PeriodoClave>('7');
   const [lunes, setLunes] = useState(() => lunesDeSemana(hoy));
-  const [filtro, setFiltro] = useState<ClaveSintoma | null>(null);
+  const [filtro, setFiltro] = useState<string | null>(null);
   const [modoFrecuencia, setModoFrecuencia] = useState<ModoFrecuencia>('episodios');
   const [diaElegido, setDiaElegido] = useState<string | null>(null);
   const [bristolElegido, setBristolElegido] = useState<TipoBristol | null>(null);
@@ -187,6 +188,7 @@ export function MiEvolucion({ registros: registrosPersonales, ahora = () => new 
   }, [periodo, registros, hoy]);
 
   const resumen = resumenPeriodo(registros, rango);
+  const opcionesSintomas = useMemo(() => opcionesDeSintomas(registros), [registros]);
   const semana = evolucionSemanal(registros, lunes, filtro);
   const frecuencia = frecuenciaSintomas(registros, rango, modoFrecuencia);
   const porDia = deposicionesPorDia(registros, rango);
@@ -334,13 +336,13 @@ export function MiEvolucion({ registros: registrosPersonales, ahora = () => new 
           id="rs2-filtro-sintoma"
           value={filtro ?? ''}
           onChange={(e) => {
-            setFiltro((e.target.value || null) as ClaveSintoma | null);
+            setFiltro(e.target.value || null);
             setDiaElegido(null);
           }}
           className={`${CLASE_CAMPO} mb-3 sm:max-w-xs`}
         >
           <option value="">Todos los síntomas</option>
-          {SINTOMAS.map((s) => (
+          {opcionesSintomas.map((s) => (
             <option key={s.clave} value={s.clave}>
               {s.etiqueta}
             </option>

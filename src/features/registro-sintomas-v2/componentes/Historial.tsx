@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
 import { History, Pencil, Trash2 } from 'lucide-react';
-import { SINTOMAS } from '../catalogos';
+import { claveDeSintoma, opcionesDeSintomas } from '../logica/sintomas';
 import { describirRegistro, TEXTO_TIPO } from '../logica/descripcion';
 import { agruparPorFecha, filtrarRegistros } from '../logica/estadisticas';
 import { diaLargo, fechaCorta, hoyIso, rangoDePeriodo } from '../logica/fechas';
-import type { ClaveSintoma, PeriodoClave, Registro, TipoRegistro } from '../tipos';
+import type { PeriodoClave, Registro, TipoRegistro } from '../tipos';
 import { BOTON_PELIGRO, BOTON_PRIMARIO, BOTON_SECUNDARIO, CLASE_CAMPO, ModalCentrado, Opcion } from '../ui';
 import { FormComida, FormDeposicion, FormSintoma } from './Formularios';
 import { IconoTipo, TarjetaRegistro, COLOR_TIPO } from './TarjetaRegistro';
@@ -38,14 +38,17 @@ export function Historial({ registros, onActualizar, onEliminar, onIrARegistrar,
   const hoy = hoyIso(ahora());
   const [periodo, setPeriodo] = useState<PeriodoClave>('todo');
   const [tipo, setTipo] = useState<TipoRegistro | 'todos'>('todos');
-  const [sintoma, setSintoma] = useState<ClaveSintoma | 'todos'>('todos');
+  const [sintoma, setSintoma] = useState<string>('todos');
   const [pendientes, setPendientes] = useState(soloPendientes);
   const [modal, setModal] = useState<Modal>(null);
 
   const filtrados = useMemo(() => {
-    const base = filtrarRegistros(registros, { rango: rangoDePeriodo(periodo, hoy), tipo, sintoma });
+    // Si el síntoma elegido ya no aparece en ningún registro (por ejemplo, se eliminó), el filtro vuelve a «Todos»
+    const existe = sintoma === 'todos' || registros.some((r) => r.tipo !== 'deposicion' && r.sintomas.some((x) => claveDeSintoma(x) === sintoma));
+    const base = filtrarRegistros(registros, { rango: rangoDePeriodo(periodo, hoy), tipo, sintoma: existe ? sintoma : 'todos' });
     return pendientes ? base.filter((r) => r.tipo === 'comida' && r.evaluacion === 'pendiente') : base;
   }, [registros, periodo, tipo, sintoma, pendientes, hoy]);
+  const opcionesSintomas = useMemo(() => opcionesDeSintomas(registros), [registros]);
   const grupos = agruparPorFecha(filtrados);
   const cantidadPendientes = registros.filter((r) => r.tipo === 'comida' && r.evaluacion === 'pendiente').length;
 
@@ -94,9 +97,9 @@ export function Historial({ registros, onActualizar, onEliminar, onIrARegistrar,
             <label htmlFor="rs2-hist-sintoma" className="mb-1.5 block text-[15px] font-bold">
               Síntoma
             </label>
-            <select id="rs2-hist-sintoma" value={sintoma} onChange={(e) => setSintoma(e.target.value as ClaveSintoma | 'todos')} className={CLASE_CAMPO}>
+            <select id="rs2-hist-sintoma" value={sintoma} onChange={(e) => setSintoma(e.target.value)} className={CLASE_CAMPO}>
               <option value="todos">Todos</option>
-              {SINTOMAS.map((s) => (
+              {opcionesSintomas.map((s) => (
                 <option key={s.clave} value={s.clave}>
                   {s.etiqueta}
                 </option>

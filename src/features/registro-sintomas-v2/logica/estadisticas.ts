@@ -1,5 +1,6 @@
+import { claveDeSintoma } from './sintomas';
 import { nombreSintoma } from '../catalogos';
-import type { ClaveSintoma, Intensidad, Registro, SintomaRegistrado, TipoBristol, TipoRegistro } from '../tipos';
+import type { Intensidad, Registro, SintomaRegistrado, TipoBristol, TipoRegistro } from '../tipos';
 import { diasDeSemana, sumarDias } from './fechas';
 
 /*
@@ -60,11 +61,12 @@ export interface DiaEvolucion {
   registros: Registro[];
 }
 
-export function evolucionSemanal(registros: Registro[], lunes: string, filtro: ClaveSintoma | null): DiaEvolucion[] {
+/** filtro: clave de un síntoma predefinido o de uno personalizado (`otro:<texto normalizado>`), o null para todos. */
+export function evolucionSemanal(registros: Registro[], lunes: string, filtro: string | null): DiaEvolucion[] {
   return diasDeSemana(lunes).map((fecha) => {
     const delDia = registros.filter((r) => r.fecha === fecha);
     const entradas = delDia.flatMap(sintomasDe);
-    const coinciden = filtro ? entradas.filter((s) => s.clave === filtro) : entradas;
+    const coinciden = filtro ? entradas.filter((s) => claveDeSintoma(s) === filtro) : entradas;
     if (coinciden.length > 0) {
       const max = Math.max(...coinciden.map((s) => s.intensidad)) as Intensidad;
       return { fecha, estado: 'con_sintomas' as const, maxIntensidad: max, registros: delDia };
@@ -90,7 +92,7 @@ export interface ItemFrecuencia {
 function etiquetaDe(s: SintomaRegistrado): { clave: string; etiqueta: string } {
   if (s.clave === 'otro') {
     const texto = (s.otroTexto ?? '').trim();
-    return texto ? { clave: `otro:${texto.toLowerCase()}`, etiqueta: texto } : { clave: 'otro', etiqueta: nombreSintoma('otro') };
+    return { clave: claveDeSintoma(s), etiqueta: texto || nombreSintoma('otro') };
   }
   return { clave: s.clave, etiqueta: nombreSintoma(s.clave) };
 }
@@ -156,14 +158,14 @@ export function distribucionBristol(registros: Registro[], rango: Rango): Record
 export interface FiltrosHistorial {
   rango: Rango;
   tipo: TipoRegistro | 'todos';
-  sintoma: ClaveSintoma | 'todos';
+  sintoma: string | 'todos';
 }
 
 export function filtrarRegistros(registros: Registro[], f: FiltrosHistorial): Registro[] {
   return registros.filter((r) => {
     if (!enRango(r, f.rango)) return false;
     if (f.tipo !== 'todos' && r.tipo !== f.tipo) return false;
-    if (f.sintoma !== 'todos' && !sintomasDe(r).some((s) => s.clave === f.sintoma)) return false;
+    if (f.sintoma !== 'todos' && !sintomasDe(r).some((s) => claveDeSintoma(s) === f.sintoma)) return false;
     return true;
   });
 }

@@ -13,6 +13,7 @@ import type {
   UrgenciaClave,
 } from '../tipos';
 import { esFechaIsoValida, esHoraValida, hoyIso } from './fechas';
+import { MAX_PERSONALIZADOS, claveDeSintoma, predefinidoConEseNombre } from './sintomas';
 
 export const MAX_OBSERVACIONES = 500;
 export const MAX_ALIMENTOS = 500;
@@ -74,13 +75,23 @@ function validarSintomas(items: BorradorSintomaItem[], detalle: DetalleSintomas,
     errores.sintomas = 'Elegí al menos un síntoma.';
     return;
   }
+  const vistos = new Set<string>();
+  let personalizados = 0;
   for (const item of items) {
-    if (item.intensidad === null) errores[`intensidad-${item.clave}`] = 'Elegí la intensidad.';
-    if (item.clave === 'otro') {
-      if (item.otroTexto.trim() === '') errores.otro = 'Escribí cuál es el otro síntoma.';
-      else if (item.otroTexto.trim().length > MAX_OTRO_SINTOMA) errores.otro = `Admite hasta ${MAX_OTRO_SINTOMA} caracteres.`;
+    const personalizado = item.clave === 'otro';
+    if (personalizado) {
+      const texto = item.otroTexto.trim();
+      personalizados += 1;
+      if (texto === '') errores.otro = 'Escribí cuál es el otro síntoma.';
+      else if (texto.length > MAX_OTRO_SINTOMA) errores.otro = `Admite hasta ${MAX_OTRO_SINTOMA} caracteres.`;
+      else if (predefinidoConEseNombre(texto)) errores.otro = `«${predefinidoConEseNombre(texto)}» ya está entre los síntomas de la lista. Elegilo ahí.`;
     }
+    const clave = claveDeSintoma(item);
+    if (vistos.has(clave)) errores.sintomas = 'Hay un síntoma repetido. Quitá el duplicado.';
+    vistos.add(clave);
+    if (item.intensidad === null) errores[`intensidad-${clave}`] = 'Elegí la intensidad.';
   }
+  if (personalizados > MAX_PERSONALIZADOS) errores.sintomas = `Podés agregar hasta ${MAX_PERSONALIZADOS} síntomas personalizados por registro.`;
   if (detalle.inicioHora && !esHoraValida(detalle.inicioHora)) errores.inicioHora = 'Escribí la hora con el formato 14:30.';
 }
 

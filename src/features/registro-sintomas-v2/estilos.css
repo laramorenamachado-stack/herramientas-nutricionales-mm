@@ -61,6 +61,26 @@
   animation: mm-rs2-crecer 320ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
 }
 
+/* Despliegue suave de campos opcionales: la altura pasa de 0 a su tamaño natural sin medirla con JavaScript. */
+.mm-rs2-raiz .mm-rs2-desplegable {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 180ms ease;
+}
+
+.mm-rs2-raiz .mm-rs2-desplegable[data-abierto='true'] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.mm-rs2-raiz .mm-rs2-desplegable-interior {
+  min-height: 0;
+  overflow: hidden;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .mm-rs2-raiz .mm-rs2-entrada,
   .mm-rs2-raiz .mm-rs2-pop,
