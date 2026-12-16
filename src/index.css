@@ -17,6 +17,8 @@
   }
 
   html {
+    /* Anclajes y scrollIntoView quedan por debajo de la cabecera fija (altura real publicada por Header) */
+    scroll-padding-top: calc(var(--altura-header, 5.5rem) + 12px);
     scroll-behavior: smooth;
     background-color: #F8F4E4;
     color: #1A2B26;

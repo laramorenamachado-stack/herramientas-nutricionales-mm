@@ -69,6 +69,27 @@ export const Header: React.FC<HeaderProps> = ({
     };
   }, []);
 
+  // Publica la altura real de la cabecera fija para que los anclajes no queden tapados (ver index.css).
+  // Se conserva la mayor altura observada: la cabecera se compacta al bajar y se expande al subir.
+  const headerRef = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    const el = headerRef.current;
+    if (!el) return;
+    let maxima = 0;
+    const publicar = () => {
+      maxima = Math.max(maxima, el.offsetHeight);
+      if (maxima > 0) {
+        // 4 px del desplazamiento superior (top-1) de la cabecera fija
+        document.documentElement.style.setProperty('--altura-header', `${maxima + 4}px`);
+      }
+    };
+    publicar();
+    if (typeof ResizeObserver === 'undefined') return;
+    const observador = new ResizeObserver(publicar);
+    observador.observe(el);
+    return () => observador.disconnect();
+  }, []);
+
   const logoUrl = CONFIG.BRAND.logoImageUrl.trim();
 
   const handleBrandClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -93,6 +114,7 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Cabecera fija sobre fondo crema que se compacta al bajar y vuelve al subir */}
       <header
+        ref={headerRef}
         className={`sticky top-1 z-40 border-b border-[#1F4036]/15 bg-[#F8F4E4] transition-[padding] duration-200 ease-out ${
           isCompact ? 'py-1.5' : 'py-3 sm:py-3.5'
         }`}

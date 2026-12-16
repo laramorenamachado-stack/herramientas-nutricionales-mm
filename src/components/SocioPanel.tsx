@@ -381,9 +381,12 @@ export const SocioPanel: React.FC<SocioPanelProps> = ({
               Consultantes invitados
             </h2>
             <p className="mt-2 text-[17px] leading-[1.6] text-[#4A5A4E]">
-              Podés invitar por correo de Google a tus consultantes sin límite de
-              cupo. Ven los recursos de tu pack mientras tu membresía esté
-              activa.
+              Podés dar acceso, por correo de Google, a tus consultantes para que
+              vean los recursos de tu pack para uso propio. No tiene un costo
+              adicional y depende de que tu membresía esté activa. Son accesos
+              personales de consulta: no son cuentas de profesional, no permiten
+              invitar a otras personas y no autorizan a distribuir los
+              recursos.
             </p>
 
             <form

@@ -23,7 +23,7 @@ export const ComparacionEconomica: React.FC = () => {
     <div
       id="comparacion-economica"
       aria-labelledby="economica-heading"
-      className="section-reveal mt-16 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
+      className="section-reveal mt-16 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
     >
       <p className="text-[17px] font-bold text-[#5F6B31]">Comparación económica</p>
       <h3 id="economica-heading" className="mt-1 font-display text-[24px] font-bold text-[#1F4036] sm:text-[26px]">

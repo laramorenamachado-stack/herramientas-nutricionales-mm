@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowDown, ArrowLeft, Check, ChevronDown, RotateCcw, CalendarDays, MonitorSmartphone, LockKeyhole, CalendarCheck, ExternalLink } from 'lucide-react';
 import { ComparacionEconomica } from './ComparacionEconomica';
 import { mensajeRecomendacion, recomendarPack } from '../utils/comparacionPacks';
+import { recomendarPackQuiz, type RespuestaQuiz } from '../utils/recomendacionQuiz';
 import {
   CONFIG,
   PackConfig,
@@ -70,37 +71,20 @@ export const PacksSection: React.FC = () => {
 
   // a) Mini cuestionario Encontrá tu pack (3 preguntas, no se guarda ni se envía)
   const [quizStep, setQuizStep] = useState<number>(0);
-  const [quizAnswers, setQuizAnswers] = useState<PackId[]>([]);
+  const [quizAnswers, setQuizAnswers] = useState<RespuestaQuiz[]>([]);
+  const tabsRef = useRef<HTMLDivElement | null>(null);
+  const quizRef = useRef<HTMLDivElement | null>(null);
 
   // b/c) Carrusel móvil
-  const [activeMobileIndex, setActiveMobileIndex] = useState(1);
+  // Ningún pack parte con ventaja: el carrusel empieza en el primero y solo el cuestionario cambia el foco.
+  const [activeMobileIndex, setActiveMobileIndex] = useState(0);
 
-  // d) Escalera de packs (al cargar muestra el Pack Educativo)
-  const [activeLadderId, setActiveLadderId] = useState<PackId>('educativo');
+  // d) Escalera de packs (al cargar muestra el primer pack, sin recomendación predeterminada)
+  const [activeLadderId, setActiveLadderId] = useState<PackId>('basico');
 
   // e) Armá tu combinación (50 recursos, solo en memoria)
   const [selectedResourceIds, setSelectedResourceIds] = useState<string[]>([]);
   const [totalAnimKey, setTotalAnimKey] = useState(0);
-
-  // Centrar la tarjeta del medio al cargar en celular
-  useEffect(() => {
-    const container = carouselRef.current;
-    const middleCard = packRefs.current.educativo;
-    if (!container || !middleCard) return;
-
-    const centerMiddleCard = () => {
-      if (window.innerWidth < 1024) {
-        const targetScrollLeft =
-          middleCard.offsetLeft -
-          (container.clientWidth - middleCard.clientWidth) / 2;
-        container.scrollLeft = Math.max(0, targetScrollLeft);
-        setActiveMobileIndex(1);
-      }
-    };
-
-    const raf = requestAnimationFrame(centerMiddleCard);
-    return () => cancelAnimationFrame(raf);
-  }, []);
 
   const handleCarouselScroll = () => {
     const container = carouselRef.current;
@@ -137,6 +121,20 @@ export const PacksSection: React.FC = () => {
     setActiveMobileIndex(index);
   };
 
+  // Lleva a la tarjeta de un pack. En celular y tablet activa antes su pestaña.
+  const irAlPack = (packId: PackId) => {
+    const reduced = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    const behavior: ScrollBehavior = reduced ? 'auto' : 'smooth';
+    if (window.innerWidth < 1024) {
+      scrollToPackIndex(CONFIG.PACKS.findIndex((p) => p.id === packId));
+      tabsRef.current?.scrollIntoView?.({ behavior, block: 'start' });
+    } else {
+      packRefs.current[packId]?.scrollIntoView?.({ behavior, block: 'start' });
+    }
+  };
+
   const openPackInLadder = (packId: PackId) => {
     setActiveLadderId(packId);
     const reduced = window.matchMedia(
@@ -149,15 +147,24 @@ export const PacksSection: React.FC = () => {
     });
   };
 
-  // Lógica del mini cuestionario (empate => Pack Educativo)
-  const handleQuizAnswer = (packId: PackId) => {
-    const nextAnswers = [...quizAnswers.slice(0, quizStep), packId];
+  // Lógica del cuestionario: cada respuesta suma su peso al pack al que apunta
+  const handleQuizAnswer = (opt: {
+    label: string;
+    packId: PackId | null;
+    peso?: number;
+  }) => {
+    const respuesta: RespuestaQuiz = {
+      label: opt.label,
+      packId: opt.packId,
+      peso: opt.peso,
+    };
+    const nextAnswers = [...quizAnswers.slice(0, quizStep), respuesta];
     setQuizAnswers(nextAnswers);
-    if (quizStep < CONFIG.QUIZ_QUESTIONS.length - 1) {
-      setQuizStep(quizStep + 1);
-    } else {
-      setQuizStep(CONFIG.QUIZ_QUESTIONS.length);
-    }
+    setQuizStep(
+      quizStep < CONFIG.QUIZ_QUESTIONS.length - 1
+        ? quizStep + 1
+        : CONFIG.QUIZ_QUESTIONS.length
+    );
   };
 
   const resetQuiz = () => {
@@ -165,43 +172,14 @@ export const PacksSection: React.FC = () => {
     setQuizStep(0);
   };
 
-  const recommendedPack = useMemo<PackConfig>(() => {
-    const scores: Record<PackId, number> = {
-      basico: 0,
-      educativo: 0,
-      integral: 0,
-    };
-    quizAnswers.forEach((p) => {
-      scores[p] += 1;
-    });
-
-    const maxScore = Math.max(scores.basico, scores.educativo, scores.integral);
-    const winners = (['basico', 'educativo', 'integral'] as PackId[]).filter(
-      (id) => scores[id] === maxScore
-    );
-
-    const winnerId: PackId = winners.length > 1 ? 'educativo' : winners[0];
-    return (
-      CONFIG.PACKS.find((p) => p.id === winnerId) || CONFIG.PACKS[1]
-    );
-  }, [quizAnswers]);
-
-  // Explicación del resultado: qué respuestas apuntan al pack sugerido, o si hubo empate
-  const quizScores = quizAnswers.reduce<Record<PackId, number>>(
-    (acc, p) => ({ ...acc, [p]: acc[p] + 1 }),
-    { basico: 0, educativo: 0, integral: 0 }
+  const resultadoQuiz = useMemo(
+    () => recomendarPackQuiz(quizAnswers),
+    [quizAnswers]
   );
-  const quizTopScore = Math.max(...Object.values(quizScores));
-  const quizTie =
-    (['basico', 'educativo', 'integral'] as PackId[]).filter(
-      (id) => quizScores[id] === quizTopScore
-    ).length > 1;
-  const quizMatches = CONFIG.QUIZ_QUESTIONS.flatMap((q, i) => {
-    const opt = q.options.find(
-      (o) => o.packId === quizAnswers[i] && o.packId === recommendedPack.id
-    );
-    return opt ? [opt.label] : [];
-  });
+  const recommendedPack =
+    CONFIG.PACKS.find((p) => p.id === resultadoQuiz.packId) || CONFIG.PACKS[0];
+  const quizTie = resultadoQuiz.empate;
+  const quizMatches = resultadoQuiz.coincidencias;
 
   // e) Armá tu combinación (50 recursos)
   const toggleResource = (id: string) => {
@@ -253,6 +231,32 @@ export const PacksSection: React.FC = () => {
     ? CONFIG.QUIZ_QUESTIONS[quizStep]
     : null;
 
+  // Único destaque de las tarjetas: el pack sugerido, y solo mientras hay un resultado del cuestionario
+  const recommendedId: PackId | null = isQuizResult ? recommendedPack.id : null;
+
+  // Al terminar el cuestionario: lleva al pack sugerido. En celular y tablet activa su pestaña.
+  useEffect(() => {
+    if (!recommendedId) return;
+    const reduced = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches;
+    const behavior: ScrollBehavior = reduced ? 'auto' : 'smooth';
+    const index = CONFIG.PACKS.findIndex((p) => p.id === recommendedId);
+    const raf = requestAnimationFrame(() => {
+      if (window.innerWidth < 1024) {
+        scrollToPackIndex(index);
+        tabsRef.current?.scrollIntoView?.({ behavior, block: 'start' });
+      } else {
+        packRefs.current[recommendedId]?.scrollIntoView?.({
+          behavior,
+          block: 'start',
+        });
+      }
+    });
+    return () => cancelAnimationFrame(raf);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [recommendedId]);
+
   return (
     <section
       id="packs"
@@ -273,202 +277,23 @@ export const PacksSection: React.FC = () => {
           </p>
         </div>
 
-        {/* Controles táctiles para carrusel móvil */}
-        <div
-          className="mt-10 flex items-center justify-center gap-2 lg:hidden"
-          role="tablist"
-          aria-label="Navegar entre packs en celular"
-        >
-          {CONFIG.PACKS.map((pack, idx) => (
-            <button
-              key={pack.id}
-              type="button"
-              role="tab"
-              aria-selected={activeMobileIndex === idx}
-              onClick={() => scrollToPackIndex(idx)}
-              className={`min-h-[48px] rounded-lg px-3.5 py-2 text-[17px] font-bold transition-colors ${
-                activeMobileIndex === idx
-                  ? 'bg-[#1F4036] text-[#F8F4E4]'
-                  : 'border border-[#1F4036]/30 bg-[#F8F4E4] text-[#1F4036]'
-              }`}
-            >
-              {pack.name.replace('Pack ', '')}
-            </button>
-          ))}
-        </div>
-
-        {/* b) y c) Tres tarjetas de packs (sin botón ni enlace debajo; al tocar baja a la escalera) */}
-        <div
-          ref={carouselRef}
-          onScroll={handleCarouselScroll}
-          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-stretch gap-5 overflow-x-auto px-4 pb-4 pt-1 lg:mt-12 lg:grid lg:grid-cols-[1fr_1.12fr_1fr] lg:grid-rows-[1fr_auto] lg:items-stretch lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
-        >
-          {CONFIG.PACKS.map((pack) => {
-            const isMiddle = pack.featured;
-            const imageUrl = pack.imageUrl.trim();
-
-            return (
-              <article
-                key={pack.id}
-                ref={(el) => {
-                  packRefs.current[pack.id] = el;
-                }}
-                aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
-                onClick={() => openPackInLadder(pack.id)}
-                className={`pack-card-tilt flex shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left lg:row-span-2 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
-                  isMiddle
-                    ? 'pack-float-slow w-[88vw] max-w-[384px] border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
-                    : 'my-2 w-[82vw] max-w-[348px] border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm lg:my-0'
-                }`}
-              >
-                <div className="flex flex-1 flex-col">
-                  <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
-                    {imageUrl ? (
-                      <img
-                        src={imageUrl}
-                        alt={pack.imageAlt ?? pack.name}
-                        width={1200}
-                        height={900}
-                        loading="lazy"
-                        decoding="async"
-                        referrerPolicy="no-referrer"
-                        className="block aspect-[4/3] w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
-                        <span className="text-[17px] font-bold text-[#1A2B26]">
-                          Imagen del pack
-                        </span>
-                      </div>
-                    )}
-                  </div>
-
-                  {isMiddle && (
-                    <p className="mb-2 inline-flex w-fit items-center rounded-full bg-[#932741] px-3 py-1 text-[14px] font-bold text-white">
-                      Opción recomendada para ampliar tus recursos educativos
-                    </p>
-                  )}
-                  <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
-                    {pack.name}
-                  </h3>
-
-                  <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
-                    {pack.bajada}
-                  </p>
-                  {pack.orientadoA && (
-                    <p className="mt-2 text-[15px] leading-[1.5] text-[#4A5A4E]">
-                      {pack.orientadoA}
-                    </p>
-                  )}
-
-                  <p className="mt-3 text-[15px] leading-[1.55] text-[#1A2B26]">
-                    {pack.description}
-                  </p>
-                  {pack.incluye && (
-                    <p
-                      data-testid="incluye-pack"
-                      className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
-                    >
-                      {pack.incluye}
-                    </p>
-                  )}
-
-                  {pack.id === 'integral' && (
-                    <div
-                      data-testid="bloque-calendu"
-                      className="mt-3 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5"
-                    >
-                      <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
-                        {CONFIG.CALENDU.kicker}
-                      </p>
-                      <div className="mt-1 flex items-start gap-2">
-                        <CalendarCheck
-                          className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]"
-                          strokeWidth={1.75}
-                          aria-hidden="true"
-                        />
-                        <div>
-                          <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
-                            {CONFIG.CALENDU.title}
-                          </p>
-                          <p className="text-[14px] font-bold leading-snug text-[#1A2B26]">
-                            {CONFIG.CALENDU.subtitle}
-                          </p>
-                        </div>
-                      </div>
-                      <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">
-                        {CONFIG.CALENDU.text}
-                      </p>
-                      <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
-                        {CONFIG.CALENDU.externo}
-                      </p>
-                      <a
-                        href={CONFIG.CALENDU.webUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
-                        className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
-                      >
-                        {CONFIG.CALENDU.webLabel}
-                        <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
-                        <span className="sr-only">(se abre en una pestaña nueva)</span>
-                      </a>
-                    </div>
-                  )}
-                </div>
-
-                <div className="pt-5">
-                  <p className="text-[24px] font-bold tabular-nums text-[#1A2B26]">
-                    {formatArsPrice(pack.price)}
-                  </p>
-
-                  <div
-                    className="my-3 h-[2px] w-12 bg-[#E8742A]"
-                    aria-hidden="true"
-                  />
-
-                  <p className="text-[17px] font-bold text-[#1F4036]">
-                    Recursos: {pack.resourcesLabel}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-
-        {/* Franja informativa común: única aparición de las condiciones de acceso dentro de la sección de packs */}
-        <ul
-          data-testid="franja-comun"
-          aria-label="Condiciones comunes a todos los packs"
-          className="mx-auto mt-8 flex max-w-5xl flex-col items-center justify-center gap-x-10 gap-y-3 text-[#1F4036] sm:flex-row sm:flex-wrap lg:flex-nowrap"
-        >
-          {[
-            { Icono: CalendarDays, texto: 'Membresía mensual' },
-            { Icono: MonitorSmartphone, texto: 'Acceso online a la plataforma' },
-            { Icono: LockKeyhole, texto: 'Recursos digitales no descargables' },
-          ].map(({ Icono, texto }) => (
-            <li key={texto} className="flex items-center gap-2.5 text-[16px] font-bold leading-snug sm:text-[17px]">
-              <Icono className="h-5 w-5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
-              <span>{texto}</span>
-            </li>
-          ))}
-        </ul>
-
-        <p
-          data-testid="nota-franja"
-          className="mx-auto mt-3 max-w-3xl text-center text-[14px] leading-[1.5] text-[#4A5A4E]"
-        >
-          Los materiales educativos no se descargan. Las herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas.
-        </p>
-
         {/* a) Mini cuestionario Encontrá tu pack */}
-        <div id="encontra-tu-pack" className="mt-14 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
+        <div id="encontra-tu-pack" ref={quizRef} className="mt-10 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/55 p-6 sm:p-8">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-[17px] font-bold text-[#5F6B31]">
               Encontrá tu pack
             </p>
             <p className="mt-1 text-[17px] text-[#4A5A4E]">
               Tus respuestas no se guardan ni se envían.
+            </p>
+            <p className="mt-1">
+              <a
+                href="#tarjetas-packs"
+                data-testid="omitir-cuestionario"
+                className="inline-flex min-h-[44px] items-center text-[16px] font-bold text-[#4A5A4E] underline underline-offset-4 hover:text-[#932741]"
+              >
+                Ver todos los packs
+              </a>
             </p>
 
             <div
@@ -508,7 +333,7 @@ export const PacksSection: React.FC = () => {
                   <button
                     key={opt.id}
                     type="button"
-                    onClick={() => handleQuizAnswer(opt.packId)}
+                    onClick={() => handleQuizAnswer(opt)}
                     className="flex min-h-[88px] flex-col justify-center rounded-xl border-2 border-[#1F4036]/25 bg-[#F8F4E4] p-5 text-left transition-colors duration-200 hover:border-[#1F4036] hover:bg-[#FBE9C0]/60 active:scale-[0.99]"
                   >
                     <span className="text-[17px] font-bold leading-[1.5] text-[#1A2B26]">
@@ -554,15 +379,16 @@ export const PacksSection: React.FC = () => {
 
               <div className="mt-4 text-left" data-testid="explicacion-quiz">
                 <p className="text-[17px] font-bold text-[#1F4036]">
-                  Por qué te lo sugerimos
+                  Por qué se ajusta a tus respuestas
                 </p>
-                {quizTie ? (
+                {quizTie && (
                   <p className="mt-1 text-[17px] leading-[1.55] text-[#4A5A4E]">
-                    Tus respuestas se reparten entre packs distintos. Te
-                    sugerimos el {recommendedPack.name}, que incluye todo el Pack
-                    Básico.
+                    Tus respuestas se reparten entre packs distintos. Como los
+                    packs son acumulativos, el {recommendedPack.name} cubre lo
+                    que marcaste en cada uno.
                   </p>
-                ) : (
+                )}
+                {quizMatches.length > 0 && (
                   <ul className="mt-1 list-disc space-y-1 pl-5 text-[17px] leading-[1.55] text-[#4A5A4E]">
                     {quizMatches.map((m) => (
                       <li key={m}>{m}</li>
@@ -574,7 +400,7 @@ export const PacksSection: React.FC = () => {
               <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
                 <button
                   type="button"
-                  onClick={() => openPackInLadder(recommendedPack.id)}
+                  onClick={() => irAlPack(recommendedPack.id)}
                   className="inline-flex min-h-[48px] items-center justify-center rounded-lg bg-[#1F4036] px-6 py-2.5 text-[17px] font-bold text-[#F8F4E4] transition-colors hover:bg-[#1A2B26]"
                 >
                   Ver este pack
@@ -602,11 +428,233 @@ export const PacksSection: React.FC = () => {
           )}
         </div>
 
+        {/* Resultado del cuestionario: único foco sobre las tarjetas */}
+        {recommendedId && (
+          <div
+            role="status"
+            aria-live="polite"
+            data-testid="banner-recomendacion"
+            className="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center text-[17px] text-[#1A2B26] lg:mt-10"
+          >
+            <p>
+              Pack sugerido según tus respuestas:{' '}
+              <strong className="text-[#932741]">{recommendedPack.name}</strong>
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                resetQuiz();
+                quizRef.current?.scrollIntoView?.({
+                  behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+                  block: 'start',
+                });
+              }}
+              className="inline-flex min-h-[44px] items-center gap-2 font-bold text-[#932741] underline underline-offset-4 hover:text-[#1F4036]"
+            >
+              <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>Volver a responder</span>
+            </button>
+          </div>
+        )}
+
+        {/* Controles táctiles para carrusel móvil */}
+        <div
+          ref={tabsRef}
+          className="mt-8 flex items-center justify-center gap-2 lg:hidden"
+          role="tablist"
+          aria-label="Navegar entre packs en celular"
+        >
+          {CONFIG.PACKS.map((pack, idx) => (
+            <button
+              key={pack.id}
+              type="button"
+              role="tab"
+              aria-selected={activeMobileIndex === idx}
+              onClick={() => scrollToPackIndex(idx)}
+              className={`min-h-[48px] rounded-lg px-3.5 py-2 text-[17px] font-bold transition-colors ${
+                activeMobileIndex === idx
+                  ? 'bg-[#1F4036] text-[#F8F4E4]'
+                  : 'border border-[#1F4036]/30 bg-[#F8F4E4] text-[#1F4036]'
+              }`}
+            >
+              {pack.name.replace('Pack ', '')}
+            </button>
+          ))}
+        </div>
+
+        {/* b) y c) Tres tarjetas de packs con la misma jerarquía (sin botón ni enlace debajo; al tocar baja a la escalera) */}
+        <div
+          id="tarjetas-packs"
+          ref={carouselRef}
+          onScroll={handleCarouselScroll}
+          className="no-scrollbar mt-6 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto px-4 pb-4 pt-1 lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
+        >
+          {CONFIG.PACKS.map((pack) => {
+            const isRecommended = recommendedId === pack.id;
+            const imageUrl = pack.imageUrl.trim();
+
+            return (
+              <article
+                key={pack.id}
+                ref={(el) => {
+                  packRefs.current[pack.id] = el;
+                }}
+                aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
+                data-recomendado={isRecommended ? 'true' : undefined}
+                onClick={() => openPackInLadder(pack.id)}
+                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id === 'integral' ? 'lg:row-span-5' : 'lg:row-span-4'} lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                  isRecommended
+                    ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
+                    : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
+                }`}
+              >
+                {/* 1. Fotografía y nombre */}
+                <div>
+                  <div className="mb-5 overflow-hidden rounded-xl border border-[#1F4036]/15">
+                    {imageUrl ? (
+                      <img
+                        src={imageUrl}
+                        alt={pack.imageAlt ?? pack.name}
+                        width={1200}
+                        height={900}
+                        loading="lazy"
+                        decoding="async"
+                        referrerPolicy="no-referrer"
+                        className="block aspect-[4/3] w-full object-cover"
+                      />
+                    ) : (
+                      <div className="flex aspect-[4/3] w-full items-center justify-center border-2 border-dashed border-[#1F4036]/70 bg-[#F8F4E4] p-4 text-center">
+                        <span className="text-[17px] font-bold text-[#1A2B26]">
+                          Imagen del pack
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                  <h3 className="font-display text-[25px] font-bold leading-snug text-[#1F4036]">
+                    {pack.name}
+                    {isRecommended && (
+                      <span className="sr-only"> (pack sugerido según tus respuestas)</span>
+                    )}
+                  </h3>
+                </div>
+
+                {/* 2. Beneficio principal */}
+                <p className="mt-2 text-[17px] leading-[1.5] text-[#4A5A4E]">
+                  {pack.bajada}
+                </p>
+
+                {/* 3 y 4. Precio mensual y cantidad de recursos */}
+                <div className="mt-4">
+                  <p className="text-[24px] font-bold tabular-nums text-[#1A2B26]">
+                    {formatArsPrice(pack.price)}
+                  </p>
+                  <div
+                    className="my-2.5 h-[2px] w-12 bg-[#E8742A]"
+                    aria-hidden="true"
+                  />
+                  <p
+                    data-testid="recursos-pack"
+                    className="text-[17px] font-bold text-[#1F4036]"
+                  >
+                    {pack.resourcesCount} recursos digitales
+                  </p>
+                </div>
+
+                {/* 5 y 6. Descripción breve y recursos acumulativos */}
+                <div className="mt-4">
+                  <p className="text-[15px] leading-[1.55] text-[#1A2B26]">
+                    {pack.description}
+                  </p>
+                  {pack.incluye && (
+                    <p
+                      data-testid="incluye-pack"
+                      className="mt-2 text-[15px] font-bold leading-[1.5] text-[#1F4036]"
+                    >
+                      {pack.incluye}
+                    </p>
+                  )}
+
+                </div>
+
+                {/* 7. Beneficio exclusivo, solo en el Pack Integral */}
+                {pack.id === 'integral' && (
+                  <div
+                    data-testid="bloque-calendu"
+                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5"
+                  >
+                    <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
+                      {CONFIG.CALENDU.kicker}
+                    </p>
+                    <div className="mt-1 flex items-start gap-2">
+                      <CalendarCheck
+                        className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]"
+                        strokeWidth={1.75}
+                        aria-hidden="true"
+                      />
+                      <div>
+                        <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
+                          {CONFIG.CALENDU.title}
+                        </p>
+                        <p className="text-[14px] font-bold leading-snug text-[#1A2B26]">
+                          {CONFIG.CALENDU.subtitle}
+                        </p>
+                      </div>
+                    </div>
+                    <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">
+                      {CONFIG.CALENDU.text}
+                    </p>
+                    <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
+                      {CONFIG.CALENDU.externo}
+                    </p>
+                    <a
+                      href={CONFIG.CALENDU.webUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                    >
+                      {CONFIG.CALENDU.webLabel}
+                      <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <span className="sr-only">(se abre en una pestaña nueva)</span>
+                    </a>
+                  </div>
+                )}
+              </article>
+            );
+          })}
+        </div>
+
+        {/* Franja informativa común: única aparición de las condiciones de acceso dentro de la sección de packs */}
+        <ul
+          data-testid="franja-comun"
+          aria-label="Condiciones comunes a todos los packs"
+          className="mx-auto mt-8 flex max-w-5xl flex-col items-center justify-center gap-x-10 gap-y-3 text-[#1F4036] sm:flex-row sm:flex-wrap lg:flex-nowrap"
+        >
+          {[
+            { Icono: CalendarDays, texto: 'Membresía mensual' },
+            { Icono: MonitorSmartphone, texto: 'Acceso online a la plataforma' },
+            { Icono: LockKeyhole, texto: 'Recursos digitales no descargables' },
+          ].map(({ Icono, texto }) => (
+            <li key={texto} className="flex items-center gap-2.5 text-[16px] font-bold leading-snug sm:text-[17px]">
+              <Icono className="h-5 w-5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+              <span>{texto}</span>
+            </li>
+          ))}
+        </ul>
+
+        <p
+          data-testid="nota-franja"
+          className="mx-auto mt-3 max-w-3xl text-center text-[14px] leading-[1.5] text-[#4A5A4E]"
+        >
+          Los materiales educativos no se descargan. Las herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas.
+        </p>
+
+
         {/* d) Escalera de packs + Panel de detalle + Tabla comparativa */}
         <div
           id="escalera-packs"
           ref={ladderRef}
-          className="section-reveal mt-16 scroll-mt-24 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
+          className="section-reveal mt-16 rounded-2xl border border-[#1F4036]/20 bg-[#F8F4E4] p-6 sm:p-8"
         >
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-3xl">

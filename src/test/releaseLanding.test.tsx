@@ -37,7 +37,8 @@ describe('Release: hero y estructura', () => {
     const eslogan = screen.getByTestId('eslogan-hero');
     expect(eslogan).toHaveTextContent(CONFIG.BRAND.tagline);
     expect(eslogan.compareDocumentPosition(h1) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(screen.getByText('Una membresía de recursos digitales e interactivos para nutricionistas que buscan organizar sus consultas y facilitar la educación alimentaria')).toBeInTheDocument();
+    // Adaptado en V1.3 (§5): el subtítulo incluye «mensual» y al público profesional ampliado.
+    expect(screen.getByText('Una membresía mensual de recursos digitales e interactivos para nutricionistas y otros profesionales de la salud que buscan organizar sus consultas y facilitar la educación alimentaria.')).toBeInTheDocument();
     const inicio = document.getElementById('inicio')!;
     expect(within(inicio).getAllByRole('link', { name: /Sumarme a la lista de espera/ })[0]).toHaveAttribute('href', CONFIG.FORM_URL);
     expect(within(inicio).getByRole('link', { name: 'Ver los packs' })).toHaveAttribute('href', '#packs');
@@ -77,13 +78,16 @@ describe('Release: hero y estructura', () => {
 });
 
 describe('Release: packs, cuestionario y comparaciones', () => {
-  it('R6. Packs: precios sin cambios, Educativo destacado sin afirmaciones de popularidad y con líneas de orientación', () => {
+  // Adaptado en V1.3 (§1 y §3): se elimina la etiqueta de recomendación y el destaque permanente del Educativo,
+  // y las líneas «Orientado a…» se reemplazan por la descripción breve. Se conservan los precios y la ausencia de
+  // afirmaciones de popularidad.
+  it('R6. Packs: precios sin cambios, sin recomendación predeterminada ni afirmaciones de popularidad', () => {
     montar();
     expect(CONFIG.PACKS.map((p) => p.price)).toEqual([40000, 80000, 160000]);
-    expect(screen.getByText('Opción recomendada para ampliar tus recursos educativos')).toBeInTheDocument();
     const packs = document.getElementById('packs')!;
-    expect(packs.textContent).not.toMatch(/más vendido|el preferido|más elegido|los nutricionistas eligen/i);
-    expect(packs.textContent).toContain('Orientado a profesionales que buscan organizar sus consultas');
+    expect(packs.textContent).not.toContain('Opción recomendada para ampliar tus recursos educativos');
+    expect(packs.textContent).not.toMatch(/más vendido|el preferido|más elegido|más popular|los nutricionistas eligen/i);
+    expect(packs.textContent).not.toContain('Orientado a profesionales');
   });
 
   it('R7. Cuestionario: permite volver, explica el resultado y se puede reiniciar', async () => {
@@ -280,18 +284,20 @@ describe('Release V1.1: tarjetas de packs, franja común y terminología', () =>
       expect(c.querySelector('img, [class*="aspect-[4/3]"]')).not.toBeNull();
     });
     expect(cartas[0]).toHaveTextContent('$40.000 por mes');
-    expect(cartas[0]).toHaveTextContent('Recursos: 15');
+    // Adaptado en V1.3 (§3): la cantidad se muestra como «N recursos digitales».
+    expect(cartas[0]).toHaveTextContent('15 recursos digitales');
     expect(cartas[1]).toHaveTextContent('$80.000 por mes');
-    expect(cartas[1]).toHaveTextContent('Recursos: 37');
+    expect(cartas[1]).toHaveTextContent('37 recursos digitales');
     expect(cartas[2]).toHaveTextContent('$160.000 por mes');
-    expect(cartas[2]).toHaveTextContent('Recursos: 50');
+    expect(cartas[2]).toHaveTextContent('50 recursos digitales');
   });
 
   // Adaptado en V1.2: Calendu deja la línea «Incluye» y pasa a un bloque propio del Pack Integral.
   it('V2. Incluye todo el Pack Básico (Educativo) y todo el Educativo con 13 recursos propios (Integral), sin etiquetas de popularidad', () => {
     montar();
     const incluyes = screen.getAllByTestId('incluye-pack').map((n) => n.textContent);
-    expect(incluyes).toEqual(['Incluye todo el Pack Básico.', 'Incluye todo el Pack Educativo, con 13 recursos propios.']);
+    // Adaptado en V1.3 (§3): los textos de «Incluye» son los de la especificación.
+    expect(incluyes).toEqual(['Incluye todo el Pack Básico y 22 recursos propios.', 'Incluye todo el Pack Educativo y 13 recursos propios.']);
     expect(document.getElementById('packs')!.textContent).not.toMatch(/más vendido|más elegido|el preferido/i);
   });
 
@@ -426,9 +432,12 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     expect(bullets).not.toMatch(/toda la plataforma funciona (solo|exclusivamente)/i);
   });
 
+  // Adaptado en V1.3 (§8): se retiró de la respuesta «cuentas adicionales gratuitas» y «acceso ilimitado de terceros»,
+  // que contradecían el panel de socios (las invitaciones existen y los Términos las contemplan). Se conservan las
+  // dos primeras oraciones confirmadas y la ausencia de costo adicional.
   it('W4. FAQ comercial: costo por consultante y cambio de pack con el redactado confirmado, sin automatismos', () => {
     const consultante = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Tengo que pagar un adicional por cada consultante?');
-    expect(consultante?.answer).toBe('No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales. Esto no implica acceso ilimitado de terceros, cuentas adicionales gratuitas ni autorización para distribuir los recursos.');
+    expect(consultante?.answer).toBe('No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales y, si querés, darles acceso a tus consultantes desde tu panel para que los vean para uso propio mientras tu membresía esté activa. Eso no tiene un costo adicional. Los accesos de consultantes son personales y no autorizan a distribuir los recursos.');
     const cambio = CONFIG.FAQ_ITEMS.find((i) => i.question === '¿Puedo cambiar de pack?');
     expect(cambio?.answer).toBe('Sí. Podés solicitar un cambio de pack a través de nuestros canales de contacto. Te informaremos las condiciones correspondientes antes de realizar el cambio.');
     expect(cambio?.answer).not.toMatch(/prorrate|autom[aá]tic/i);
@@ -456,14 +465,15 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     expect(incluye.answer).toMatch(/Calendu es una aplicación externa de gestión de turnos y no se cuenta entre los 50 recursos/);
   });
 
+  // Adaptado en V1.3 (§3): textos del bloque Calendu según la especificación.
   it('W6. Pack Integral: bloque exclusivo de Calendu con los textos confirmados, icono y enlace a la web oficial', () => {
     montar();
     const bloque = screen.getByTestId('bloque-calendu');
     expect(bloque).toHaveTextContent('Beneficio exclusivo');
     expect(bloque).toHaveTextContent('Acceso a Calendu');
     expect(bloque).toHaveTextContent('Gestor de turnos para profesionales de la salud.');
-    expect(bloque).toHaveTextContent('Organizá tus turnos y complementá tus recursos de educación nutricional con una herramienta de gestión profesional.');
-    expect(bloque).toHaveTextContent('Aplicación externa a Herramientas Nutricionales.');
+    expect(bloque).toHaveTextContent('Acceso incluido con la contratación del Pack Integral.');
+    expect(bloque).toHaveTextContent('Aplicación externa a Herramientas Nutricionales MM.');
     expect(bloque.querySelector('svg')).not.toBeNull();
     expect(within(bloque).getByRole('link', { name: /Conocé Calendu/ })).toHaveAttribute('href', 'https://www.calendu.com.ar/');
     const integral = [...document.querySelectorAll('#packs article')].find((a) => a.querySelector('h3')?.textContent === 'Pack Integral')!;
@@ -511,21 +521,18 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     expect(screen.getByTestId('nota-franja')).toHaveTextContent(/herramientas interactivas tienen sus propias funciones, como imprimir o compartir tus registros de síntomas/);
   });
 
+  // Adaptado en V1.3 (§2): la respuesta sobre Calendu define el resultado, por lo que la prueba deja de ser condicional.
   it('W11. Resultado del cuestionario del Integral menciona Calendu como aplicación externa fuera de los 50 recursos', async () => {
     const user = userEvent.setup();
     montar();
     const quiz = within(document.getElementById('encontra-tu-pack')!);
-    // La opción del pack Integral de cada pregunta
-    for (const preg of CONFIG.QUIZ_QUESTIONS) {
-      const opt = preg.options.find((o) => o.packId === 'integral') ?? preg.options[0];
-      await user.click(quiz.getByRole('button', { name: new RegExp(opt.label.slice(0, 14).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')) }));
-    }
+    await user.click(quiz.getByRole('button', { name: /Organizar mi consulta/ }));
+    await user.click(quiz.getByRole('button', { name: /Alimentación general y hábitos/ }));
+    await user.click(quiz.getByRole('button', { name: /Sí, quiero acceder a Calendu/ }));
+    await user.click(quiz.getByRole('button', { name: /Ya atiendo y quiero ordenar mi consulta/ }));
     const resultado = document.getElementById('encontra-tu-pack')!.textContent!;
-    if (/Pack sugerido[\s\S]*Pack Integral/.test(resultado)) {
-      expect(resultado).toMatch(/aplicación externa de gestión de turnos que no se cuenta entre los 50 recursos/);
-    } else {
-      expect(resultado).toMatch(/Pack sugerido/);
-    }
+    expect(resultado).toMatch(/Pack sugerido[\s\S]*Pack Integral/);
+    expect(resultado).toMatch(/aplicación externa de gestión de turnos que no se cuenta entre los 50 recursos/);
   });
 
   it('W12. Nombres de packs definitivos y sin un cuarto pack ni denominaciones anteriores', () => {
@@ -551,13 +558,15 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
     expect(document.body.textContent).not.toContain('[COMPLETAR]');
   });
 
-  it('W15. Las tarjetas ya no son un botón con enlaces dentro, y mantienen el bloque de precio y recursos en una fila propia', () => {
+  // Adaptado en V1.3 (§3): el orden de la tarjeta pasa a ser foto y nombre, beneficio, precio y recursos, y el resto.
+  it('W15. Las tarjetas ya no son un botón con enlaces dentro, y mantienen el precio y los recursos en una fila propia', () => {
     montar();
     const tarjetas = [...document.querySelectorAll('#packs article')].filter((a) => /Pack (Básico|Educativo|Integral)/.test(a.querySelector('h3')?.textContent ?? ''));
     tarjetas.forEach((t) => {
       expect(t.getAttribute('role')).toBeNull();
-      expect(t.children).toHaveLength(2);
-      expect(t.children[1].textContent).toMatch(/por mes[\s\S]*Recursos:/);
+      // El Integral suma una quinta fila con el bloque exclusivo de Calendu
+      expect(t.children).toHaveLength(/Integral/.test(t.querySelector('h3')!.textContent!) ? 5 : 4);
+      expect(t.children[2].textContent).toMatch(/por mes[\s\S]*recursos digitales/);
     });
   });
 });

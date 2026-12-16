@@ -5,6 +5,7 @@ export interface PackConfig {
   resourcesLabel: string;
   resourcesCount: number;
   price: number;
+  /** Obsoleto desde V1.3: ningún pack se destaca por defecto. Se mantiene en false. */
   featured: boolean;
   imageUrl: string;
   /** Texto alternativo descriptivo de la fotografía del pack. */
@@ -71,7 +72,10 @@ export interface QuizQuestion {
   options: {
     id: string;
     label: string;
-    packId: PackConfig['id'];
+    /** Pack al que apunta la respuesta. null: la respuesta no orienta hacia ningún pack. */
+    packId: PackConfig['id'] | null;
+    /** Peso de la respuesta en la recomendación. Por defecto 1. */
+    peso?: number;
   }[];
 }
 
@@ -187,8 +191,8 @@ export const CONFIG = {
     kicker: 'Beneficio exclusivo',
     title: 'Acceso a Calendu',
     subtitle: 'Gestor de turnos para profesionales de la salud.',
-    text: 'Organizá tus turnos y complementá tus recursos de educación nutricional con una herramienta de gestión profesional.',
-    externo: 'Aplicación externa a Herramientas Nutricionales.',
+    text: 'Acceso incluido con la contratación del Pack Integral.',
+    externo: 'Aplicación externa a Herramientas Nutricionales MM.',
     appCtaLabel: 'Acceder a Calendu',
     webLabel: 'Conocé Calendu',
     webUrl: 'https://www.calendu.com.ar/',
@@ -205,7 +209,6 @@ export const CONFIG = {
       id: 'basico',
       name: 'Pack Básico',
       bajada: 'Lo básico para ordenar tu consulta',
-      orientadoA: 'Orientado a profesionales que buscan organizar sus consultas y disponer de herramientas esenciales.',
       resourcesLabel: '15',
       resourcesCount: 15,
       price: 40000,
@@ -214,7 +217,7 @@ export const CONFIG = {
       imageAlt:
         'Tablet apoyada sobre un escritorio que muestra el recurso «Rotulado nutricional: información e ingredientes», con una tabla de información nutricional y la lista de ingredientes, ilustrativas.',
       description:
-        'Quince recursos digitales para usar en consulta desde el primer día. Ideal si querés empezar con lo básico y sumar recursos de a poco.',
+        'Herramientas esenciales para organizar tus consultas y comenzar a utilizar recursos de educación alimentaria desde el primer día.',
       items: [
         'Guías alimentarias',
         'Plato Harvard',
@@ -237,17 +240,16 @@ export const CONFIG = {
       id: 'educativo',
       name: 'Pack Educativo',
       bajada: 'Nutrientes y patologías para explicar con material específico',
-      orientadoA: 'Orientado a profesionales que buscan ampliar sus materiales de educación alimentaria y nutricional.',
       resourcesLabel: '37, los 22 propios más los 15 del Pack Básico',
       resourcesCount: 37,
       price: 80000,
-      featured: true,
-      incluye: 'Incluye todo el Pack Básico.',
+      featured: false,
+      incluye: 'Incluye todo el Pack Básico y 22 recursos propios.',
       imageUrl: '/assets/packs/pack-educativo.webp',
       imageAlt:
         'Tablet apoyada sobre una mesa con alimentos, que muestra el recurso «Fuentes de hierro» con lentejas, garbanzos, tofu, espinaca, quinoa y semillas.',
       description:
-        'Veintidós recursos digitales sobre fuentes de nutrientes y patologías, para explicar cada tema con claridad en la consulta.',
+        'Ampliá tus materiales de educación alimentaria con recursos específicos sobre nutrientes y patologías.',
       itemGroups: [
         {
           title: 'Fuentes de nutrientes',
@@ -329,12 +331,12 @@ export const CONFIG = {
       resourcesCount: 50,
       price: 160000,
       featured: false,
-      incluye: 'Incluye todo el Pack Educativo, con 13 recursos propios.',
+      incluye: 'Incluye todo el Pack Educativo y 13 recursos propios.',
       imageUrl: '/assets/packs/pack-integral.webp',
       imageAlt:
         'Notebook que muestra el recurso «Plato vegetariano» con sus grupos de alimentos y, a su lado, una tablet con una representación conceptual de un gestor de turnos. No es una captura oficial de Calendu.',
       description:
-        'Herramientas de educación alimentaria nutricional digitales. Ideal si aún no tenés recursos, si recién te recibís, si comenzás en un lugar nuevo y querés equiparte con algo completo.',
+        'Una propuesta integral que incorpora vegetarianismo, etapas de la vida y herramientas de gestión profesional.',
       itemGroups: [
         {
           title: 'Vegetariano',
@@ -390,64 +392,91 @@ export const CONFIG = {
   QUIZ_QUESTIONS: [
     {
       id: 'q1',
-      question: '¿En qué etapa estás?',
+      question: '¿Qué necesitás resolver primero?',
       options: [
         {
           id: 'q1-a',
-          label: 'Recién me recibo o empiezo en un lugar nuevo',
-          packId: 'integral',
-        },
-        {
-          id: 'q1-b',
-          label: 'Ya atiendo y quiero ordenar mi consulta',
+          label: 'Organizar mi consulta con herramientas esenciales',
           packId: 'basico',
         },
         {
-          id: 'q1-c',
-          label: 'Ya atiendo y quiero renovar el material',
+          id: 'q1-b',
+          label: 'Explicar nutrientes y patologías con material específico',
           packId: 'educativo',
+        },
+        {
+          id: 'q1-c',
+          label: 'Cubrir vegetarianismo y distintas etapas de la vida',
+          packId: 'integral',
         },
       ],
     },
     {
       id: 'q2',
-      question: '¿Qué querés resolver primero?',
+      question: '¿Qué temas atendés con más frecuencia?',
       options: [
         {
           id: 'q2-a',
-          label: 'Tener lo básico listo',
+          label: 'Alimentación general y hábitos',
           packId: 'basico',
         },
         {
           id: 'q2-b',
-          label: 'Explicar nutrientes y patologías con material específico',
+          label: 'Patologías y deficiencias de nutrientes',
           packId: 'educativo',
         },
         {
           id: 'q2-c',
-          label: 'Equiparme con todo, incluida la agenda de turnos',
+          label: 'Vegetarianismo, embarazo, lactancia, pediatría, menopausia o entrenamiento',
           packId: 'integral',
         },
       ],
     },
     {
       id: 'q3',
-      question: '¿Cuánto material querés tener?',
+      question: '¿Te interesa contar con un gestor de turnos?',
       options: [
         {
           id: 'q3-a',
-          label: 'Pocos recursos para empezar',
-          packId: 'basico',
+          label: 'Sí, quiero acceder a Calendu',
+          packId: 'integral',
+          // Calendu solo se incluye en el Pack Integral: este interés define el resultado.
+          peso: 3,
         },
         {
           id: 'q3-b',
-          label: 'Una selección amplia por tema',
-          packId: 'educativo',
+          label: 'No por ahora',
+          packId: null,
         },
         {
           id: 'q3-c',
-          label: 'Todo junto en un solo pack',
+          label: 'Quiero conocerlo antes de decidir',
+          packId: null,
+        },
+      ],
+    },
+    {
+      id: 'q4',
+      question: '¿En qué etapa profesional estás?',
+      options: [
+        {
+          id: 'q4-a',
+          label: 'Recién me recibo o empiezo en un lugar nuevo',
           packId: 'integral',
+          // La etapa pesa menos que cualquier respuesta sobre recursos: por sí sola no define el pack.
+          peso: 0.5,
+        },
+        {
+          id: 'q4-b',
+          label: 'Ya atiendo y quiero ordenar mi consulta',
+          packId: 'basico',
+          peso: 0.5,
+        },
+        {
+          id: 'q4-c',
+          label: 'Ya atiendo y quiero renovar el material',
+          packId: 'educativo',
+          peso: 0.5,
         },
       ],
     },
@@ -1171,7 +1200,7 @@ export const CONFIG = {
       group: 'Uso profesional',
       question: '¿Tengo que pagar un adicional por cada consultante?',
       answer:
-        'No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales. Esto no implica acceso ilimitado de terceros, cuentas adicionales gratuitas ni autorización para distribuir los recursos.',
+        'No. El valor corresponde a tu membresía mensual y al acceso a los recursos incluidos en el pack contratado. Podés utilizarlos como apoyo durante tus consultas profesionales y, si querés, darles acceso a tus consultantes desde tu panel para que los vean para uso propio mientras tu membresía esté activa. Eso no tiene un costo adicional. Los accesos de consultantes son personales y no autorizan a distribuir los recursos.',
     },
     {
       group: 'Uso profesional',

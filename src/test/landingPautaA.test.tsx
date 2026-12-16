@@ -18,12 +18,13 @@ const fuente = (ruta: string) => fs.readFileSync(path.join(RAIZ, ruta), 'utf8');
 afterEach(() => cleanup());
 
 describe('Landing, Pauta A', () => {
+  // Adaptado en V1.3 (§5): el subtítulo incluye «mensual» y al público profesional ampliado.
   // Adaptado por la especificación del RELEASE FINAL (§7 y §21): nuevo titular y subtítulo exactos, y sin la
   // mención comercial «sin renovación automática». Se conserva el control de un único h1.
   it('A1. Titular y subtítulo: nombran el beneficio y el formato, muestran el precio de entrada y no usan «sin renovación automática» como argumento', () => {
     const app = fuente('src/App.tsx').replace(/\s+/g, ' ');
     expect(app).toMatch(/Menos tiempo preparando materiales\. Más tiempo para tus consultantes\./);
-    expect(app).toMatch(/Una membresía de recursos digitales e interactivos para nutricionistas que buscan organizar sus consultas y facilitar la educación alimentaria/);
+    expect(app).toMatch(/Una membresía mensual de recursos digitales e interactivos para nutricionistas y otros profesionales de la salud que buscan organizar sus consultas y facilitar la educación alimentaria\./);
     expect(app).toMatch(/DATOS_HERO/);
     expect(app).not.toMatch(/sin renovación automática/i);
     expect(app.match(/<h1/g)).toHaveLength(1);

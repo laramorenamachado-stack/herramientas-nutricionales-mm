@@ -556,9 +556,9 @@ export default function App() {
                 </h1>
 
                 <p className="hero-stagger-2 mx-auto mt-3 max-w-2xl text-[17px] leading-[1.55] text-[#F8F4E4] sm:mt-5 sm:text-[19px] lg:mx-0">
-                  Una membresía de recursos digitales e interactivos para
-                  nutricionistas que buscan organizar sus consultas y facilitar
-                  la educación alimentaria
+                  Una membresía mensual de recursos digitales e interactivos para
+                  nutricionistas y otros profesionales de la salud que buscan
+                  organizar sus consultas y facilitar la educación alimentaria.
                 </p>
 
                 <div className="hero-stagger-3 mt-5 flex flex-col items-center gap-3 sm:mt-7 lg:items-start">
@@ -588,6 +588,7 @@ export default function App() {
                   <AvisoFormulario
                     onOpenLegal={openLegalPage}
                     className="max-w-md text-center text-[#E6E8C8] lg:text-left"
+                    size="secundario"
                   />
                 </div>
               </div>
@@ -638,7 +639,7 @@ export default function App() {
                         referrerPolicy="no-referrer"
                         className="aspect-[4/5] w-full rounded-xl border border-[#1F4036]/25 object-cover object-top"
                       />
-                      <figcaption className="mt-2 text-center text-[15px] text-[#4A5A4E]">
+                      <figcaption className="mt-2 text-center text-[12px] leading-snug text-[#4A5A4E]">
                         Imagen profesional editada mediante IA
                       </figcaption>
                     </figure>

@@ -88,7 +88,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ page, onBackHome, anchor }
               <section
                 key={sec.title}
                 id={/privacidad/i.test(sec.title) ? 'politica-de-privacidad' : undefined}
-                className="scroll-mt-24 space-y-3"
+                className="space-y-3"
               >
                 <h2 className="font-display text-[24px] font-bold text-[#1F4036]">
                   {sec.title}

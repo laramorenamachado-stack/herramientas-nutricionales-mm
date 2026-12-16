@@ -5,6 +5,8 @@ interface AvisoFormularioProps {
   onOpenLegal: (page: LegalPageType, anchor?: string) => void;
   className?: string;
   testId?: string;
+  /** secundario: tipografía de 13 px para el aviso del hero. */
+  size?: 'normal' | 'secundario';
 }
 
 /** Aviso de privacidad junto a los botones que llevan al formulario de lista de espera. */
@@ -12,8 +14,12 @@ export const AvisoFormulario: React.FC<AvisoFormularioProps> = ({
   onOpenLegal,
   className = '',
   testId = 'enlace-privacidad',
+  size = 'normal',
 }) => (
-  <p className={`text-[16px] leading-[1.5] ${className}`}>
+  <p
+    data-testid={size === 'secundario' ? 'aviso-privacidad-secundario' : undefined}
+    className={`${size === 'secundario' ? 'text-[13px] leading-[1.45]' : 'text-[16px] leading-[1.5]'} ${className}`}
+  >
     Tus datos se utilizarán para gestionar tu solicitud y contactarte sobre el acceso a la plataforma.{' '}
     <a
       href="#/aviso-legal"

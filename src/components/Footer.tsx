@@ -50,7 +50,7 @@ export const Footer: React.FC<FooterProps> = ({
             </p>
             <p
               data-testid="declaracion-ia"
-              className="mt-3 text-[16px] leading-[1.55] text-[#F8F4E4]"
+              className="mt-3 text-[14px] font-normal leading-[1.55] text-[#F8F4E4]"
             >
               Las imágenes de esta plataforma fueron generadas o intervenidas
               mediante inteligencia artificial con fines ilustrativos. Los
