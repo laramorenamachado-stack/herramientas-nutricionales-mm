@@ -185,9 +185,11 @@ describe('registrar', () => {
     montar();
     await user.click(screen.getByRole('button', { name: /Registrar síntoma/ }));
     await user.click(screen.getByRole('button', { name: 'Náuseas' }));
-    await user.click(screen.getByTestId('abrir-detalle-sintomas'));
+    // Adaptada en V2.2: la hora de aparición ya no es un campo general del registro, se carga dentro de cada síntoma.
+    expect(screen.queryByTestId('abrir-detalle-sintomas')).not.toBeInTheDocument();
+    await user.click(screen.getByTestId('detalles-nauseas'));
     expect(screen.queryByLabelText(/respecto de la comida/)).not.toBeInTheDocument();
-    expect(screen.getByLabelText('Hora de inicio')).toBeInTheDocument();
+    expect(screen.getByLabelText('Hora de aparición')).toBeInTheDocument();
   });
 
   it('U9. Un síntoma se registra sin comida, con «Otro síntoma» y su texto', async () => {

@@ -151,7 +151,12 @@ export function FormComida({ inicial, onGuardar, onCancelar, ahora = () => new D
         </section>
       )}
 
-      <CampoObservaciones valor={b.observaciones} onCambiar={(observaciones) => setB({ ...b, observaciones })} error={errores.observaciones} />
+      <CampoObservaciones
+        valor={b.observaciones}
+        onCambiar={(observaciones) => setB({ ...b, observaciones })}
+        error={errores.observaciones}
+        etiqueta={b.evaluacion === 'con_sintomas' && b.sintomas.length > 0 ? 'Observaciones generales (opcional)' : undefined}
+      />
       <OtrosFactores factores={b.factores} onCambiar={(factores) => setB({ ...b, factores })} errores={errores} />
       <Acciones editando={Boolean(inicial)} etiqueta="Guardar comida" onCancelar={onCancelar} />
     </form>
@@ -186,7 +191,7 @@ export function FormSintoma({ inicial, onGuardar, onCancelar, ahora = () => new 
       <CamposFechaHora fecha={b.fecha} hora={b.hora} hoy={hoy} errores={errores} onCambiar={(p) => setB({ ...b, ...p })} />
       <SelectorSintomas items={b.sintomas} onCambiar={(sintomas) => setB({ ...b, sintomas })} errores={errores} />
       {b.sintomas.length > 0 && <DetalleSintomasCampos detalle={b.detalle} onCambiar={(detalle) => setB({ ...b, detalle })} asociadoAComida={false} errores={errores} />}
-      <CampoObservaciones valor={b.observaciones} onCambiar={(observaciones) => setB({ ...b, observaciones })} error={errores.observaciones} />
+      <CampoObservaciones valor={b.observaciones} onCambiar={(observaciones) => setB({ ...b, observaciones })} error={errores.observaciones} etiqueta="Observaciones generales (opcional)" />
       <OtrosFactores factores={b.factores} onCambiar={(factores) => setB({ ...b, factores })} errores={errores} />
       <Acciones editando={Boolean(inicial)} etiqueta="Guardar síntomas" onCancelar={onCancelar} />
     </form>

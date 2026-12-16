@@ -40,11 +40,23 @@ export type DuracionClave = 'menos_30' | 'entre_30_60' | 'entre_1_3h' | 'mas_3h'
 export type NivelTresPasos = 'bajo' | 'medio' | 'alto';
 export type DescansoClave = 'malo' | 'regular' | 'bueno';
 
+/** Cuánto duró un síntoma. Además de los tramos, la persona puede indicar que todavía continúa o que no sabe cuánto duró. */
+export type DuracionSintoma = DuracionClave | 'continua' | 'desconocida';
+
 export interface SintomaRegistrado {
   clave: ClaveSintoma;
   /** Solo con clave 'otro'. */
   otroTexto?: string;
   intensidad: Intensidad;
+  /*
+   * Detalles individuales y opcionales de este síntoma (V2.2). Si faltan, no se sabe nada: nunca se completan con los
+   * datos generales del registro. Describen lo que la persona declara, no una causa.
+   */
+  /** Hora de aparición, HH:MM. */
+  inicioHora?: string;
+  duracion?: DuracionSintoma;
+  /** Observaciones de este síntoma. Las del registro completo están en `observaciones` del registro. */
+  observaciones?: string;
 }
 
 export interface FactoresContexto {
@@ -55,7 +67,11 @@ export interface FactoresContexto {
   otros?: string;
 }
 
-/** Detalle temporal opcional de un síntoma o grupo de síntomas. */
+/**
+ * Detalle general del registro. Desde V2.2 la hora, la duración y si continúa se registran por síntoma.
+ * Estos campos siguen existiendo para los registros anteriores, que se conservan tal como se guardaron y no se
+ * reparten entre los síntomas. `inicioRelativo` describe cuándo comenzaron respecto de la comida.
+ */
 export interface DetalleSintomas {
   inicioHora?: string;
   duracion?: DuracionClave | null;

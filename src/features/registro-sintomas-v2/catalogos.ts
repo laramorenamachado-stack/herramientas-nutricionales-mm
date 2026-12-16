@@ -2,6 +2,7 @@ import type {
   ClaveSintoma,
   DescansoClave,
   DuracionClave,
+  DuracionSintoma,
   EsfuerzoClave,
   InicioRelativo,
   Intensidad,
@@ -66,6 +67,13 @@ export const DURACIONES: ReadonlyArray<{ clave: DuracionClave; etiqueta: string 
   { clave: 'mas_3h', etiqueta: 'Más de 3 horas' },
 ];
 
+/** Duración de un síntoma individual: los tramos más «Todavía continúa» y «No sé cuánto duró». */
+export const DURACIONES_SINTOMA: ReadonlyArray<{ clave: DuracionSintoma; etiqueta: string }> = [
+  ...DURACIONES,
+  { clave: 'continua', etiqueta: 'Todavía continúa' },
+  { clave: 'desconocida', etiqueta: 'No sé cuánto duró' },
+];
+
 export const NIVELES_ESTRES: ReadonlyArray<{ clave: NivelTresPasos; etiqueta: string }> = [
   { clave: 'bajo', etiqueta: 'Bajo' },
   { clave: 'medio', etiqueta: 'Medio' },
@@ -125,4 +133,5 @@ export const nombreMomento = (clave: MomentoComida): string => MOMENTOS.find((m)
 export const nombreSintoma = (clave: ClaveSintoma): string => SINTOMAS.find((s) => s.clave === clave)?.etiqueta ?? 'Otro';
 export const nombreIntensidad = (nivel: Intensidad): string => INTENSIDADES.find((i) => i.nivel === nivel)?.etiqueta ?? '';
 export const nombreInicioRelativo = (clave: InicioRelativo): string => INICIOS_RELATIVOS.find((i) => i.clave === clave)?.etiqueta ?? '';
+export const nombreDuracionSintoma = (clave: DuracionSintoma): string => DURACIONES_SINTOMA.find((d) => d.clave === clave)?.etiqueta ?? '';
 export const nombreDuracion = (clave: DuracionClave): string => DURACIONES.find((d) => d.clave === clave)?.etiqueta ?? '';

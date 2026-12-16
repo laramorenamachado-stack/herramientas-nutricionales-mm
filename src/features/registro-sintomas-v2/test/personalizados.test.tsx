@@ -154,21 +154,23 @@ describe('registro de síntomas personalizados', () => {
     expect(screen.getByLabelText('¿Qué otro síntoma experimentaste?')).toHaveValue('');
   });
 
-  it('P7. Los personalizados tienen las mismas posibilidades: hora de inicio, duración y observaciones del registro', async () => {
+  it('P7. Los personalizados tienen las mismas posibilidades: hora de aparición, duración y observaciones, ahora individuales (adaptada en V2.2)', async () => {
     const user = userEvent.setup();
     montar();
     await user.click(screen.getByRole('button', { name: /Registrar síntoma/ }));
     await user.click(screen.getByTestId('tarjeta-otro-sintoma'));
     await agregar(user, 'Hormigueo');
     await user.click(screen.getByTestId('intensidad-2'));
-    await user.click(screen.getByTestId('abrir-detalle-sintomas'));
-    await user.type(screen.getByLabelText('Hora de inicio'), '09:15');
+    await user.click(screen.getByTestId('detalles-otro:hormigueo'));
+    await user.type(screen.getByLabelText('Hora de aparición'), '09:15');
     await user.click(screen.getByRole('radio', { name: /Menos de 30 minutos|Menos de 30/ }));
-    await user.type(screen.getByLabelText('Observaciones (opcional)'), 'Apareció al despertar');
+    await user.type(screen.getByLabelText('Observaciones de este síntoma'), 'Apareció al despertar');
+    await user.type(screen.getByLabelText('Observaciones generales (opcional)'), 'Semana de mucho trabajo');
     await user.click(screen.getByRole('button', { name: 'Guardar síntomas' }));
     const r = leer()[0];
-    expect(r).toMatchObject({ observaciones: 'Apareció al despertar', detalle: { inicioHora: '09:15' } });
-    expect(r.tipo === 'sintoma' && r.detalle?.duracion).toBeTruthy();
+    expect(r).toMatchObject({ observaciones: 'Semana de mucho trabajo' });
+    expect(r.tipo === 'sintoma' && r.sintomas[0]).toMatchObject({ otroTexto: 'Hormigueo', inicioHora: '09:15', duracion: 'menos_30', observaciones: 'Apareció al despertar' });
+    expect(r.tipo === 'sintoma' && r.detalle).toBeUndefined();
   });
 
   it('P8. En una comida con síntomas, el personalizado convive con los predefinidos y el inicio relativo a la comida', async () => {

@@ -1,7 +1,8 @@
-import { DURACIONES, INICIOS_RELATIVOS, MOMENTOS, SINTOMAS } from '../catalogos';
+import { DURACIONES, DURACIONES_SINTOMA, INICIOS_RELATIVOS, MOMENTOS, SINTOMAS } from '../catalogos';
 import type {
   ClaveSintoma,
   DetalleSintomas,
+  DuracionSintoma,
   EvaluacionComida,
   FactoresContexto,
   Intensidad,
@@ -13,7 +14,7 @@ import type {
   UrgenciaClave,
 } from '../tipos';
 import { esFechaIsoValida, esHoraValida, hoyIso } from './fechas';
-import { MAX_PERSONALIZADOS, claveDeSintoma, predefinidoConEseNombre } from './sintomas';
+import { MAX_OBSERVACIONES_SINTOMA, MAX_PERSONALIZADOS, claveDeSintoma, predefinidoConEseNombre } from './sintomas';
 
 export const MAX_OBSERVACIONES = 500;
 export const MAX_ALIMENTOS = 500;
@@ -27,7 +28,20 @@ export interface BorradorSintomaItem {
   otroTexto: string;
   /** null hasta que la persona la elige. Nunca se preselecciona. */
   intensidad: Intensidad | null;
+  /** Detalles individuales y opcionales (V2.2). Ausentes o vacíos hasta que la persona los completa. */
+  inicioHora?: string;
+  duracion?: DuracionSintoma | null;
+  observaciones?: string;
 }
+
+export const itemNuevo = (clave: ClaveSintoma, otroTexto = ''): BorradorSintomaItem => ({
+  clave,
+  otroTexto,
+  intensidad: null,
+  inicioHora: '',
+  duracion: null,
+  observaciones: '',
+});
 
 interface BorradorComun {
   fecha: string;
@@ -90,6 +104,8 @@ function validarSintomas(items: BorradorSintomaItem[], detalle: DetalleSintomas,
     if (vistos.has(clave)) errores.sintomas = 'Hay un síntoma repetido. Quitá el duplicado.';
     vistos.add(clave);
     if (item.intensidad === null) errores[`intensidad-${clave}`] = 'Elegí la intensidad.';
+    if (item.inicioHora && !esHoraValida(item.inicioHora)) errores[`inicioHora-${clave}`] = 'Escribí la hora con el formato 14:30.';
+    if ((item.observaciones ?? '').length > MAX_OBSERVACIONES_SINTOMA) errores[`observaciones-${clave}`] = `Admite hasta ${MAX_OBSERVACIONES_SINTOMA} caracteres.`;
   }
   if (personalizados > MAX_PERSONALIZADOS) errores.sintomas = `Podés agregar hasta ${MAX_PERSONALIZADOS} síntomas personalizados por registro.`;
   if (detalle.inicioHora && !esHoraValida(detalle.inicioHora)) errores.inicioHora = 'Escribí la hora con el formato 14:30.';
@@ -136,7 +152,17 @@ function limpiarFactores(f: FactoresContexto): FactoresContexto | undefined {
 function aSintomas(items: BorradorSintomaItem[]): SintomaRegistrado[] {
   return items
     .filter((i): i is BorradorSintomaItem & { intensidad: Intensidad } => i.intensidad !== null)
-    .map((i) => (i.clave === 'otro' ? { clave: i.clave, otroTexto: i.otroTexto.trim(), intensidad: i.intensidad } : { clave: i.clave, intensidad: i.intensidad }));
+    .map((i) => {
+      const obs = (i.observaciones ?? '').trim();
+      const individuales = {
+        ...(i.inicioHora ? { inicioHora: i.inicioHora } : {}),
+        ...(i.duracion ? { duracion: i.duracion } : {}),
+        ...(obs ? { observaciones: obs } : {}),
+      };
+      return i.clave === 'otro'
+        ? { clave: i.clave, otroTexto: i.otroTexto.trim(), intensidad: i.intensidad, ...individuales }
+        : { clave: i.clave, intensidad: i.intensidad, ...individuales };
+    });
 }
 
 function limpiarDetalle(d: DetalleSintomas, conComida: boolean): DetalleSintomas | undefined {
@@ -213,7 +239,14 @@ export function borradorDeposicionVacio(fecha: string, hora: string): BorradorDe
 }
 
 const aItems = (sintomas: SintomaRegistrado[]): BorradorSintomaItem[] =>
-  sintomas.map((s) => ({ clave: s.clave, otroTexto: s.otroTexto ?? '', intensidad: s.intensidad }));
+  sintomas.map((s) => ({
+    clave: s.clave,
+    otroTexto: s.otroTexto ?? '',
+    intensidad: s.intensidad,
+    inicioHora: s.inicioHora ?? '',
+    duracion: s.duracion ?? null,
+    observaciones: s.observaciones ?? '',
+  }));
 
 export function borradorDesdeRegistro(r: Registro): BorradorComida | BorradorSintoma | BorradorDeposicion {
   const comun = { fecha: r.fecha, hora: r.hora, observaciones: r.observaciones, factores: { ...(r.factores ?? {}) } };
@@ -230,6 +263,7 @@ const CLAVES_SINTOMA = new Set<string>(SINTOMAS.map((s) => s.clave));
 const CLAVES_MOMENTO = new Set<string>(MOMENTOS.map((m) => m.clave));
 const CLAVES_INICIO = new Set<string>(INICIOS_RELATIVOS.map((i) => i.clave));
 const CLAVES_DURACION = new Set<string>(DURACIONES.map((d) => d.clave));
+const CLAVES_DURACION_SINTOMA = new Set<string>(DURACIONES_SINTOMA.map((d) => d.clave));
 
 function esSintomaRegistradoValido(valor: unknown): valor is SintomaRegistrado {
   if (!valor || typeof valor !== 'object') return false;
@@ -239,7 +273,11 @@ function esSintomaRegistradoValido(valor: unknown): valor is SintomaRegistrado {
     CLAVES_SINTOMA.has(s.clave) &&
     typeof s.intensidad === 'number' &&
     [1, 2, 3, 4, 5].includes(s.intensidad) &&
-    (s.otroTexto === undefined || typeof s.otroTexto === 'string')
+    (s.otroTexto === undefined || typeof s.otroTexto === 'string') &&
+    // Detalles individuales (V2.2). Los registros anteriores no los tienen y siguen siendo válidos.
+    (s.inicioHora === undefined || esHoraValida(s.inicioHora)) &&
+    (s.duracion === undefined || (typeof s.duracion === 'string' && CLAVES_DURACION_SINTOMA.has(s.duracion))) &&
+    (s.observaciones === undefined || typeof s.observaciones === 'string')
   );
 }
 

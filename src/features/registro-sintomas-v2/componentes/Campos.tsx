@@ -97,7 +97,14 @@ function Plegable({ titulo, children, testId }: { titulo: string; children: Reac
   );
 }
 
-/** Campos adicionales de los síntomas. Se muestran recién cuando hay al menos un síntoma elegido y solo si la persona los abre. */
+/** Un registro anterior a V2.2 puede traer hora, duración o «continúa» a nivel del registro completo. */
+const tieneDetalleGeneral = (d: DetalleSintomas): boolean => Boolean(d.inicioHora || d.duracion || d.continua === true || d.continua === false);
+
+/**
+ * Campos generales de los síntomas del registro. La hora, la duración y las observaciones de cada síntoma se cargan
+ * dentro de cada síntoma. Acá queda solo la relación con la comida y, si el registro es anterior a V2.2, los datos
+ * generales que ya tenía, que se conservan tal como estaban y no se reparten entre los síntomas.
+ */
 export function DetalleSintomasCampos({
   detalle,
   onCambiar,
@@ -111,8 +118,10 @@ export function DetalleSintomasCampos({
 }) {
   const idInicio = useId();
   const idRelativo = useId();
+  const [conservaGeneral] = useState(() => tieneDetalleGeneral(detalle));
+  if (!asociadoAComida && !conservaGeneral) return null;
   return (
-    <Plegable titulo="Más detalles de los síntomas (opcional)" testId="abrir-detalle-sintomas">
+    <Plegable titulo={conservaGeneral ? 'Detalles generales del registro' : 'Relación con la comida (opcional)'} testId="abrir-detalle-sintomas">
       {asociadoAComida && (
         <div>
           <label htmlFor={idRelativo} className={CLASE_ETIQUETA}>
@@ -134,41 +143,48 @@ export function DetalleSintomasCampos({
           <p className="mt-1 text-[14px] text-[#4A5A4E]">Describe cuándo ocurrió, no su causa.</p>
         </div>
       )}
-      <div>
-        <label htmlFor={idInicio} className={CLASE_ETIQUETA}>
-          Hora de inicio
-        </label>
-        <input
-          id={idInicio}
-          type="time"
-          value={detalle.inicioHora ?? ''}
-          onChange={(e) => onCambiar({ ...detalle, inicioHora: e.target.value })}
-          aria-invalid={Boolean(errores.inicioHora)}
-          className={CLASE_CAMPO}
-        />
-        {errores.inicioHora && <MensajeError>{errores.inicioHora}</MensajeError>}
-      </div>
-      <div>
-        <p className={CLASE_ETIQUETA}>Duración aproximada</p>
-        <div role="radiogroup" aria-label="Duración aproximada" className="flex flex-wrap gap-2">
-          {DURACIONES.map((d) => (
-            <Opcion key={d.clave} seleccionada={detalle.duracion === d.clave} onElegir={() => onCambiar({ ...detalle, duracion: detalle.duracion === d.clave ? null : d.clave })}>
-              {d.etiqueta}
-            </Opcion>
-          ))}
-        </div>
-      </div>
-      <div>
-        <p className={CLASE_ETIQUETA}>¿Los síntomas continúan?</p>
-        <div role="radiogroup" aria-label="¿Los síntomas continúan?" className="flex flex-wrap gap-2">
-          <Opcion seleccionada={detalle.continua === true} onElegir={() => onCambiar({ ...detalle, continua: detalle.continua === true ? null : true })}>
-            Sí, continúan
-          </Opcion>
-          <Opcion seleccionada={detalle.continua === false} onElegir={() => onCambiar({ ...detalle, continua: detalle.continua === false ? null : false })}>
-            Ya terminaron
-          </Opcion>
-        </div>
-      </div>
+      {conservaGeneral && (
+        <>
+          <p className="text-[14px] text-[#4A5A4E]">
+            Estos datos se cargaron antes de que existieran los detalles individuales. Valen para todo el registro y no se asignan a cada síntoma.
+          </p>
+          <div>
+            <label htmlFor={idInicio} className={CLASE_ETIQUETA}>
+              Hora de inicio (general del registro)
+            </label>
+            <input
+              id={idInicio}
+              type="time"
+              value={detalle.inicioHora ?? ''}
+              onChange={(e) => onCambiar({ ...detalle, inicioHora: e.target.value })}
+              aria-invalid={Boolean(errores.inicioHora)}
+              className={CLASE_CAMPO}
+            />
+            {errores.inicioHora && <MensajeError>{errores.inicioHora}</MensajeError>}
+          </div>
+          <div>
+            <p className={CLASE_ETIQUETA}>Duración aproximada (general del registro)</p>
+            <div role="radiogroup" aria-label="Duración aproximada" className="flex flex-wrap gap-2">
+              {DURACIONES.map((d) => (
+                <Opcion key={d.clave} seleccionada={detalle.duracion === d.clave} onElegir={() => onCambiar({ ...detalle, duracion: detalle.duracion === d.clave ? null : d.clave })}>
+                  {d.etiqueta}
+                </Opcion>
+              ))}
+            </div>
+          </div>
+          <div>
+            <p className={CLASE_ETIQUETA}>¿Los síntomas continúan? (general del registro)</p>
+            <div role="radiogroup" aria-label="¿Los síntomas continúan?" className="flex flex-wrap gap-2">
+              <Opcion seleccionada={detalle.continua === true} onElegir={() => onCambiar({ ...detalle, continua: detalle.continua === true ? null : true })}>
+                Sí, continúan
+              </Opcion>
+              <Opcion seleccionada={detalle.continua === false} onElegir={() => onCambiar({ ...detalle, continua: detalle.continua === false ? null : false })}>
+                Ya terminaron
+              </Opcion>
+            </div>
+          </div>
+        </>
+      )}
     </Plegable>
   );
 }

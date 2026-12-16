@@ -1,4 +1,4 @@
-import { SINTOMAS } from '../catalogos';
+import { SINTOMAS, nombreDuracionSintoma } from '../catalogos';
 import type { Registro, SintomaRegistrado } from '../tipos';
 
 /*
@@ -60,4 +60,26 @@ export function opcionesDeSintomas(registros: Registro[]): OpcionSintoma[] {
     .map(([clave, etiqueta]) => ({ clave, etiqueta }))
     .sort((a, b) => a.etiqueta.localeCompare(b.etiqueta, 'es'));
   return [...predefinidos, ...extra];
+}
+
+/* ---------- Detalles individuales de cada síntoma (V2.2) ---------- */
+
+export const MAX_OBSERVACIONES_SINTOMA = 200;
+
+type ConDetalle = Pick<SintomaRegistrado, 'inicioHora' | 'duracion' | 'observaciones'>;
+
+export function tieneDetalleIndividual(s: ConDetalle): boolean {
+  return Boolean(s.inicioHora || s.duracion || (s.observaciones ?? '').trim());
+}
+
+/** Partes del detalle de un síntoma, en texto plano. Solo incluye lo que la persona declaró. */
+export function partesDeDetalle(s: ConDetalle): string[] {
+  const partes: string[] = [];
+  if (s.inicioHora) partes.push(`Hora de aparición: ${s.inicioHora}`);
+  if (s.duracion === 'continua') partes.push('Todavía continúa');
+  else if (s.duracion === 'desconocida') partes.push('Duración: no se conoce');
+  else if (s.duracion) partes.push(`Duración: ${nombreDuracionSintoma(s.duracion).toLowerCase()}`);
+  const obs = (s.observaciones ?? '').trim();
+  if (obs) partes.push(`Observaciones: ${obs}`);
+  return partes;
 }
