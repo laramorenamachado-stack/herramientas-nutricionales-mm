@@ -472,9 +472,11 @@ describe('Release V1.2: formulario, privacidad, FAQ comercial y Calendu', () => 
   });
 
   // Adaptado en V1.3 (§3): textos del bloque Calendu según la especificación.
-  it('W6. Pack Integral: bloque exclusivo de Calendu con los textos confirmados, icono y enlace a la web oficial', () => {
+  // Adaptado en V1.4.5: el bloque es un desplegable; el enlace y el detalle se verifican al expandirlo.
+  it('W6. Pack Integral: bloque exclusivo de Calendu con los textos confirmados, icono y enlace a la web oficial', async () => {
     montar();
     const bloque = screen.getByTestId('bloque-calendu');
+    await userEvent.setup().click(within(bloque).getByRole('button', { name: /Ver más/ }));
     expect(bloque).toHaveTextContent('Beneficio exclusivo');
     // Adaptado en V1.4: título, descripción y activación del documento «Modificaciones finales de la landing».
     expect(bloque).toHaveTextContent('Gestión de turnos con Calendu');

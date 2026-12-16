@@ -75,6 +75,7 @@ export const PacksSection: React.FC = () => {
   const tabsRef = useRef<HTMLDivElement | null>(null);
   const quizRef = useRef<HTMLDivElement | null>(null);
   // Altura del carrusel móvil: sigue a la tarjeta visible y no reserva la del pack más largo
+  const [calenduAbierto, setCalenduAbierto] = useState(false);
   const [carouselHeight, setCarouselHeight] = useState<number | undefined>(undefined);
 
   // b/c) Carrusel móvil
@@ -487,7 +488,7 @@ export const PacksSection: React.FC = () => {
         {/* Contenedor visual: selector, tarjetas y características comunes */}
         <div
           data-testid="contenedor-packs"
-          className="mt-6 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/45 p-3 sm:p-6 lg:p-8 xl:-mx-12"
+          className="mt-6 rounded-2xl border border-[#1F4036]/20 bg-[#E6E8C8]/45 p-3 sm:p-6 lg:p-8"
         >
         <div
           ref={tabsRef}
@@ -519,7 +520,7 @@ export const PacksSection: React.FC = () => {
           ref={carouselRef}
           style={carouselHeight ? { height: carouselHeight } : undefined}
           onScroll={handleCarouselScroll}
-          className="no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-2 lg:grid-rows-[auto_auto_auto_auto_auto_auto_auto_auto] xl:grid-rows-[auto_auto_auto_auto] xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,2.1fr)] lg:items-start lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0"
+          className={`no-scrollbar relative mt-4 flex snap-x snap-mandatory items-start gap-5 overflow-x-auto overflow-y-hidden px-1 pb-4 pt-1 transition-[height] duration-200 motion-reduce:transition-none lg:mt-12 lg:grid lg:grid-cols-3 lg:grid-rows-[auto_auto_auto_auto_auto] ${calenduAbierto ? 'lg:items-start' : 'lg:items-stretch'} lg:gap-x-6 lg:gap-y-0 lg:overflow-visible lg:px-0 lg:pb-0`}
         >
           {CONFIG.PACKS.map((pack) => {
             const isRecommended = recommendedId === pack.id;
@@ -534,7 +535,7 @@ export const PacksSection: React.FC = () => {
                 aria-label={`${pack.name}, ${formatArsPrice(pack.price)}`}
                 data-recomendado={isRecommended ? 'true' : undefined}
                 onClick={() => openPackInLadder(pack.id)}
-                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id === 'integral' ? 'lg:col-span-2 lg:row-span-4 lg:mt-6 lg:grid-cols-2 lg:gap-x-6 xl:col-span-1 xl:mt-0' : 'lg:row-span-4'} xl:p-5 lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
+                className={`pack-card-tilt flex w-[82vw] max-w-[348px] shrink-0 cursor-pointer snap-center flex-col rounded-2xl border p-6 text-left ${pack.id !== 'integral' && calenduAbierto ? 'lg:row-span-4' : 'lg:row-span-5'} lg:grid lg:w-auto lg:max-w-none lg:grid-rows-subgrid lg:gap-0 ${
                   isRecommended
                     ? 'border-[#932741] bg-[#FBE9C0] shadow-md ring-2 ring-[#932741]'
                     : 'border-[#1F4036]/30 bg-[#F8F4E4] shadow-sm'
@@ -608,47 +609,51 @@ export const PacksSection: React.FC = () => {
 
                 </div>
 
-                {/* 7. Beneficio exclusivo, solo en el Pack Integral */}
+                {/* 7. Beneficio exclusivo, solo en el Pack Integral: recuadro compacto desplegable */}
                 {pack.id === 'integral' && (
                   <div
                     data-testid="bloque-calendu"
-                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5 lg:col-start-2 lg:row-span-4 lg:row-start-1 lg:mt-0 lg:self-start"
+                    className="mt-4 rounded-xl border border-[#782438]/40 bg-[#F8F4E4] p-3.5"
+                    onClick={(e) => e.stopPropagation()}
                   >
                     <p className="text-[12px] font-bold uppercase tracking-wider text-[#782438]">
                       {CONFIG.CALENDU.kicker}
                     </p>
                     <div className="mt-1 flex items-start gap-2">
-                      <CalendarCheck
-                        className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]"
-                        strokeWidth={1.75}
-                        aria-hidden="true"
-                      />
-                      <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">
-                        {CONFIG.CALENDU.title}
-                      </p>
+                      <CalendarCheck className="mt-0.5 h-6 w-6 shrink-0 text-[#782438]" strokeWidth={1.75} aria-hidden="true" />
+                      <p className="font-display text-[18px] font-bold leading-snug text-[#1F4036]">{CONFIG.CALENDU.title}</p>
                     </div>
-                    <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">
-                      {CONFIG.CALENDU.subtitle}
-                    </p>
-                    <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
-                      {CONFIG.CALENDU.beneficios.map((b) => (
-                        <li key={b}>{b}</li>
-                      ))}
-                    </ul>
-                    <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
-                      {CONFIG.CALENDU.text} {CONFIG.CALENDU.externo}
-                    </p>
-                    <a
-                      href={CONFIG.CALENDU.webUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => e.stopPropagation()}
+                    <button
+                      type="button"
+                      aria-expanded={calenduAbierto}
+                      aria-controls="calendu-detalle"
+                      onClick={() => setCalenduAbierto((v) => !v)}
                       className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
                     >
-                      {CONFIG.CALENDU.webLabel}
-                      <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
-                      <span className="sr-only">(se abre en una pestaña nueva)</span>
-                    </a>
+                      {calenduAbierto ? 'Ver menos' : 'Ver más'}
+                      <ChevronDown className={`h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none ${calenduAbierto ? 'rotate-180' : ''}`} aria-hidden="true" />
+                    </button>
+                    <div id="calendu-detalle" hidden={!calenduAbierto}>
+                      <p className="mt-1.5 text-[14px] leading-[1.45] text-[#1A2B26]">{CONFIG.CALENDU.subtitle}</p>
+                      <ul className="mt-1.5 list-disc space-y-0.5 pl-5 text-[14px] leading-[1.4] text-[#1A2B26]">
+                        {CONFIG.CALENDU.beneficios.map((b) => (
+                          <li key={b}>{b}</li>
+                        ))}
+                      </ul>
+                      <p className="mt-1.5 text-[14px] leading-[1.4] text-[#4A5A4E]">
+                        {CONFIG.CALENDU.text} {CONFIG.CALENDU.externo}
+                      </p>
+                      <a
+                        href={CONFIG.CALENDU.webUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-[16px] font-bold text-[#782438] underline underline-offset-4 hover:text-[#1F4036] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#782438]"
+                      >
+                        {CONFIG.CALENDU.webLabel}
+                        <ExternalLink className="h-4 w-4 shrink-0" aria-hidden="true" />
+                        <span className="sr-only">(se abre en una pestaña nueva)</span>
+                      </a>
+                    </div>
                   </div>
                 )}
               </article>

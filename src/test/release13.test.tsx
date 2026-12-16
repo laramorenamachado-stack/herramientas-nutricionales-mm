@@ -218,12 +218,14 @@ describe('Release V1.3: tarjetas, hero e identidad', () => {
     [b, e, i].forEach((c) => expect(c.textContent).not.toMatch(/Orientado a|Membresía mensual|Acceso online|no se descargan/));
   });
 
-  it('X11. Calendu se conserva en el Integral, fuera de los 50 recursos y sin afirmar integración', () => {
+  // Adaptado en V1.4.5: el bloque es un desplegable; el enlace se verifica al expandirlo.
+  it('X11. Calendu se conserva en el Integral, fuera de los 50 recursos y sin afirmar integración', async () => {
     render(<App />);
     const [b, e, i] = tarjetas();
     expect(b.querySelector('[data-testid="bloque-calendu"]')).toBeNull();
     expect(e.querySelector('[data-testid="bloque-calendu"]')).toBeNull();
     const bloque = i.querySelector('[data-testid="bloque-calendu"]') as HTMLElement;
+    await userEvent.setup().click(within(bloque).getByRole('button', { name: /Ver más/ }));
     // Adaptado en V1.4: textos del documento «Modificaciones finales de la landing».
     expect(bloque).toHaveTextContent('Gestión de turnos con Calendu');
     expect(bloque).toHaveTextContent('Activación asociada a la adquisición del pack.');

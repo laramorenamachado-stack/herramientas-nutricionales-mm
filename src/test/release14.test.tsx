@@ -22,9 +22,16 @@ afterEach(() => {
 });
 
 describe('Release V1.4', () => {
-  it('Y1. Calendu en el Pack Integral: título, descripción, tres beneficios y activación, sin integración', () => {
+  // Adaptado en V1.4.5: el bloque es un desplegable («Ver más» / «Ver menos»); el contenido completo se verifica al expandirlo.
+  it('Y1. Calendu en el Pack Integral: título, descripción, tres beneficios y activación, sin integración', async () => {
     render(<App />);
     const bloque = screen.getByTestId('bloque-calendu');
+    expect(bloque).toHaveTextContent('Beneficio exclusivo');
+    const boton = within(bloque).getByRole('button', { name: /Ver más/ });
+    expect(boton).toHaveAttribute('aria-expanded', 'false');
+    expect(within(bloque).queryByRole('link', { name: /Conocé Calendu/ })).toBeNull();
+    await userEvent.setup().click(boton);
+    expect(within(bloque).getByRole('button', { name: /Ver menos/ })).toHaveAttribute('aria-expanded', 'true');
     expect(bloque).toHaveTextContent('Gestión de turnos con Calendu');
     expect(bloque).toHaveTextContent('Complementá tus herramientas nutricionales con una solución de gestión de turnos que facilite la organización cotidiana de tu consulta.');
     const items = within(bloque).getAllByRole('listitem').map((l) => l.textContent);
