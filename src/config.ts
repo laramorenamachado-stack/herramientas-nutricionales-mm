@@ -7,6 +7,8 @@ export interface PackConfig {
   price: number;
   featured: boolean;
   imageUrl: string;
+  /** Texto alternativo descriptivo de la fotografía del pack. */
+  imageAlt?: string;
   description: string;
   items: string[];
   itemGroups?: {
@@ -201,7 +203,9 @@ export const CONFIG = {
       resourcesCount: 15,
       price: 40000,
       featured: false,
-      imageUrl: '/assets/aistudio/Pack_b_sico_de_herramientas_nutricionales_85c1cbb1.png',
+      imageUrl: '/assets/packs/pack-basico.webp',
+      imageAlt:
+        'Tablet apoyada sobre un escritorio que muestra el recurso «Rotulado nutricional: información e ingredientes», con una tabla de información nutricional y la lista de ingredientes, ilustrativas.',
       description:
         'Quince recursos digitales para usar en consulta desde el primer día. Ideal si querés empezar con lo básico y sumar recursos de a poco.',
       items: [
@@ -232,7 +236,9 @@ export const CONFIG = {
       price: 80000,
       featured: true,
       incluye: 'Incluye todo el Pack Básico.',
-      imageUrl: '/assets/aistudio/Pack_educativo_de_nutrici_n_en_casa_65b23f34.png',
+      imageUrl: '/assets/packs/pack-educativo.webp',
+      imageAlt:
+        'Tablet apoyada sobre una mesa con alimentos, que muestra el recurso «Fuentes de hierro» con lentejas, garbanzos, tofu, espinaca, quinoa y semillas.',
       description:
         'Veintidós recursos digitales sobre fuentes de nutrientes y patologías, para explicar cada tema con claridad en la consulta.',
       itemGroups: [
@@ -317,7 +323,9 @@ export const CONFIG = {
       price: 160000,
       featured: false,
       incluye: 'Incluye todo el Pack Educativo y el acceso a Calendu.',
-      imageUrl: '/assets/aistudio/Pack_Integral_1200x900_d9b2ad89.png',
+      imageUrl: '/assets/packs/pack-integral.webp',
+      imageAlt:
+        'Notebook que muestra el recurso «Plato vegetariano» con sus grupos de alimentos y, a su lado, una tablet con el gestor de turnos.',
       description:
         'Herramientas de educación alimentaria nutricional digitales. Ideal si aún no tenés recursos, si recién te recibís, si comenzás en un lugar nuevo y querés equiparte con algo completo.',
       itemGroups: [

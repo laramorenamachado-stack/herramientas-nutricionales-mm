@@ -53,7 +53,9 @@ export const Footer: React.FC<FooterProps> = ({
               className="mt-3 text-[16px] leading-[1.55] text-[#F8F4E4]"
             >
               Las imágenes de esta plataforma fueron generadas o editadas
-              mediante inteligencia artificial con fines ilustrativos.
+              mediante inteligencia artificial con fines ilustrativos. Los valores
+              nutricionales que aparecen en ellas son ilustrativos y no
+              corresponden a productos reales.
             </p>
 
             <div className="mt-6">

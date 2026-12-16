@@ -335,8 +335,11 @@ export const PacksSection: React.FC = () => {
                   {imageUrl ? (
                     <img
                       src={imageUrl}
-                      alt={pack.name}
+                      alt={pack.imageAlt ?? pack.name}
+                      width={1200}
+                      height={900}
                       loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                       className="block aspect-[4/3] w-full object-cover"
                     />

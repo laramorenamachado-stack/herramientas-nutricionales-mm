@@ -330,3 +330,56 @@ describe('Release V1.1: tarjetas de packs, franja común y terminología', () =>
     }
   });
 });
+
+describe('Release V1.1: fotografías de los packs', () => {
+  // Dimensiones de un WebP con pérdida (VP8), leídas de la cabecera del archivo.
+  const dimensionesWebp = (ruta: string) => {
+    const b = fs.readFileSync(path.join(RAIZ, 'public', ruta.replace(/^\//, '')));
+    expect(b.subarray(0, 4).toString()).toBe('RIFF');
+    expect(b.subarray(8, 12).toString()).toBe('WEBP');
+    expect(b.subarray(12, 16).toString()).toBe('VP8 ');
+    return { ancho: b.readUInt16LE(26) & 0x3fff, alto: b.readUInt16LE(28) & 0x3fff, kb: b.length / 1024 };
+  };
+
+  it('F1. Cada pack usa su fotografía definitiva en WebP, con relación 4:3 y peso contenido', () => {
+    const esperado: Record<string, string> = {
+      basico: '/assets/packs/pack-basico.webp',
+      educativo: '/assets/packs/pack-educativo.webp',
+      integral: '/assets/packs/pack-integral.webp',
+    };
+    for (const p of CONFIG.PACKS) {
+      expect(p.imageUrl).toBe(esperado[p.id]);
+      const d = dimensionesWebp(p.imageUrl);
+      expect(d.ancho / d.alto).toBeCloseTo(4 / 3, 3);
+      expect(d.kb).toBeLessThan(200);
+    }
+  });
+
+  it('F2. Textos alternativos descriptivos y distintos, que nombran el recurso que muestra cada fotografía', () => {
+    const alts = CONFIG.PACKS.map((p) => p.imageAlt ?? '');
+    expect(new Set(alts).size).toBe(3);
+    alts.forEach((a) => expect(a.length).toBeGreaterThan(60));
+    expect(CONFIG.PACKS[0].imageAlt).toMatch(/Rotulado nutricional/);
+    expect(CONFIG.PACKS[1].imageAlt).toMatch(/Fuentes de hierro/);
+    expect(CONFIG.PACKS[2].imageAlt).toMatch(/Plato vegetariano/);
+  });
+
+  it('F3. En pantalla, las tres imágenes de las tarjetas tienen esas fuentes y alt, con proporción 4:3 declarada', () => {
+    montar();
+    const imgs = [...document.querySelectorAll('#packs article img')] as HTMLImageElement[];
+    expect(imgs).toHaveLength(3);
+    imgs.forEach((img, i) => {
+      expect(img.getAttribute('src')).toBe(CONFIG.PACKS[i].imageUrl);
+      expect(img.getAttribute('alt')).toBe(CONFIG.PACKS[i].imageAlt);
+      expect(img.className).toContain('aspect-[4/3]');
+      expect(img.getAttribute('width')).toBe('1200');
+      expect(img.getAttribute('height')).toBe('900');
+    });
+  });
+
+  it('F4. Las imágenes anteriores de los packs ya no se referencian y la declaración de IA aclara que los valores son ilustrativos', () => {
+    expect(JSON.stringify(CONFIG.PACKS)).not.toMatch(/\/assets\/aistudio\/Pack_/);
+    montar();
+    expect(screen.getByTestId('declaracion-ia')).toHaveTextContent(/valores nutricionales que aparecen en ellas son ilustrativos y no corresponden a productos reales/);
+  });
+});
